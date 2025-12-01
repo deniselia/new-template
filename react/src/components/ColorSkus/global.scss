@@ -1,0 +1,59 @@
+.react-image-sku-container {
+
+  span {
+    text-transform: initial;
+    font-family: "Josefin Sans";
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 20px;
+    letter-spacing: 0.1em;
+    text-align: left;
+    color: #5A5B61;
+    display: block;
+    margin-bottom: 8px;
+
+    strong {
+      font-family: "Josefin Sans";
+      font-size: 14px;
+      font-style: normal;
+      font-weight: 700;
+      line-height: 20px;
+      letter-spacing: 0.1em;
+      text-align: left;
+      margin-left: 5px;
+      color: #000;
+    }
+  }
+
+  .react-image-sku {
+    display: flex;
+    flex-wrap: wrap;
+    max-width: 100%;
+    width: 100%;
+    gap: 5px;
+
+    a {
+      cursor: pointer;
+      width: 32px;
+      height: 32px;
+      border: 1px solid #D1D3DA;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+
+
+      &.selectedItem {
+        border-color: #2B2B2B;
+      }
+
+      .sku-color {
+        width: 24px;
+        height: 24px;
+        border: 1px solid #f0f0f0;
+      }
+    }
+  }
+
+}
+

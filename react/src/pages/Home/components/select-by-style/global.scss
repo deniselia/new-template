@@ -1,0 +1,128 @@
+:global(.select-by-style-content){
+  display: flex;
+  flex-direction: column;
+
+
+  @media (min-width: 1024px){
+    flex-direction: row;
+  }
+
+  :global(.banner-wrapper){
+
+    @media (min-width: 1024px){
+      width: 30%;
+    }
+
+    img{
+      min-width: 100%
+    }
+  };
+  :global(.style-items) {
+   min-width: 100%;
+
+   @media (min-width: 1024px){
+     min-width: 70%;
+     max-width: 70%;
+   }
+
+    :global(.mahogany-mahogany-theme-0-x-sliderLeftArrow){
+      @media (min-width: 1024px){
+        left: 72px;
+      }
+
+    }
+
+    :global(.mahogany-mahogany-theme-0-x-sliderRightArrow){
+      @media (min-width: 1024px){
+        right: 72px;
+      }
+
+    }
+   :global(.mahogany-mahogany-theme-0-x-paginationDotsContainer){
+     display: none;
+   }
+   :global(.item-wrapper){
+     a{
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+
+        :global(.item-primary-description){
+          font-family: var(--font-global);
+          font-style: normal;
+          font-weight: 420;
+          font-size: 18px;
+          line-height: 120%;
+          /* or 24px */
+
+          display: flex;
+          align-items: center;
+          text-align: center;
+          letter-spacing: 0.1em;
+          text-decoration: none;
+          text-transform: uppercase;
+          padding: 4px 16px;
+          border-radius: 20px;
+          color: black;
+          background-color: #F1F1F1;
+          @media (min-width: 1024px){
+            font-size: 20px;
+          }
+        }
+        span{
+          font-family:  var(--font-global);
+          font-style: normal;
+          font-weight: 420;
+          font-size: 16px;
+          line-height: 140%;
+          /* or 22px */
+
+          display: flex;
+          align-items: center;
+          letter-spacing: 0.04em;
+
+          /* $c-gray/$c-gray-darkest */
+
+          color: #000000;
+        }
+     }
+
+   }
+
+  }
+  :global(.view-more){
+    width: 167px;
+    height: 45px;
+    background-color: white;
+    border: 1px solid black;
+    border-radius: 0;
+    text-decoration: none;
+    outline: none;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 30px;
+    a{
+     text-decoration: none;
+     font-family:  var(--font-global);
+     font-style: normal;
+     font-weight: 420;
+     font-size: 14px;
+     line-height: 140%;
+     /* identical to box height, or 20px */
+
+     display: flex;
+     align-items: center;
+     text-align: center;
+     letter-spacing: 0.1em;
+     text-transform: uppercase;
+
+     /* $c-gray/$c-gray-darkest */
+
+     color: #000000;
+    }
+  }
+}

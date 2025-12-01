@@ -1,0 +1,35 @@
+{
+  "store.custom#contact-us": {
+    "blocks": ["react-contact-us-page"]
+  },
+
+  "react-contact-us-page": {
+    "title": "Conteúdo página fale conosco",
+    "props": {
+      "Title": "react-institutional-title#contact-us",
+      "title": "Quer falar com a Mahogany?",
+      "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Tincidunt diam porttitor viverra praesent. Sit ultrices consequat molestie cras dui, accumsan nibh tortor.",
+      "contacts": {
+        "title": "Ou se preferir, acesse nossos outros canais",
+        "sub_title": "Atendimento",
+        "description": "Atendimento de segunda à \n sexta, das 8:30h às 18:30.",
+        "contacts": [
+          {
+            "title": "Telefone",
+            "text": "0800 504 0106"
+          },
+          {
+            "title": "E-mail",
+            "text": "sac@mahogany.com.br"
+          }
+        ]
+      }
+    }
+  },
+
+  "react-institutional-title#contact-us": {
+    "props": {
+      "title": "Envie uma mensagem"
+    }
+  }
+}

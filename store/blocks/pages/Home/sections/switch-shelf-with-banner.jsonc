@@ -1,0 +1,40 @@
+{
+  "react-switch-shelf-with-banner#fragance": {
+    "props": {
+      "title": "fragrâncias que encantam",
+      "banner": {
+        "desktop": {
+          "img": "assets/images/banner-switch-shelf-fragance.png",
+          "alt": "banner"
+        },
+        "mobile": {
+          "img": "assets/images/banner-switch-shelf-fragance-mobile.png",
+          "alt": "banner"
+        },
+        "position": "left"
+      },
+      "items": [],
+      "className": "fragance-shelf"
+    },
+    "blocks": ["product-summary.shelf#default"]
+  },
+  "react-switch-shelf-with-banner#hair": {
+    "props": {
+      "title": "Seu cabelo ainda mais perfeito",
+      "banner": {
+        "desktop": {
+          "img": "assets/images/banner-switch-shelf-hair.png",
+          "alt": "banner"
+        },
+        "mobile": {
+          "img": "assets/images/banner-switch-shelf-hair-mobile.png",
+          "alt": "banner"
+        },
+        "position": "right"
+      },
+      "items": [],
+      "className": "hair-shelf"
+    },
+    "blocks": ["product-summary.shelf#default"]
+  }
+}

@@ -1,0 +1,82 @@
+/* Todas as classes devem ter global */
+/* importado em styles/vtex.store-components.scss */
+:global(.navbar-tennisbar) {
+  width: 100%;
+  height: auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0 10px; }
+  :global(.navbar-tennisbar) :global(.navbar-nav) {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0; }
+    @media (min-width: 1024px) {
+      :global(.navbar-tennisbar) :global(.navbar-nav) {
+        gap: 20px; } }
+    @media (min-width: 1800px) {
+      :global(.navbar-tennisbar) :global(.navbar-nav) {
+        gap: 50px; } }
+    :global(.navbar-tennisbar) :global(.navbar-nav) ul {
+      flex-wrap: wrap;
+      display: flex;
+      flex-direction: column;
+      column-gap: 20px; }
+    :global(.navbar-tennisbar) :global(.navbar-nav) > li {
+      list-style: none;
+      padding: 0;
+      font-family: var(--font-global);
+      font-size: 14px;
+      font-style: normal;
+      font-weight: 400;
+      line-height: 20px;
+      letter-spacing: 0.1em;
+      text-align: left;
+      cursor: pointer; }
+      :global(.navbar-tennisbar) :global(.navbar-nav) > li a {
+        color: white;
+        font-family: var(--font-global);
+        font-size: 14px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 20px;
+        letter-spacing: 0.1em;
+        text-align: left;
+        text-decoration: none;
+        text-transform: uppercase; }
+        @media (max-width: 1440px) {
+          :global(.navbar-tennisbar) :global(.navbar-nav) > li a {
+            font-size: 14px; } }
+      :global(.navbar-tennisbar) :global(.navbar-nav) > li :global(.react-tennisbar-menu) {
+        display: none;
+        cursor: default; }
+      :global(.navbar-tennisbar) :global(.navbar-nav) > li:hover > a {
+        font-weight: 700;
+        color: black; }
+        :global(.navbar-tennisbar) :global(.navbar-nav) > li:hover > a > a {
+          color: black; }
+      :global(.navbar-tennisbar) :global(.navbar-nav) > li:hover :global(.react-tennisbar-menu) {
+        display: flex; }
+        :global(.navbar-tennisbar) :global(.navbar-nav) > li:hover :global(.react-tennisbar-menu):hover {
+          display: flex; }
+    @media (max-width: 1440px) {
+      :global(.navbar-tennisbar) :global(.navbar-nav) {
+        padding: 0; }
+        :global(.navbar-tennisbar) :global(.navbar-nav) > li {
+          margin: 0 14px;
+          padding: 14px 0;
+          font-size: 14px; }
+          :global(.navbar-tennisbar) :global(.navbar-nav) > li a {
+            font-size: 14px; } }
+  @media (max-width: 1280px) {
+    :global(.navbar-tennisbar) {
+      background: transparent;
+      position: relative; } }
+
+:global(.vtex-store-drawer-0-x-drawerContent--menu-mobile) {
+  overflow-y: initial; }
+
+@media (max-width: 1024px) {
+  :global(.navbar-tennisbar) {
+    height: 100vh; } }

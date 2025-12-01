@@ -1,0 +1,68 @@
+:global(.MuiAccordionSummary-root) {
+  display: flex;
+  position: relative;
+  align-items: center;
+}
+
+:global(.MuiAccordionSummary-content) {
+  display: flex;
+  flex-grow: 1;
+}
+
+:global(.MuiIconButton-edgeEnd) {
+  margin-right: 0 !important;
+  padding-right: 0;
+}
+
+:gloabl(.MuiCollapse-hidden) {
+  visibility: hidden;
+}
+
+:global(.MuiCollapse-root) {
+  overflow: hidden;
+  height: 0;
+}
+
+:global(.react-accordion-container) {
+  width: 100%;
+}
+
+:global(.react-accordion-container .MuiAccordion-root) {
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+:global(.react-accordion-container .MuiAccordion-root .MuiAccordionSummary-root) {
+  padding: 0;
+  min-height: 40px;
+}
+
+:global(.react-accordion-container .MuiAccordion-root .MuiAccordionSummary-content) {
+  margin: 10px 0;
+  margin-bottom: 20px;
+}
+
+:global(.react-accordion-summary) {
+  font-family: Poppins;
+  font-style: normal;
+  font-weight: normal;
+  font-size: 12px;
+  line-height: 20px;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: #000000;
+}
+
+:global(.react-accordion-container .MuiAccordion-root  .MuiAccordionDetails-root) {
+  padding: 10px 0;
+}
+
+:global(.react-accordion-details) {
+  color: #262423;
+  font-size: 1rem;
+  font-family: "Poppins";
+  font-weight: 300;
+  padding: 10px 0;
+  margin: 0;
+}

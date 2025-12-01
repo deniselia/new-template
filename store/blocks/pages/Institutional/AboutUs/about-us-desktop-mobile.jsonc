@@ -1,0 +1,50 @@
+{
+  "store.custom#about-us": {
+    "blocks": ["react-about-us-page"]
+  },
+
+  "react-about-us-page": {
+    "title": "Sobre a Mahogany",
+    "props": {
+      "BannerTop": "react-banner-institutional#sobre-a-marca",
+      "intro": {
+        "title": "Nosso Propósito",
+        "description": "A Mahogany está presente em todo o Brasil e se expandindo na América Latina com a missão de transformar vidas através de sensações e resultados proporcionados por seus 250 produtos disponíveis em mais de 200 franquias, com milhares de consultoras e também em sua loja virtual."
+      },
+      "banners": [
+        {
+          "title": "A mahogany",
+          "text": "A Mahogany é uma empresa orgulhosamente brasileira, fundada em 1991 por Jaime Drummond. Desde seu princípio, tem como valores a qualidade, a tecnologia, a intensidade, a sofisticação e muita personalidade. Com estes pilares reconhecidos por seu público. Para a Mahogany, a ética e a responsabilidade são pilares fundamentais de seu negócio: desde sua criação nunca fez teste em animais e o incentivo às comunidades locais e o respeito ao meio-ambiente são vitais.",
+          "alt": "A mahogany",
+          "banner": "assets/images/institucional/institucional-banner-1.png"
+        },
+        {
+          "title": "Nossa história",
+          "text": "Uma das principais empresas do mercado que, desde 1991, produz cosméticos de alto padrão desenvolvidos junto com as principais casas de fragrâncias internacionais. Em seu amplo portfólio, que conta com mais de 50 fragrâncias masculinas e femininas, é possível encontrar o produto certo para todos os momentos. A marca exalta a essência da liberdade, paixão, aventura e, principalmente, da vitalidade. Por meio de seus itens, busca proporcionar experiências sensoriais que revigoram e transmitem a sensação do “verdadeiramente vivo”, melhorando o estado de espírito e a certeza de que sempre é possível despertar a sua melhor versão. Em 2006, a Mahogany entrou para o segmento de franquias e, entre lojas próprias e de franqueados, já soma mais de 200 operações. Atualmente, os produtos Mahogany podem ser encontrados nas lojas da marca em todo o Brasil e no Chile, na loja virtual e também por meio de consultoras de venda direta.",
+          "alt": "Nossa história",
+          "banner": "assets/images/institucional/institucional-banner-2.png"
+        }
+      ],
+      "Contact": "rich-text#contact",
+      "Work": "rich-text#work",
+      "BePartOfIt": "react-be-part-of-it"
+    }
+  },
+
+  "rich-text#contact": {
+    "props": {
+      "textAlignment": "CENTER",
+      "textPosition": "CENTER",
+      "text": "## Sala de Imprensa\n\n Envie um e-mail para [imprensa@mahogany.com.br](mailto:imprensa@mahogany.com.br) para direcionarmos ao setor responsável.",
+      "blockClass": "contact"
+    }
+  },
+  "rich-text#work": {
+    "props": {
+      "textAlignment": "CENTER",
+      "textPosition": "CENTER",
+      "text": "## Trabalhe na Mahogany\n\n Envie seu CV para [rh@mahogany.com.br](mailto:rh@mahogany.com.br). Em caso de vagas disponíveis, entraremos em contato.",
+      "blockClass": "work"
+    }
+  }
+}

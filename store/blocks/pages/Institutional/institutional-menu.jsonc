@@ -1,0 +1,30 @@
+{
+  "react-institutional-menu": {
+    "props": {
+      "menu": [
+        {
+          "title": "Sobre a Marca",
+          "link": "/institucional/sobre-a-marca"
+        },
+        {
+          "title": "Política de Devoluções",
+          "link": "/institucional/politicas-de-devolucoes"
+        },
+        {
+          "title": "Termos de Uso",
+          "link": "/institucional/termos-de-uso"
+        },
+        {
+          "title": "Dúvidas Frequentes",
+          "link": "/institucional/duvidas-frequentes"
+        },
+        {
+          "title": "Fale Conosco",
+          "link": "/institucional/fale-conosco"
+        }
+      ],
+
+      "menuButtonTitle": "Menu institucional"
+    }
+  }
+}

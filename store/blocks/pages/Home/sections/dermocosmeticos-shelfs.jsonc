@@ -1,0 +1,14 @@
+{
+  "react-shelf#dermocosmeticos": {
+    "props": {
+      "VtexShelf": "list-context.product-list#best-sellers-shelf",
+      "className": "shelf-default",
+      "title": "DERMOCOSMÉTICOS"
+    }
+  },
+
+  "list-context.product-list#dermocosmeticos": {
+    "blocks": ["product-summary.shelf#default"],
+    "children": ["slider-layout#default"]
+  }
+}

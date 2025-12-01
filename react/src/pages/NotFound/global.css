@@ -1,0 +1,204 @@
+.react-tennisbar-notfound {
+  position: relative;
+  padding: 0 50px;
+}
+
+.notfound__search-bar {
+  padding-top: 50px;
+}
+
+.notfound__search-bar--content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.notfound__search-bar--title h3,
+.notfound__search-bar--sub-title {
+  font-family: var(--font-global);
+  font-style: normal;
+  font-weight: normal;
+  font-size: 24px;
+  line-height: 28px;
+
+  /* identical to box height, or 36px */
+  text-align: center;
+  letter-spacing: 0.04em;
+
+  /* $c-gray/$c-gray-darker */
+  color: #000;
+
+  margin-block-start: 0;
+  margin-block-end: 0;
+}
+
+.notfound__search-bar--title.search h3,
+.notfound__search-bar--sub-title {
+  font-size: 24px;
+}
+
+.notfound__search-bar--sub-title {
+  margin: 0;
+}
+
+.notfound__search-bar--name {
+  display: flex;
+  margin: 20px 0;
+  font-family: var(--font-global);
+  color: #000;
+}
+
+.notfound__search-bar--name h1 {
+  font-family: var(--font-global);
+  font-style: normal;
+  font-weight: bold;
+  font-size: 20px;
+  line-height: 120%;
+  text-align: center;
+  text-transform: uppercase;
+  color: #000;
+  margin-block-start: 0;
+  margin-block-end: 0;
+}
+
+@media (min-width: 1024px) {
+  .notfound__search-bar--name h1 {
+    font-size: 24px;
+  }
+}
+
+.notfound__search-bar--content .vtex-store-components-3-x-searchBarContainer {
+  padding: 0;
+  margin-top: 20px;
+}
+
+.notfound__search-bar--content
+  .vtex-store-components-3-x-searchBarContainer
+  .vtex-input-prefix__group {
+  height: 40px;
+  background: #ffffff;
+  border: 1px solid #D8D7D7;
+  box-sizing: border-box;
+  border-radius: 0;
+  color: #000000;
+}
+
+.notfound__search-bar--content
+  .vtex-store-components-3-x-searchBarContainer
+  .vtex-styleguide-9-x-input {
+  padding: 0 15px;
+  font-family: var(--font-global);
+  font-size: 12px;
+  line-height: 100%;
+  letter-spacing: 0.04em;
+  color: #000000;
+}
+
+.notfound__search-bar--content
+  .vtex-store-components-3-x-searchBarContainer
+  .vtex-styleguide-9-x-input::placeholder {
+    font-size: 14px;
+    color: #8c8b89;
+  }
+
+.notfound__search-bar--content
+  .vtex-store-components-3-x-searchBarContainer
+  .vtex-input__suffix {
+  padding: 0;
+  height: 100%;
+}
+
+.notfound__search-bar--content
+  .vtex-store-components-3-x-searchBarContainer
+  .vtex-input__suffix
+  > div
+  > div {
+  display: none;
+}
+
+.notfound__search-bar--content
+  .vtex-store-components-3-x-searchBarContainer
+  .vtex-input__suffix
+  span
+  svg {
+  display: none;
+}
+
+.notfound__search-bar--content
+  .vtex-store-components-3-x-searchBarContainer
+  .vtex-input__suffix
+  span.pointer.pl4.c-link.flex {
+  padding: 14px 15px;
+  width: 12px;
+  background-image: url(./icon-search.svg);
+  background-repeat: no-repeat;
+  background-size: 12px;
+  background-position: center;
+}
+
+.notfound__shelf {
+  padding: 80px 0;
+}
+
+@media screen and (max-width: 1024px) {
+  .react-tennisbar-notfound {
+    padding: 0 16px;
+  }
+
+  .notfound__search-bar {
+    padding-top: 30px;
+  }
+
+  .notfound__search-bar--title h3 {
+    font-size: 24px;
+    max-width: 288px;
+    margin: 0 auto;
+    text-align: center;
+  }
+
+  .notfound__search-bar--title.search h3,
+  .notfound__search-bar--sub-title {
+    font-size: 16px;
+  }
+
+  .notfound__shelf {
+    padding: 20px 0;
+  }
+}
+
+.react-tennisbar-notfound .vtex-slider-layout-0-x-paginationDot {
+  transition: all 0.3s linear;
+}
+
+.react-tennisbar-notfound .react-tennisbar-shelf h2 {
+  font-family: var(--font-global);
+  font-style: normal;
+  font-weight: normal;
+  font-size: 24px;
+  line-height: 120%;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #000;
+  margin: 0 0 10px;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.react-tennisbar-notfound .react-tennisbar-shelf p {
+  font-family: var(--font-global);
+  font-style: normal;
+  font-weight: normal;
+  font-size: 14px;
+  line-height: 140%;
+  text-align: center;
+  letter-spacing: 0.1em;
+  color: #000;
+  display: none;
+}
+
+@media (min-width: 1024px) {
+  .react-tennisbar-notfound .react-tennisbar-shelf p {
+    display: flex;
+  }
+}

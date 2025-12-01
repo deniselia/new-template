@@ -1,0 +1,14 @@
+.react-image-sku {
+  display: flex;
+  flex-wrap: wrap;
+  max-width: 100%;
+  width: 100%;
+  gap: 5px; }
+  .react-image-sku a {
+    cursor: pointer; }
+    .react-image-sku a.selectedItem img {
+      border-bottom: 2px solid #000; }
+    .react-image-sku a img {
+      width: 64px;
+      height: auto;
+      border-bottom: 2px solid transparent; }

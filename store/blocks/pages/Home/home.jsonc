@@ -1,0 +1,38 @@
+{
+  "store.home": {
+    "blocks": ["react-home-page"]
+  },
+
+  "react-home-page": {
+    "title": "Títulos e textos das seções Home (clicar para alterar)",
+    "props": {
+      "BannerSlider_v1": "react-imageWithButtonAndTextSlider#home1",
+      "BestSellersShelf": "react-shelf#best-sellers-shelf",
+      "EnchantedFragance": "react-switch-shelf-with-banner#fragance",
+      "BeautifulHair": "react-switch-shelf-with-banner#hair",
+      "SelectCategoryByGender": "react-select-category-by-gender",
+      "SelectByStyle": "react-select-by-style",
+      "SocialNetworks": "react-social-networks",
+      "initialBanners": [
+        { "img": "assets/images/initial-banner1.png", "link": "#" },
+        { "img": "assets/images/initial-banner2.png", "link": "#" },
+        { "img": "assets/images/initial-banner3.png", "link": "#" }
+      ],
+      "BePartOfIt": "react-be-part-of-it",
+      "IncredibleDiscountsShelf": "react-shelf#best-discounts",
+      "DermocosmeticosShelf": "react-shelf#dermocosmeticos",
+      "NewsletterModal": "react-newsletter-modal#home",
+      "middleBanner": {
+        "link": "#",
+        "desktop": {
+          "img": "assets/images/middle-banner.png",
+          "alt": "banner"
+        },
+        "mobile": {
+          "img": "assets/images/middle-banner-mobile.png",
+          "alt": "banner"
+        }
+      }
+    }
+  }
+}

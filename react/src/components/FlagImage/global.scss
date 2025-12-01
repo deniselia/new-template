@@ -1,0 +1,37 @@
+:global(.vtex-flex-layout-0-x-flexRowContent--shelf_image) {
+  :global(.vtex-flex-layout-0-x-stretchChildrenWidth) {
+    padding: 0;
+
+    &:nth-child(1){
+      width: auto !important;
+      position: absolute;
+      z-index: 1;
+      top: 10px;
+      left: 10px;
+    }
+
+    :global(.flag-image-wrapper) {
+      width: 80px;
+    }
+  }
+}
+
+:global(.vtex-search-result-3-x-gallery--search) {
+  :global(.vtex-flex-layout-0-x-flexRowContent--shelf_image) {
+    :global(.vtex-flex-layout-0-x-stretchChildrenWidth) {
+      padding: 0;
+
+      &:nth-child(1){
+        width: auto !important;
+        position: absolute;
+        z-index: 1;
+        top: 10px;
+        left: 10px;
+      }
+    }
+
+    :global(.flag-image-wrapper) {
+      width: 80px;
+    }
+  }
+}

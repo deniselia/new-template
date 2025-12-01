@@ -1,0 +1,121 @@
+.flexRow {
+  &--stores-menu {
+    margin-top: 30px;
+  }
+
+  &--detail-container {
+    @media only screen and (min-width: 1025px) {
+      margin: 30px auto 80px;
+    }
+
+    :global(.vtex-store-components-3-x-container) {
+      @media only screen and (min-width: 1026px) {
+        max-width: 1920px;
+        width: 100%;
+        margin: 0 auto;
+        padding: 0 50px;
+      }
+    }
+
+    .flexRowContent {
+      &--detail-container {
+        position: relative;
+        flex-direction: column;
+        align-items: flex-start;
+
+        .stretchChildrenWidth {
+          @media only screen and (max-width: 1024px) {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+          }
+        }
+
+        .flexRowContent--map {
+          flex-direction: column;
+        }
+      }
+
+      &--detail-informations {
+        flex-direction: column;
+        padding: 30px;
+
+        @media only screen and (max-width: 1024px) {
+          background: #ffffff;
+          margin-top: 30px;
+          border-radius: 6px;
+          padding: 0 15px;
+        }
+
+        :global(.vtex-store-locator-0-x-backlinkContainer) {
+          padding-bottom: 20px;
+          border-bottom: 1px solid #f1f1f1;
+          margin-bottom: 30px;
+          display: flex;
+          align-items: center;
+
+          :global(.vtex-store-locator-0-x-backlink) {
+            font-family: var(--font-global);
+            font-size: 12px;
+            text-decoration: underline;
+            color: #84754e;
+            padding-left: 14px;
+
+            &::first-letter {
+              text-transform: uppercase;
+            }
+          }
+
+          &::before {
+            content: url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAFWSURBVHgBrZQxTsMwFIaf04Y5R+gCXWGlDE1ZWFrlBsANgkqEEEhNCKhCIJUbwA2IBAMsTRnoylymcoOobDjY+AlFQokJNu23WPKzPj0//XoA/6DnOtbpftuV1QhogjLTZDEHsFI6WwuuRsnPehU06B84NcZZzIQtpR92XqbVYVH2MJW9M3RknENSJlMSnnnO6idjLyijdFYq+1MYdp0mBxYT4NG3rDizPL/O8MRr7xhAroXs5ujibhcUkXaIGUMZcObryKTC0Ov4QMgAZceX9wFoUhASDhxPTvRDj1TyF8Px5Km1XhdNEt9uLJN4/DoCDSqyS5RuNlbexAcGrY26NXyePIIipd/C2BCD3YopRCl935srNhkYbACUZsEulyoNvu9u1Zi5FDPxOiWGHZxH07mEOlKtaKhIlbZNxqFYDIbYNiKrSVVsn57btGAR4NYOu51tWe0LHx6zyOVdJsQAAAAASUVORK5CYII=");
+          }
+        }
+
+        :global(.vtex-store-locator-0-x-storeName) {
+          font-family: var(--font-global);
+          font-weight: bold;
+          font-size: 16px;
+          color: #000;
+          text-align: center;
+          text-transform: uppercase;
+        }
+
+        :global(.vtex-store-locator-0-x-addressContainer) {
+          display: flex;
+          margin-bottom: 10px;
+          width: 100%;
+          align-items: center;
+          justify-content: center;
+
+          :global(.vtex-store-locator-0-x-addressLabel) {
+            display: none;
+          }
+
+          :global(.vtex-store-locator-0-x-addressLink) {
+            font-family: var(--font-global);
+            font-size: 12px;
+            color: #000;
+          }
+        }
+      }
+    }
+
+    .stretchChildrenWidth {
+      width: 100% !important;
+    }
+
+    .flexRow {
+      &--detail-informations {
+        @media only screen and (min-width: 1026px) {
+          position: absolute;
+          top: 30px;
+          left: 30px;
+          z-index: 1;
+          height: auto;
+          background-color: #ffffff;
+          max-width: 419px;
+        }
+      }
+    }
+  }
+}

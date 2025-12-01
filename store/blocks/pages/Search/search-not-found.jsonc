@@ -1,0 +1,8 @@
+{
+  "search-not-found-layout#search": {
+    "children": ["react-404-page#search"]
+  },
+  "search-not-found-layout#product": {
+    "children": ["react-404-page#product"]
+  }
+}

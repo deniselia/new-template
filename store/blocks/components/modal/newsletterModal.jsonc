@@ -1,0 +1,71 @@
+{
+  "react-newsletter-modal#home": {
+    "title": "Newsletter Modal",
+    "props": {
+      "image": "assets/images/newsletter_modal.png",
+      "title": "Cadastre-se e ganhe 10% de desconto em sua primeira compra.",
+      "discount_conditions_text": "",
+      "mobile_image": "assets/images/newsletter_modal_mobile.png",
+      "close_button_image": "assets/images/X.png",
+      "Newsletter": "react-custom-newsletter"
+    }
+  },
+
+  "newsletter-form#modal-tennisbar": {
+    "title": "Newsletter",
+    "props": {
+      "SuccessState": "react-newsletter-successAndfailureBlock#success",
+      "ErrorState": "react-newsletter-successAndfailureBlock#error"
+    },
+    "children": [
+      "newsletter-input-name#modal-tennisbar",
+      "newsletter-input-email#modal-tennisbar",
+      "rich-text#modal",
+      "newsletter-submit#modal-tennisbar"
+    ]
+  },
+
+  "newsletter-input-name#modal-tennisbar": {
+    "props": {
+      "placeholderText": "Digite seu nome"
+    }
+  },
+
+  "newsletter-input-email#modal-tennisbar": {
+    "props": {
+      "placeholderText": "Digite seu email"
+    }
+  },
+
+  "newsletter-submit#modal-tennisbar": {
+    "props": {
+      "submitButtonLabel": "ASSINAR AGORA"
+    }
+  },
+
+  "react-newsletter-successAndfailureBlock#success": {
+    "title": "Modal de sucesso",
+    "props": {
+      "image": "assets/images/success.svg",
+      "title": "Cadastro realizado com sucesso!",
+      "description": "",
+      "isSuccess": true
+    }
+  },
+
+  "rich-text#modal": {
+    "props": {
+      "text": "*Cupom não válido para produtos da categoria sale"
+    }
+  },
+
+  "react-newsletter-successAndfailureBlock#error": {
+    "title": "Modal de erro",
+    "props": {
+      "image": "assets/images/error.svg",
+      "title": "Ocorreu um erro!",
+      "description": "E-mail já cadastrado.",
+      "isSuccess": false
+    }
+  }
+}

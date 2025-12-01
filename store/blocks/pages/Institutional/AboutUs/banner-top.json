@@ -1,0 +1,13 @@
+{
+  "react-banner-institutional#sobre-a-marca": {
+    "title": "Banner top",
+    "props": {
+      "blockClass": "banner",
+      "bannerTop": {
+        "url": "assets/images/institucional/institucional-banner-top.png",
+        "mobileUrl": "assets/images/institucional/institucional-banner-top-mob.png",
+        "alt": "Banner"
+      }
+    }
+  }
+}

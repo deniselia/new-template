@@ -1,0 +1,45 @@
+{
+  "react-social-networks": {
+    "props": {
+      "title": "SIGA-NOS NAS REDES SOCIAS!",
+      "items": [
+        {
+          "banner": {
+            "desktop": {
+              "img": "assets/images/insta-network.png",
+              "alt": "banner"
+            },
+            "mobile": {
+              "img": "assets/images/insta-network-mobile.png",
+              "alt": ""
+            }
+          }
+        },
+        {
+          "banner": {
+            "desktop": {
+              "img": "assets/images/facebook-network.png",
+              "alt": "banner"
+            },
+            "mobile": {
+              "img": "assets/images/facebook-network-mobile.png",
+              "alt": ""
+            }
+          }
+        },
+        {
+          "banner": {
+            "desktop": {
+              "img": "assets/images/yt-network.png",
+              "alt": "banner"
+            },
+            "mobile": {
+              "img": "assets/images/yt-network-mobile.png",
+              "alt": ""
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,227 @@
+.newsletterModal-overlay {
+  position: fixed;
+  z-index: 4;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(18, 18, 20, 0.8);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 45657;
+  .newsletterModal {
+    width: 950px;
+    height: 450px;
+    position: relative;
+    background: black;
+    outline: none;
+    display: flex;
+
+
+    .text {
+      display: flex;
+      flex-direction: column;
+      position: relative;
+      align-items: center;
+      justify-content: center;
+      box-sizing: border-box;
+      padding: 65px;
+      color: #2b2b2b;
+
+      > h2 {
+        font-family:var(--font-global);
+        font-style: normal;
+        font-weight: 700;
+        font-size: 16px;
+        line-height: 120%;
+        /* or 29px */
+
+        display: flex;
+        align-items: center;
+        text-align: center;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+
+        /* $c/theme */
+
+        color: #FFFFFF;
+
+        @media (min-width: 1024px){
+          font-size: 24px;
+        }
+      }
+
+      form {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+
+        .vtex-store-newsletter-1-x-nameInputContainer div,
+        .vtex-store-newsletter-1-x-emailInputContainer div {
+          border: 0;
+          padding: 0 10px;
+          border-bottom: 1px solid #7e7f88;
+          border-radius: 0;
+          margin: 0;
+
+          &.vtex-input__error {
+            font-family: "Josefin Sans";
+            font-size: 12px;
+            font-style: normal;
+            font-weight: 400;
+            line-height: 17px;
+            letter-spacing: 0.04em;
+            text-align: left;
+            margin-top: 5px;
+            border: 0;
+          }
+        }
+
+        .vtex-store-newsletter-1-x-emailInputContainer div {
+          margin-top: 10px;
+        }
+
+        input {
+          color: white;
+          background: transparent;
+
+          font-family: var(--font-global);
+          font-style: normal;
+          font-weight: 390;
+          font-size: 14px;
+          line-height: 140%;
+          /* identical to box height, or 20px */
+
+          display: flex;
+          align-items: center;
+          letter-spacing: 0.04em;
+
+          /* $c/white */
+
+          color: #FFFFFF;
+          border-radius: 0;
+          padding: 0;
+          border: 0;
+        }
+
+        .vtex-store-newsletter-1-x-formSubmitContainer {
+          margin-top: 50px;
+          button.vtex-button {
+            background: black;
+            color: white;
+            font-family: var(--font-global);
+            font-style: normal;
+            font-weight: 700;
+            font-size: 14px;
+            letter-spacing: 0.04em;
+            text-transform: uppercase;
+            text-align: center;
+            border: 1px solid #fff;
+            border-radius: 0;
+            width: 100%;
+          }
+
+          .vtex-button__label {
+            padding-bottom: 0;
+          }
+        }
+      }
+
+      .disclaimer {
+        margin-top: 5px;
+        display: none;
+        width: 100%;
+        font-family: "Montserrat";
+        font-size: 12px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 15px;
+        letter-spacing: 0em;
+        text-align: left;
+      }
+
+      .mid-text{
+        font-family: var(--font-global);
+        font-style: normal;
+        font-weight: 390;
+        font-size: 14px;
+        line-height: 140%;
+        /* or 20px */
+
+        letter-spacing: 0.04em;
+
+        /* $c/white */
+
+        color: #FFFFFF;
+        margin: 0;
+      }
+    }
+
+    .close {
+      cursor: pointer;
+      background: transparent;
+      border: 0;
+      width: 100%;
+      text-align: right;
+
+      @media (min-width: 700px){
+        position: absolute;
+        top: 15px;
+        right: 15px;
+        z-index: 1;
+      }
+    }
+  }
+
+  @media (max-width: 850px) {
+    .newsletterModal .text {
+      padding: 20px;
+    }
+  }
+
+  @media (max-width: 700px) {
+    .newsletterModal {
+      flex-direction: column;
+      max-width: 90vw;
+      width: 60vw;
+      height: auto;
+
+      .text {
+        padding: 10px 20px 30px 20px;
+
+        h2 {
+          margin-top: 0;
+          font-size: 20px;
+          line-height: 24px;
+        }
+
+        form {
+          .vtex-store-newsletter-1-x-formSubmitContainer {
+            margin-top: 10px;
+          }
+        }
+      }
+    }
+  }
+
+  @media (max-width: 500px) {
+    .newsletterModal {
+      width: 80vw;
+
+      .text {
+        h2 {
+          font-size: 1.25rem;
+        }
+
+        .disclaimer {
+          font-size: 0.875rem;
+        }
+
+        button.vtex-button {
+          font-size: 0.75rem;
+        }
+      }
+    }
+  }
+}

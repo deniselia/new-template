@@ -1,0 +1,122 @@
+$this: ".institutional__card";
+
+.aboutus_sustainability {
+  #{$this} {
+    @media screen and (min-width: 1025px) {
+      //desktop and above
+      padding: 0 105px;
+    }
+
+    h1 {
+      font-size: 24px;
+      margin: 0 auto;
+      font-family: "Gotham", serif;
+      font-weight: normal;
+      text-align: center;
+      margin-bottom: 30px;
+      max-width: 301px;
+
+      @media screen and (min-width: 1025px) {
+        //desktop and above
+        font-size: 30px;
+        margin-bottom: 60px;
+      }
+    }
+
+    &--sustainability {
+      display: grid !important;
+      grid-template-columns: 50% 50%;
+      align-items: center;
+      justify-content: center;
+      padding: 30px 15px;
+      min-height: 308px;
+
+      @media screen and (min-width: 1025px) {
+        //desktop and above
+        padding: 50px 60px;
+      }
+
+      &:nth-of-type(odd) {
+        background-color: #f7f7f9;
+      }
+    }
+
+    &--icon {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+
+      img {
+        max-height: 100px;
+      }
+    }
+
+    &--desc {
+      @media screen and (max-width: 1024px) {
+        //tablet and above
+        padding: 0 15px;
+      }
+      p {
+        margin: 0;
+        font-size: 12px;
+        text-align: center;
+        color: #000;
+        line-height: 16px;
+
+        @media screen and (min-width: 1025px) {
+          //desktop and above
+          font-size: 14px;
+        }
+      }
+    }
+  }
+
+  .institutional {
+    &__cards {
+      @media screen and (min-width: 1025px) {
+        //desktop and above
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+  }
+}
+
+.slick-dots {
+  display: block;
+
+  width: 100%;
+  padding: 0;
+  margin: 30px 0 40px;
+
+  list-style: none;
+
+  text-align: center;
+}
+.slick-dots li {
+  position: relative;
+  display: inline-block;
+  width: 8px;
+  height: 5px;
+  margin: 0 5px;
+  padding: 0;
+  cursor: pointer;
+  transition: width 0.3s ease-in-out;
+}
+.slick-dots li button {
+  font-size: 0;
+  line-height: 0;
+
+  display: block;
+
+  width: 100%;
+  height: 100%;
+
+  border: 0;
+  outline: none;
+  background: #000;
+}
+
+.slick-dots li.slick-active {
+  width: 61px;
+}

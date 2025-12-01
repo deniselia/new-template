@@ -1,0 +1,29 @@
+.banner {
+  width: 100%; }
+  .banner .box__banner {
+    max-width: 1920px;
+    width: 100%;
+    margin: 0 auto;
+    position: relative; }
+    .banner .box__banner--title {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(0, 0, 0, 0.2);
+      display: flex;
+      align-items: center;
+      justify-content: center; }
+      .banner .box__banner--title h1 {
+        margin: 0 auto;
+        max-width: 176px;
+        text-align: center;
+        font-size: 24px;
+        font-weight: normal;
+        color: #fff;
+        font-family: "Gotham", serif; }
+        @media screen and (min-width: 1025px) {
+          .banner .box__banner--title h1 {
+            max-width: 100%;
+            font-size: 36px; } }
+    .banner .box__banner img {
+      width: 100%; }

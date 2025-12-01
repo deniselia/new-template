@@ -1,0 +1,92 @@
+$this: ".institutional";
+
+#{$this} {
+  &-body {
+    display: flex;
+
+    .menu-wrapper {
+      margin-top: 30px;
+      padding: 0 16px;
+      width: 100%;
+      display: none;
+
+      @media (min-width: 1024px) {
+        margin: 0;
+        margin-top: 15px;
+      }
+    }
+
+    > div.content {
+      width: 100%;
+      margin: 0 auto;
+      padding: 16px;
+      display: flex;
+
+      @media (min-width: 1024px) {
+        width: 65%;
+      }
+
+      .vtex-rich-text-0-x-heading {
+        font-family: var(--font-global);
+        font-style: normal;
+        font-weight: bold;
+        font-size: 14px;
+        line-height: 140%;
+
+        letter-spacing: 0.1em;
+
+        color: #5a5b61;
+      }
+      .vtex-rich-text-0-x-container {
+        font-family: var(--font-global);
+        font-style: normal;
+        font-size: 16px;
+        line-height: 140%;
+
+        letter-spacing: 0.1em;
+
+        color: #000;
+      }
+
+      .vtex-rich-text-0-x-link {
+        color: inherit;
+        outline: none;
+        cursor: pointer;
+        text-decoration: none;
+      }
+
+      .vtex-rich-text-0-x-list {
+        padding: 0;
+        margin-left: 25px;
+        text-align: left;
+      }
+
+      .vtex-rich-text-0-x-paragraph {
+        margin: 20px 0;
+        line-height: 22px;
+
+        letter-spacing: 0.1em;
+      }
+    }
+  }
+  &__content {
+    margin: 40px auto;
+
+    @media screen and (min-width: 1025px) {
+      //desktop and above
+      margin: 37px auto 80px;
+    }
+
+    &--block {
+      h1,
+      p {
+        margin: 0;
+        padding: 10px 0;
+        font-family: "PT Sans", sans-serif;
+        font-size: 14px;
+        line-height: 19px;
+        color: #000;
+      }
+    }
+  }
+}

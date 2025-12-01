@@ -1,0 +1,127 @@
+/* Todas as classes devem ter global */
+/* importado em styles/vtex.store-components.scss */
+
+:global(.navbar-tennisbar) {
+  width: 100%;
+  height: auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0 10px;
+
+  :global(.navbar-nav) {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+
+    @media (min-width: 1024px){
+      gap: 20px;
+    }
+
+    @media (min-width: 1800px){
+      gap: 50px;
+    }
+
+
+
+    ul {
+      flex-wrap: wrap;
+      display: flex;
+      flex-direction: column;
+      column-gap: 20px;
+
+
+    }
+
+    > li {
+      list-style: none;
+      padding: 0;
+      font-family: var(--font-global);
+      font-size: 14px;
+      font-style: normal;
+      font-weight: 400;
+      line-height: 20px;
+      letter-spacing: 0.1em;
+      text-align: left;
+      cursor: pointer;
+      // margin: 0 30px;
+
+      a{
+        color: white;
+        font-family: var(--font-global);
+        font-size: 14px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 20px;
+        letter-spacing: 0.1em;
+        text-align: left;
+        text-decoration: none;
+        text-transform: uppercase;
+        @media (max-width: 1440px) {
+          font-size: 14px;
+        }
+
+
+      }
+
+      :global(.react-tennisbar-menu) {
+        display: none;
+        cursor: default;
+      }
+
+      &:hover {
+        > a {
+          font-weight: 700;
+          color: black;
+
+          > a {
+            color: black;
+          }
+        }
+
+        :global(.react-tennisbar-menu) {
+          display: flex;
+
+          &:hover {
+            display: flex;
+          }
+        }
+      }
+    }
+
+    // @media (max-width: 1600px) {
+    //   > li {
+    //     margin: 5px 20px;
+    //   }
+    // }
+
+    @media (max-width: 1440px) {
+      padding: 0;
+
+      > li {
+        margin: 0 14px;
+        padding: 14px 0;
+        font-size: 14px;
+
+        a {
+          font-size: 14px;
+        }
+      }
+    }
+  }
+
+  @media (max-width: 1280px) {
+    background: transparent;
+    position: relative;
+  }
+}
+
+:global(.vtex-store-drawer-0-x-drawerContent--menu-mobile){
+  overflow-y: initial;
+}
+@media (max-width: 1024px) {
+  :global(.navbar-tennisbar) {
+    height: 100vh;
+  }
+}

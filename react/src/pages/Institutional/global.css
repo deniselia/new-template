@@ -1,0 +1,61 @@
+.institutional-body {
+  display: flex; }
+  .institutional-body .menu-wrapper {
+    margin-top: 30px;
+    padding: 0 16px;
+    width: 100%;
+    display: none; }
+    @media (min-width: 1024px) {
+      .institutional-body .menu-wrapper {
+        margin: 0;
+        margin-top: 15px; } }
+  .institutional-body > div.content {
+    width: 100%;
+    margin: 0 auto;
+    padding: 16px;
+    display: flex; }
+    @media (min-width: 1024px) {
+      .institutional-body > div.content {
+        width: 65%; } }
+    .institutional-body > div.content .vtex-rich-text-0-x-heading {
+      font-family: var(--font-global);
+      font-style: normal;
+      font-weight: bold;
+      font-size: 14px;
+      line-height: 140%;
+      letter-spacing: 0.1em;
+      color: #5a5b61; }
+    .institutional-body > div.content .vtex-rich-text-0-x-container {
+      font-family: var(--font-global);
+      font-style: normal;
+      font-size: 16px;
+      line-height: 140%;
+      letter-spacing: 0.1em;
+      color: #000; }
+    .institutional-body > div.content .vtex-rich-text-0-x-link {
+      color: inherit;
+      outline: none;
+      cursor: pointer;
+      text-decoration: none; }
+    .institutional-body > div.content .vtex-rich-text-0-x-list {
+      padding: 0;
+      margin-left: 25px;
+      text-align: left; }
+    .institutional-body > div.content .vtex-rich-text-0-x-paragraph {
+      margin: 20px 0;
+      line-height: 22px;
+      letter-spacing: 0.1em; }
+
+.institutional__content {
+  margin: 40px auto; }
+  @media screen and (min-width: 1025px) {
+    .institutional__content {
+      margin: 37px auto 80px; } }
+  .institutional__content--block h1,
+  .institutional__content--block p {
+    margin: 0;
+    padding: 10px 0;
+    font-family: "PT Sans", sans-serif;
+    font-size: 14px;
+    line-height: 19px;
+    color: #000; }

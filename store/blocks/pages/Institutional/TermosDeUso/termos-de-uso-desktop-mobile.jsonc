@@ -1,0 +1,26 @@
+{
+  "store.custom#termos-de-uso": {
+    "blocks": ["react-institutional-page#termos-de-uso"]
+  },
+
+  "react-institutional-page#termos-de-uso": {
+    "title": "Conteúdo termos de uso",
+    "props": {
+      "Title": "react-institutional-title#termos-de-uso",
+      "Menu": "react-institutional-menu",
+      "Text": "rich-text#termos-de-uso"
+    }
+  },
+
+  "rich-text#termos-de-uso": {
+    "props": {
+      "text": "# Termos de uso\n lorem ipsum dolor"
+    }
+  },
+
+  "react-institutional-title#termos-de-uso": {
+    "props": {
+      "title": "Termos de uso"
+    }
+  }
+}

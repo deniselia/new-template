@@ -1,0 +1,12 @@
+{
+  "store.custom#blog-br": {
+    "blocks": [
+      "react-blog-page#br"
+    ]
+  },
+  "react-blog-page#br" : {
+    "props" : {
+      "language": "BR"
+    }
+  }
+}

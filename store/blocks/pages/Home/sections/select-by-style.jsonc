@@ -1,0 +1,37 @@
+{
+  "react-select-by-style": {
+    "props": {
+      "link": "/teste",
+      "banner": {
+        "desktop": {
+          "img": "assets/images/select-by-style-banner.png",
+          "alt": "banner"
+        },
+        "mobile": {
+          "img": "assets/images/select-by-style-banner-mobile.png",
+          "alt": "banner"
+        }
+      },
+      "items": [
+        {
+          "img": "assets/images/style-img1.png",
+          "primaryDescription": "romântica",
+          "secundaryDescription": "floral",
+          "link": "/teste"
+        },
+        {
+          "img": "assets/images/style-img2.png",
+          "primaryDescription": "sedutora",
+          "secundaryDescription": "oriental",
+          "link": "/teste"
+        },
+        {
+          "img": "assets/images/style-img3.png",
+          "primaryDescription": "alto astral",
+          "secundaryDescription": "Cítrico",
+          "link": "/teste"
+        }
+      ]
+    }
+  }
+}

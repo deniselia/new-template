@@ -1,0 +1,74 @@
+.contact__field--grid {
+  display: grid;
+  grid-template-columns: auto;
+  gap: 20px 30px; }
+  @media screen and (min-width: 1025px) {
+    .contact__field--grid {
+      grid-template-columns: repeat(3, 1fr); } }
+  .contact__field--grid .vtex-input__label {
+    display: block;
+    font-size: 12px;
+    color: #000;
+    margin-bottom: 4px;
+    font-family: "PT Sans", sans-serif; }
+  .contact__field--grid .vtex-input-prefix__group {
+    border: none;
+    border-radius: 0; }
+    .contact__field--grid .vtex-input-prefix__group input {
+      border: 1px solid #d1d3da;
+      border-radius: 0;
+      color: #7e7f88;
+      font-family: "PT Sans", sans-serif;
+      font-size: 14px; }
+      .contact__field--grid .vtex-input-prefix__group input::placeholder {
+        font-size: 12px;
+        color: #7e7f88; }
+
+.contact__field--full {
+  margin-top: 20px; }
+  .contact__field--full .vtex-textarea__label {
+    display: block;
+    font-size: 12px;
+    color: #000;
+    margin-bottom: 4px;
+    font-family: "PT Sans", sans-serif; }
+  .contact__field--full .vtex-textarea__input {
+    border-radius: 0;
+    border: 1px solid #d1d3da;
+    border-radius: 0;
+    color: #7e7f88;
+    font-family: "PT Sans", sans-serif;
+    min-height: 228px;
+    resize: vertical !important; }
+
+.contact__field--footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 40px 0;
+  padding-bottom: 40px;
+  border-bottom: 1px solid #ececf0; }
+  @media screen and (max-width: 1024px) {
+    .contact__field--footer {
+      align-items: flex-start;
+      flex-direction: column;
+      margin: 20px 0px; } }
+  .contact__field--footer .vtex-rich-text-0-x-paragraph {
+    display: block;
+    font-size: 14px;
+    color: #7e7f88;
+    margin: 0px;
+    font-family: "PT Sans", sans-serif; }
+  @media screen and (max-width: 1024px) {
+    .contact__field--footer .vtex-store-form-0-x-formSubmitContainer {
+      width: 100%; } }
+  .contact__field--footer .vtex-store-form-0-x-formSubmitButton .vtex-button {
+    width: 250px;
+    background-color: #000;
+    border: none;
+    border-radius: 0;
+    font-size: 14px; }
+    @media screen and (max-width: 1024px) {
+      .contact__field--footer .vtex-store-form-0-x-formSubmitButton .vtex-button {
+        width: 100%;
+        margin-top: 20px; } }

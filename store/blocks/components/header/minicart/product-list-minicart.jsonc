@@ -1,0 +1,54 @@
+{
+  "product-list#minicart": {
+    "blocks": ["product-list-content-mobile"]
+  },
+  "product-list-content-mobile": {
+    "children": ["flex-layout.row#minicart-product-row"]
+  },
+  "flex-layout.row#minicart-product-row": {
+    "children": [
+      "flex-layout.col#minicart-product-image",
+      "flex-layout.col#minicart-product-information",
+      "flex-layout.col#minicart-product-actions"
+    ],
+    "props": {
+      "blockClass": "minicart-product"
+    }
+  },
+  "flex-layout.col#minicart-product-image": {
+    "children": ["product-list-image#minicart-product"],
+    "props": {
+      "blockClass": "minicart-product-image",
+      "width": "20"
+    }
+  },
+  "product-list-image#minicart-product": {
+    "props": {
+      "width": 57
+    }
+  },
+  "flex-layout.col#minicart-product-information": {
+    "children": [
+      "vtex.product-list:product-name",
+      // "product-reference",
+      // "product-variations",
+      // "react-variations-custom",
+      "price"
+    ],
+    "props": {
+      "blockClass": "minicart-product-information"
+    }
+  },
+  "flex-layout.col#minicart-product-actions": {
+    "children": ["remove-button", "quantity-selector#minicart"],
+    "props": {
+      "blockClass": "minicart-product-actions"
+    }
+  },
+  "quantity-selector#minicart": {
+    "props": {
+      "mode": "stepper",
+      "blockClass": "minicart-product-quantity-selector"
+    }
+  }
+}

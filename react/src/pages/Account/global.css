@@ -1,0 +1,216 @@
+.vtex-account .w-100.mw9.pv7-m.pv9-l.flex {
+  padding: 0  0 30px 0; }
+  @media screen and (min-width: 1025px) {
+    .vtex-account .w-100.mw9.pv7-m.pv9-l.flex {
+      padding: 50px 0; } }
+
+.vtex-account .vtex-my-account-1-x-menu {
+  padding: 0 44px; }
+  @media (min-width: 720px) {
+    .vtex-account .vtex-my-account-1-x-menu {
+      padding: 13px 20px 23%; } }
+
+.vtex-account .vtex-my-account-1-x-userInfo {
+  margin-bottom: 20px; }
+  .vtex-account .vtex-my-account-1-x-userInfo > div {
+    max-width: 100%; }
+
+.vtex-account .vtex-my-account-1-x-userImage {
+  display: none; }
+
+.vtex-account .vtex-my-account-1-x-menuLinks .vtex-account_menu-link,
+.vtex-account .vtex-my-account-1-x-menuLinks .vtex-my-account-1-x-menuLink {
+  margin: 5px 0;
+  padding: 5px 0;
+  color: #5a5b61;
+  border: none;
+  transition: all 0.2s linear; }
+  @media screen and (min-width: 1025px) {
+    .vtex-account .vtex-my-account-1-x-menuLinks .vtex-account_menu-link,
+    .vtex-account .vtex-my-account-1-x-menuLinks .vtex-my-account-1-x-menuLink {
+      display: inline-block; } }
+  .vtex-account .vtex-my-account-1-x-menuLinks .vtex-account_menu-link.b--action-primary,
+  .vtex-account .vtex-my-account-1-x-menuLinks .vtex-my-account-1-x-menuLink.b--action-primary {
+    border-left: none;
+    border-bottom-style: solid;
+    padding-bottom: 5px;
+    border-color: #000;
+    border-width: 2px;
+    color: #000;
+    font-weight: 700;
+    font-size: 14px; }
+  @media screen and (min-width: 1025px) {
+    .vtex-account .vtex-my-account-1-x-menuLinks .vtex-account_menu-link:not(.b--action-primary):hover,
+    .vtex-account .vtex-my-account-1-x-menuLinks .vtex-my-account-1-x-menuLink:not(.b--action-primary):hover {
+      font-weight: bold; } }
+
+.vtex-account__page header .vtex-pageHeader-link__container .vtex-button {
+  position: relative; }
+  @media screen and (min-width: 1025px) {
+    .vtex-account__page header .vtex-pageHeader-link__container .vtex-button {
+      display: none; } }
+  .vtex-account__page header .vtex-pageHeader-link__container .vtex-button::before {
+    content: url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAARCAYAAADUryzEAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAEPSURBVHgBvZIxbsIwFIbfS2mlduII7VYpimLUA1TcIN0gIGG4QK/QG4Qb1EuVjHTs1DJ2s5qoK4yMsMAQ4YeDhARRQpyFX3rLs79P78kGuFQ6/oj7veEs32+YwhZSQAq82gK/P3oDoldd7TAUspYgg0nRQFcrisS86A4awO0yuFTQ7Q0FEDxXwVlOVvA4b96mONawu1lTazIRS6jIieAutQIAGihFDyYwFK2Qja+brrqml0icHz+LlW+EH+8cgX6sFL87nN9XCa6KmnEsvxyXNXGLY/uJfSZSLmsJ9pI/OTWRlArykkeHTf9juaglOEhsh60aiKFts98kkfPjcwTDdPvcA4XB5kb/D2H2xEbZASpagdBG8o8kAAAAAElFTkSuQmCC");
+    position: absolute;
+    top: 0;
+    left: 0; }
+  .vtex-account__page header .vtex-pageHeader-link__container .vtex-button > div span {
+    font-size: 14px;
+    color: #84754E;
+    text-transform: capitalize;
+    line-height: 19px;
+    text-decoration-line: underline; }
+
+.vtex-account__page header .vtex-pageHeader__container {
+  padding: 0 12px 8px; }
+  .vtex-account__page header .vtex-pageHeader__container .c-on-base.flex.flex-wrap.flex-row.justify-between.mt7 {
+    margin-top: 0;
+    color: #000; }
+
+.vtex-account__page header .vtex-pageHeader__title {
+  font-family: var(--font-global);
+  font-style: normal;
+  font-weight: bold;
+  font-size: 20px;
+  line-height: 28px;
+  letter-spacing: 0.04em;
+  color: #000;
+  text-transform: uppercase; }
+  @media screen and (min-width: 1025px) {
+    .vtex-account__page header .vtex-pageHeader__title {
+      font-size: 24px; } }
+
+@media screen and (min-width: 1025px) {
+  .vtex-account__page-body .vtex-my-account-1-x-profileBoxContainer .pb5.pr5-ns.flex-auto {
+    padding-right: 40px; }
+  .vtex-account__page-body .vtex-my-account-1-x-passwordBoxContainer .pb5.pr5-ns.flex-auto {
+    padding-bottom: 50px; } }
+
+.vtex-account__page-body .vtex-my-account-1-x-boxContainer {
+  border: 1px solid #f1f1f1;
+  border-radius: 0; }
+
+.vtex-account__page-body .vtex-my-account-1-x-newsletterBoxContainer .vtex-checkbox__inner-container {
+  border: 2px solid #fff; }
+
+.vtex-account__page-body .vtex-my-account-1-x-newsletterBoxContainer .vtex-checkbox__box-wrapper {
+  border: 1px solid #8C8B89;
+  transform: matrix(-1, 0, 0, 1, 0, 0); }
+  .vtex-account__page-body .vtex-my-account-1-x-newsletterBoxContainer .vtex-checkbox__box-wrapper .vtex__icon-check {
+    display: none; }
+
+.vtex-account__page-body .vtex-my-account-1-x-passwordBoxContainer .pb5.pr5-ns.flex-auto.mw6-ns .vtex-my-account-1-x-boxContainerBody {
+  padding: 0; }
+  .vtex-account__page-body .vtex-my-account-1-x-passwordBoxContainer .pb5.pr5-ns.flex-auto.mw6-ns .vtex-my-account-1-x-boxContainerBody .vtex-input__label {
+    margin-bottom: 4px;
+    font-size: 12px;
+    color: #000; }
+  .vtex-account__page-body .vtex-my-account-1-x-passwordBoxContainer .pb5.pr5-ns.flex-auto.mw6-ns .vtex-my-account-1-x-boxContainerBody .vtex-input-prefix__group {
+    height: 40px;
+    border-radius: 0;
+    border-bottom: 1px solid #7e7f88; }
+    .vtex-account__page-body .vtex-my-account-1-x-passwordBoxContainer .pb5.pr5-ns.flex-auto.mw6-ns .vtex-my-account-1-x-boxContainerBody .vtex-input-prefix__group input {
+      border: 0px; }
+  .vtex-account__page-body .vtex-my-account-1-x-passwordBoxContainer .pb5.pr5-ns.flex-auto.mw6-ns .vtex-my-account-1-x-boxContainerBody .c-success {
+    position: relative;
+    margin-left: 20px; }
+    .vtex-account__page-body .vtex-my-account-1-x-passwordBoxContainer .pb5.pr5-ns.flex-auto.mw6-ns .vtex-my-account-1-x-boxContainerBody .c-success::before {
+      content: url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABEAAAARCAYAAAA7bUf6AAAACXBIWXMAAAsTAAALEwEAmpwYAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAACjSURBVHgB7dDNDYIwGMbx50UXcANHcAICYRBW8OqheeFiEy/O4AgOQBQmcQQW0JoHD2qUj3KFf9KmTZNf0heYY0ZtZnS/5XmJEREQSCpAzLvAszfg4jzf3byRfwALVA8bY2w2FmgQ4F5LIGkX1AWwRVkWdRQlZ4gcwzBZVVVx9QEahFsbNARgX4NVtWsHubiHO/GjQ4Af5BN6PfYDrRHiwjR7AviEWgzVcREgAAAAAElFTkSuQmCC");
+      position: absolute;
+      top: -8px;
+      left: -15px; }
+    .vtex-account__page-body .vtex-my-account-1-x-passwordBoxContainer .pb5.pr5-ns.flex-auto.mw6-ns .vtex-my-account-1-x-boxContainerBody .c-success svg.vtex__icon-success {
+      display: none; }
+  .vtex-account__page-body .vtex-my-account-1-x-passwordBoxContainer .pb5.pr5-ns.flex-auto.mw6-ns .vtex-my-account-1-x-boxContainerBody .t-heading-6 {
+    font-size: 14px;
+    color: #000;
+    font-weight: normal;
+    line-height: 19px; }
+  .vtex-account__page-body .vtex-my-account-1-x-passwordBoxContainer .pb5.pr5-ns.flex-auto.mw6-ns .vtex-my-account-1-x-boxContainerBody .vtex-button {
+    width: 100%;
+    height: 45px;
+    border-radius: 0;
+    background-color: #000;
+    color: #fff;
+    font-size: 14px;
+    border: none; }
+
+.vtex-account__page-body .vtex-my-account-1-x-profileFormBoxContainer .vtex-profile-form-3-x-styleguideInput .vtex-input-prefix__group input {
+  height: 40px;
+  border: 1px solid #d8d7d7;
+  color: #8C8B89;
+  font-size: 14px;
+  border-color: #d8d7d7 !important; }
+  .vtex-account__page-body .vtex-my-account-1-x-profileFormBoxContainer .vtex-profile-form-3-x-styleguideInput .vtex-input-prefix__group input::placeholder {
+    color: #8C8B89; }
+
+.vtex-account__page-body .vtex-my-account-1-x-profileFormBoxContainer .vtex-profile-form-3-x-styleguideInput .vtex-dropdown label > div {
+  height: 40px;
+  border: 1px solid #d8d7d7;
+  color: #8C8B89;
+  font-size: 14px;
+  border-color: #d8d7d7 !important; }
+  .vtex-account__page-body .vtex-my-account-1-x-profileFormBoxContainer .vtex-profile-form-3-x-styleguideInput .vtex-dropdown label > div .vtex-dropdown__arrow svg g {
+    fill: #64615D; }
+
+.vtex-account__page-body.vtex-my-account-1-x-addressList .address-summary {
+  font-size: 12px;
+  color: #000; }
+
+.vtex-account__page-body.vtex-my-account-1-x-addressCreate .vtex-address-form__postalCode .vtex-input, .vtex-account__page-body.vtex-my-account-1-x-addressEdit .vtex-address-form__postalCode .vtex-input {
+  width: 180px; }
+
+.vtex-account__page-body.vtex-my-account-1-x-addressCreate .vtex-address-form__postalCode-forgottenURL, .vtex-account__page-body.vtex-my-account-1-x-addressEdit .vtex-address-form__postalCode-forgottenURL {
+  padding: 0px !important; }
+  .vtex-account__page-body.vtex-my-account-1-x-addressCreate .vtex-address-form__postalCode-forgottenURL a, .vtex-account__page-body.vtex-my-account-1-x-addressEdit .vtex-address-form__postalCode-forgottenURL a {
+    font-family: var(--font-global);
+    color: #84754E !important;
+    font-size: 14px;
+    text-decoration: underline; }
+    .vtex-account__page-body.vtex-my-account-1-x-addressCreate .vtex-address-form__postalCode-forgottenURL a span, .vtex-account__page-body.vtex-my-account-1-x-addressEdit .vtex-address-form__postalCode-forgottenURL a span {
+      display: none; }
+
+.vtex-account__page-body.vtex-my-account-1-x-addressCreate .vtex-dropdown, .vtex-account__page-body.vtex-my-account-1-x-addressEdit .vtex-dropdown {
+  border: 0 !important; }
+  .vtex-account__page-body.vtex-my-account-1-x-addressCreate .vtex-dropdown label > div .vtex-dropdown__arrow svg g, .vtex-account__page-body.vtex-my-account-1-x-addressEdit .vtex-dropdown label > div .vtex-dropdown__arrow svg g {
+    fill: #64615D; }
+  .vtex-account__page-body.vtex-my-account-1-x-addressCreate .vtex-dropdown .vtex-dropdown__button, .vtex-account__page-body.vtex-my-account-1-x-addressEdit .vtex-dropdown .vtex-dropdown__button {
+    border: 0px !important;
+    border-bottom: 1px solid #7e7f88; }
+  .vtex-account__page-body.vtex-my-account-1-x-addressCreate .vtex-dropdown .vtex-address-form-4-x-container, .vtex-account__page-body.vtex-my-account-1-x-addressEdit .vtex-dropdown .vtex-address-form-4-x-container {
+    border: 1px solid #D8D7D7;
+    border-radius: 0; }
+
+.vtex-account__page-body.vtex-my-account-1-x-addressCreate .vtex-button, .vtex-account__page-body.vtex-my-account-1-x-addressEdit .vtex-button {
+  font-size: 14px;
+  font-weight: normal;
+  border: none;
+  border-radius: 0;
+  background-color: #000;
+  height: 40px;
+  color: #fff; }
+  .vtex-account__page-body.vtex-my-account-1-x-addressCreate .vtex-button .vtex-button__label, .vtex-account__page-body.vtex-my-account-1-x-addressEdit .vtex-button .vtex-button__label {
+    font-family: var(--font-global);
+    font-style: normal;
+    font-weight: bold;
+    font-size: 14px;
+    line-height: 140%;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    letter-spacing: 0.04em;
+    text-transform: uppercase; }
+  .vtex-account__page-body.vtex-my-account-1-x-addressCreate .vtex-button.bg-danger, .vtex-account__page-body.vtex-my-account-1-x-addressEdit .vtex-button.bg-danger {
+    background-color: transparent;
+    border: 1px solid #000;
+    color: #000; }
+  .vtex-account__page-body.vtex-my-account-1-x-addressCreate .vtex-button.bg-action-primary .vtex-button__label, .vtex-account__page-body.vtex-my-account-1-x-addressEdit .vtex-button.bg-action-primary .vtex-button__label {
+    color: #fff;
+    background-color: #000;
+    border: none; }
+
+@media (min-width: 1024px) {
+  .vtex-account__page-body .w-80.w-60-l {
+    width: 100%;
+    margin: 0;
+    text-align: left; } }

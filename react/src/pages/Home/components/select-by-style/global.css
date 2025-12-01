@@ -1,0 +1,91 @@
+:global(.select-by-style-content) {
+  display: flex;
+  flex-direction: column; }
+  @media (min-width: 1024px) {
+    :global(.select-by-style-content) {
+      flex-direction: row; } }
+  @media (min-width: 1024px) {
+    :global(.select-by-style-content) :global(.banner-wrapper) {
+      width: 30%; } }
+  :global(.select-by-style-content) :global(.banner-wrapper) img {
+    min-width: 100%; }
+  :global(.select-by-style-content) :global(.style-items) {
+    min-width: 100%; }
+    @media (min-width: 1024px) {
+      :global(.select-by-style-content) :global(.style-items) {
+        min-width: 70%;
+        max-width: 70%; } }
+    @media (min-width: 1024px) {
+      :global(.select-by-style-content) :global(.style-items) :global(.mahogany-mahogany-theme-0-x-sliderLeftArrow) {
+        left: 72px; } }
+    @media (min-width: 1024px) {
+      :global(.select-by-style-content) :global(.style-items) :global(.mahogany-mahogany-theme-0-x-sliderRightArrow) {
+        right: 72px; } }
+    :global(.select-by-style-content) :global(.style-items) :global(.mahogany-mahogany-theme-0-x-paginationDotsContainer) {
+      display: none; }
+    :global(.select-by-style-content) :global(.style-items) :global(.item-wrapper) a {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none; }
+      :global(.select-by-style-content) :global(.style-items) :global(.item-wrapper) a :global(.item-primary-description) {
+        font-family: var(--font-global);
+        font-style: normal;
+        font-weight: 420;
+        font-size: 18px;
+        line-height: 120%;
+        /* or 24px */
+        display: flex;
+        align-items: center;
+        text-align: center;
+        letter-spacing: 0.1em;
+        text-decoration: none;
+        text-transform: uppercase;
+        padding: 4px 16px;
+        border-radius: 20px;
+        color: black;
+        background-color: #F1F1F1; }
+        @media (min-width: 1024px) {
+          :global(.select-by-style-content) :global(.style-items) :global(.item-wrapper) a :global(.item-primary-description) {
+            font-size: 20px; } }
+      :global(.select-by-style-content) :global(.style-items) :global(.item-wrapper) a span {
+        font-family: var(--font-global);
+        font-style: normal;
+        font-weight: 420;
+        font-size: 16px;
+        line-height: 140%;
+        /* or 22px */
+        display: flex;
+        align-items: center;
+        letter-spacing: 0.04em;
+        /* $c-gray/$c-gray-darkest */
+        color: #000000; }
+  :global(.select-by-style-content) :global(.view-more) {
+    width: 167px;
+    height: 45px;
+    background-color: white;
+    border: 1px solid black;
+    border-radius: 0;
+    text-decoration: none;
+    outline: none;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 30px; }
+    :global(.select-by-style-content) :global(.view-more) a {
+      text-decoration: none;
+      font-family: var(--font-global);
+      font-style: normal;
+      font-weight: 420;
+      font-size: 14px;
+      line-height: 140%;
+      /* identical to box height, or 20px */
+      display: flex;
+      align-items: center;
+      text-align: center;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      /* $c-gray/$c-gray-darkest */
+      color: #000000; }

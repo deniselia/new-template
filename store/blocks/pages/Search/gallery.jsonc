@@ -1,0 +1,24 @@
+{
+  "gallery#default": {
+    "props": {
+      "layouts": [
+        {
+          "name": "search",
+          "component": "GridSummarySearch",
+          "itemsPerRow": {
+            "desktop": 3,
+            "tablet": 2,
+            "phone": 2
+          }
+        }
+      ],
+      "GridSummarySearch": "product-summary.shelf#default"
+    }
+  },
+
+  "product-summary-image": {
+    "props": {
+      "showBadge": false
+    }
+  }
+}

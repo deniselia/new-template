@@ -1,0 +1,147 @@
+{
+  "footer": {
+    "blocks": ["footer-layout.desktop", "footer-layout.mobile"]
+  },
+
+  "footer-layout.desktop": {
+    "title": "Footer Desktop",
+    "children": ["react-footer#chart"]
+  },
+  "footer-layout.mobile": {
+    "title": "Footer Mobile",
+    "children": ["react-footer#chart"]
+  },
+
+  "react-footer#chart": {
+    "props": {
+      "infos": {
+        "descriptionArea": {
+          "logo": "assets/images/footer-logo.png",
+          "description": "Produtos para despertar a vitalidade que existe dentro de cada um. Empresa orgulhosamente brasileira, fundada em 1991 por Jaime Drummond. Desde seu princípio, tem como valores a qualidade, a tecnologia, a intensidade, a sofisticação e muita personalidade. Deixe o seu dia mais Mahogany!"
+        },
+        "aboutUs": {
+          "title": "Institucional",
+          "fields": [
+            { "text": "A Mahogany", "link": "/institucional/sobre-a-marca" },
+            {
+              "text": "Nossa História",
+              "link": "/institucional/sobre-a-marca"
+            },
+            {
+              "text": "Sala de Imprensa",
+              "link": "/institucional/sobre-a-marca"
+            },
+            {
+              "text": "Trabalhe conosco",
+              "link": "/institucional/sobre-a-marca"
+            }
+          ]
+        },
+        "polices": {
+          "title": "POLÍTICAS",
+          "fields": [
+            {
+              "text": "Termos e Condições de Uso",
+              "link": "/institucional/termos-de-uso"
+            },
+            {
+              "text": "Trocas e Devoluções",
+              "link": "/institucional/politica-de-devolucoes"
+            },
+            {
+              "text": "Política de privacidade",
+              "link": "/institucional/politicas-de-privacidade"
+            }
+          ]
+        },
+        "franchiseAndResale": {
+          "title": "Franquinha e Revenda",
+          "fields": [
+            {
+              "text": "Seja um Franqueado",
+              "link": "/institucional/fale-conosco"
+            },
+            {
+              "text": "Seja um Revendedor",
+              "link": "/institucional/fale-conosco"
+            }
+          ]
+        },
+        "mahoganyLojas": {
+          "displayName": "ENCONTRE MAHOGANY",
+          "link": "/institucional/lojas"
+        },
+        "sac": {
+          "title": "ATENDIMENTO",
+          "phone": "0800 5040106",
+          "email": "sac@mahogany.com.br",
+          "middleText": "Envie uma mensagem",
+          "chat": {
+            "title": "Fale pelo Chat",
+            "description": "Segunda à Sexta, de 08:30 às 18:00, exceto feriados nacionais."
+          }
+        },
+        "socialMedias": {
+          "title": "SOCIAL",
+          "items": [
+            {
+              "img": "assets/images/instagram.png",
+              "link": "https://www.instagram.com/mahoganyoficial/"
+            },
+            {
+              "img": "assets/images/facebook.png",
+              "link": "https://www.facebook.com/mahoganyoficial/"
+            },
+            {
+              "img": "assets/images/linkedin.png",
+              "link": "https://www.linkedin.com/company/mahogany-cosmeticos/"
+            },
+            {
+              "img": "assets/images/youtube.png",
+              "link": "https://www.youtube.com/user/mahoganycosmeticos"
+            }
+          ]
+        }
+      },
+      "logos": {
+        "payment": [
+          { "url": "assets/images/visa-logo.png", "alt": "Visa" },
+          {
+            "url": "assets/images/mastercard-logo.png",
+            "alt": "Mastercard_logo"
+          },
+          { "url": "assets/images/elo-logo.png", "alt": "Elo" },
+          {
+            "url": "assets/images/dinners-logo.png",
+            "alt": "Dinners"
+          },
+          {
+            "url": "assets/images/american-express-logo.png",
+            "alt": "American Express"
+          },
+          {
+            "url": "assets/images/pix-logo.png",
+            "alt": "Pix"
+          },
+          {
+            "url": "assets/images/ame-logo.png",
+            "alt": "Ame"
+          },
+          {
+            "url": "assets/images/boleto-logo.png",
+            "alt": "Boleto"
+          }
+        ],
+        "developers": [
+          {
+            "url": "assets/images/letsencrypt-logo.png",
+            "alt": "Lets Encrypt"
+          },
+          { "url": "assets/images/logo-ebit.png", "alt": "Ebit" }
+        ]
+      },
+
+      "copyright": "2022 © Mahogany. Todos os direitos reservados."
+    }
+  }
+}

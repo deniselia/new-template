@@ -1,0 +1,37 @@
+.successAndFailureBlock {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 100%; }
+  .successAndFailureBlock > img {
+    max-width: 36px; }
+  .successAndFailureBlock h4 {
+    font-family: "Josefin Sans";
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 20px;
+    letter-spacing: 0.1em;
+    text-align: center;
+    color: #2B2B2B; }
+  .successAndFailureBlock span {
+    font-family: "Josefin Sans";
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 17px;
+    letter-spacing: 0.04em;
+    text-align: center;
+    color: #2B2B2B; }
+
+.newsletterModal-overlay .newsletterModal {
+  width: 330px;
+  height: 250px;
+  max-width: 90vw; }
+  .newsletterModal-overlay .newsletterModal > img {
+    display: none; }
+  .newsletterModal-overlay .newsletterModal .text > h2 {
+    display: none; }
+  .newsletterModal-overlay .newsletterModal .text .disclaimer {
+    display: none; }

@@ -1,0 +1,26 @@
+.details {
+  font-family: "Josefin Sans";
+  font-style: normal;
+  max-width: 100%; }
+  .details h1 {
+    font-weight: bold;
+    font-size: 24px;
+    line-height: 120%;
+    display: flex;
+    align-items: center;
+    letter-spacing: 0.04em;
+    color: #5a5b61; }
+    @media screen and (min-width: 1024px) {
+      .details h1 {
+        font-size: 30px;
+        line-height: 120%; } }
+  .details p {
+    font-weight: normal;
+    font-size: 14px;
+    line-height: 120%;
+    letter-spacing: 0.04em;
+    color: #5a5b61; }
+    @media screen and (min-width: 1024px) {
+      .details p {
+        font-size: 16px;
+        letter-spacing: 0.04em; } }

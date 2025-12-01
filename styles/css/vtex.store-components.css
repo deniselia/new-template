@@ -1,0 +1,36 @@
+@import url("../css/variables.css");
+@import url("../css/lgpd.css");
+@import url("https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap");
+@import url("../../react/src/components/Accordion/global.css");
+@import url("../../react/src/components/Header/global.css");
+@import url("../../react/src/components/Navbar/global.css");
+@import url("../../react/src/components/Footer/global.css");
+@import url("../../react/src/components/ImageWithButtonAndText/global.css");
+@import url("../../react/src/components/ImageWithButtonAndTextSlider/global.css");
+@import url("../../react/src/components/FlagImage/global.css");
+@import url("../../react/src/components/BePartOfIt/global.css");
+@import url("../../react/src/components/Shelf/global.css");
+@import url("../../react/src/pages/Home/global.css");
+@import url("../../react/src/pages/Product/global.css");
+@import url("../../react/src/pages/Search/global.css");
+@import url("../../react/src/pages/AboutUs/global.css");
+@import url("../css/catalog.css");
+@import url("../css/custom-store-locator.css");
+@import url("../css/product-rating.css");
+.discountInsideContainer {
+  background: #eb5757;
+  font-family: "Josefin Sans";
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 900;
+  line-height: 11px;
+  letter-spacing: 0em;
+  text-align: center;
+  padding: 5px;
+  left: 10px;
+  right: auto;
+  top: 10px; }
+
+.skuSelectorSubcontainer--tamanho .skuSelectorNameSeparator,
+.skuSelectorSubcontainer--tamanho .skuSelectorSelectorImageValue {
+  display: none; }

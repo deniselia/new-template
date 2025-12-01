@@ -1,0 +1,26 @@
+details {
+    width: 100%;
+    summary{
+      display: flex;  
+      align-items: flex-start;
+      justify-content: space-between;
+      list-style: none; 
+
+      span:not(:last-child){
+        width: 100%;
+      }
+
+      .arrow-wrapper{
+        &.up{
+          transform: rotate(180deg)
+        }
+      }
+     
+    }
+    p{
+      font-size: 14px;
+      line-height: 140%;       
+      letter-spacing: 0.1em;
+
+    }
+  }

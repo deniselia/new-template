@@ -1,0 +1,56 @@
+{
+  "store.not-found#search": {
+    "blocks": ["react-404-page#search"]
+  },
+
+  "store.not-found#product": {
+    "blocks": ["react-404-page#product"]
+  },
+
+  "react-404-page#search": {
+    "title": "Títulos e textos das seções NotFound (clicar para alterar)",
+    "props": {
+      "SearchBar": "search-bar#not-found",
+      "ShelfLove": "react-shelf#not-found",
+      "searchSection": {
+        "title": "Desculpe, a página não foi encontrada"
+      }
+    }
+  },
+  "react-404-page#product": {
+    "title": "Títulos e textos das seções NotFound (clicar para alterar)",
+    "props": {
+      "SearchBar": "search-bar#not-found",
+      "ShelfLove": "react-shelf#not-found",
+      "searchSection": {
+        "title": "Desculpe, não encontramos nenhum resultado para:",
+        "sub_title": "Por favor, refaça a busca"
+      },
+      "SearchName": "search-title.v2"
+    }
+  },
+  "search-bar#not-found": {
+    "props": {
+      "inputType": "search",
+      "placeholder": "O que está buscando?",
+      "maxWidth": 446,
+      "openAutocompleteOnFocus": true,
+      "autocompleteAlignment": "left"
+    }
+  },
+
+  "react-shelf#not-found": {
+    "title": "Primeira shelf de produtos",
+    "props": {
+      "VtexShelf": "list-context.product-list#not-found",
+      "className": "notfound",
+      "title": "Mais vendidos",
+      "description": ""
+    }
+  },
+
+  "list-context.product-list#not-found": {
+    "blocks": ["product-summary.shelf#default"],
+    "children": ["slider-layout#default"]
+  }
+}

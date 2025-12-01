@@ -1,0 +1,41 @@
+{
+  "react-select-category-by-gender": {
+    "props": {
+      "title": "Para todos os gostos",
+      "man": {
+        "displayName": "HOMEM",
+        "banner": {
+          "desktop": {
+            "img": "assets/images/banner-man-category.png",
+            "alt": "banner"
+          },
+          "mobile": {
+            "img": "assets/images/banner-woman-category-mobile.png",
+            "alt": "banner"
+          }
+        },
+        "items": [{ "name": "perfumes", "link": "/teste" }]
+      },
+      "woman": {
+        "displayName": "MULHER",
+        "banner": {
+          "desktop": {
+            "img": "assets/images/banner-woman-category.png",
+            "alt": "banner"
+          },
+          "mobile": {
+            "img": "assets/images/banner-woman-category-mobile.png",
+            "alt": "banner"
+          }
+        },
+        // }"perfumaria", "dermocosméticos", "corpo e banho", "cabelos"
+        "items": [
+          { "name": "perfumes", "link": "/teste" },
+          { "name": "dermocosméticos", "link": "/teste" },
+          { "name": "corpo e banho", "link": "/teste" },
+          { "name": "cabelos", "link": "/teste" }
+        ]
+      }
+    }
+  }
+}

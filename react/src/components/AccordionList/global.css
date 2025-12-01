@@ -1,0 +1,45 @@
+.react-accordion-list {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+.react-accordion-list .react-accordion-container {
+  margin-top: 0;
+}
+
+
+.react-accordion-details, .MuiAccordionDetails-root{
+  padding: 0 !important;
+}
+
+
+.amarantedobrasil-amarantedobrasil-theme-0-x-paragraph{
+  margin: 0;
+  margin-bottom: 15px;
+}
+
+.MuiAccordion-root.MuiAccordion-rounded.MuiPaper-elevation1{
+  border-bottom: 1px solid #F0EFEE;
+  border-bottom-left-radius: 0;
+  border-bottom-right-radius: 0;
+  border-top-left-radius: 0;
+  border-top-right-radius: 0;
+  padding: 10px 0px;
+}
+
+.MuiAccordionSummary-content{
+  margin: 0;
+  margin-bottom: 0 !important;
+}
+
+.amarantedobrasil-amarantedobrasil-theme-0-x-paragraph {
+  font-family: Poppins;
+  font-style: normal;
+  font-weight: 300;
+  font-size: 10px;
+  line-height: 16px;
+  letter-spacing: 0.12em;
+  color: #262423;
+}

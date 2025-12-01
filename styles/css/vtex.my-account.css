@@ -1,0 +1,1791 @@
+@charset "UTF-8";
+@import url("../css/creditcard.css");
+:global(.vtex-account) {
+  max-width: 1920px;
+  margin: 0 auto; }
+  @media screen and (min-width: 1025px) {
+    :global(.vtex-account) {
+      padding: 0 50px; } }
+  :global(.vtex-account) .userGreeting {
+    font-family: var(--font-global);
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 19px;
+    letter-spacing: 0.04em;
+    text-align: left;
+    color: #000;
+    margin-top: 50px; }
+    @media screen and (min-width: 1025px) {
+      :global(.vtex-account) .userGreeting {
+        margin-top: 0; } }
+  :global(.vtex-account) .userName {
+    font-family: var(--font-global);
+    font-size: 24px;
+    font-style: normal;
+    font-weight: bold;
+    line-height: 28px;
+    text-align: left;
+    text-transform: uppercase;
+    white-space: nowrap;
+    color: #000;
+    text-overflow: ellipsis;
+    overflow: hidden; }
+  :global(.vtex-account) .menuLinks {
+    padding: 0;
+    margin: 0; }
+    :global(.vtex-account) .menuLinks :global(.vtex-account_menu-link),
+    :global(.vtex-account) .menuLinks :global(.vtex-my-account-1-x-menuLink) {
+      border: none;
+      font-family: var(--font-global);
+      font-size: 16px;
+      font-style: normal;
+      font-weight: 400;
+      line-height: 22px;
+      text-align: left;
+      text-transform: capitalize;
+      color: #000;
+      padding: 0 0 20px;
+      margin: 0; }
+      :global(.vtex-account) .menuLinks :global(.vtex-account_menu-link):global(.c-on-base),
+      :global(.vtex-account) .menuLinks :global(.vtex-my-account-1-x-menuLink):global(.c-on-base) {
+        font-weight: 700;
+        margin: 0 0 20px;
+        color: #84754e;
+        border-color: #84754e;
+        font-size: 16px;
+        width: min-content; }
+  :global(.vtex-account) :global(.vtex-account__page) {
+    width: 100%;
+    padding-left: 100px; }
+    :global(.vtex-account) :global(.vtex-account__page) :global(.vtex-pageHeader__container) {
+      padding: 0;
+      margin: 0; }
+      @media screen and (max-width: 700px) {
+        :global(.vtex-account) :global(.vtex-account__page) :global(.vtex-pageHeader__container) > :global(.flex.flex-wrap) {
+          flex-direction: column; } }
+      :global(.vtex-account) :global(.vtex-account__page) :global(.vtex-pageHeader__container) :global(.vtex-pageHeader__children) {
+        width: 35%;
+        display: flex;
+        flex: 1;
+        justify-content: flex-end; }
+        :global(.vtex-account) :global(.vtex-account__page) :global(.vtex-pageHeader__container) :global(.vtex-pageHeader__children) :global(.newAddressButton),
+        :global(.vtex-account) :global(.vtex-account__page) :global(.vtex-pageHeader__container) :global(.vtex-pageHeader__children) :global(.vtex-my-cards-1-x-newCardButton) {
+          width: 100%;
+          max-width: 226px;
+          height: 40px; }
+        @media screen and (max-width: 1024px) {
+          :global(.vtex-account) :global(.vtex-account__page) :global(.vtex-pageHeader__container) :global(.vtex-pageHeader__children) {
+            width: 100%;
+            margin-top: 0; } }
+        @media screen and (max-width: 700px) {
+          :global(.vtex-account) :global(.vtex-account__page) :global(.vtex-pageHeader__container) :global(.vtex-pageHeader__children) {
+            flex: 0;
+            margin-top: 20px;
+            width: 100%; }
+            :global(.vtex-account) :global(.vtex-account__page) :global(.vtex-pageHeader__container) :global(.vtex-pageHeader__children) :global(.newAddressButton),
+            :global(.vtex-account) :global(.vtex-account__page) :global(.vtex-pageHeader__container) :global(.vtex-pageHeader__children) :global(.vtex-my-cards-1-x-newCardButton) {
+              width: 100%;
+              max-width: 100%;
+              height: 45px; } }
+        :global(.vtex-account) :global(.vtex-account__page) :global(.vtex-pageHeader__container) :global(.vtex-pageHeader__children) :global(.vtex-button) {
+          height: 40px;
+          width: 100%;
+          min-height: 40px;
+          color: #fff;
+          background: #000;
+          border: none;
+          border-radius: 2px;
+          padding: 0;
+          margin: 10px 0 0;
+          text-transform: none;
+          font-size: 12px;
+          text-decoration: none; }
+          :global(.vtex-account) :global(.vtex-account__page) :global(.vtex-pageHeader__container) :global(.vtex-pageHeader__children) :global(.vtex-button) :global(.vtex-button__label) {
+            font-family: var(--font-global);
+            font-size: 14px;
+            font-style: normal;
+            font-weight: 700;
+            line-height: 19px;
+            text-align: center;
+            text-transform: uppercase; }
+      @media screen and (max-width: 1024px) {
+        :global(.vtex-account) :global(.vtex-account__page) :global(.vtex-pageHeader__container) {
+          margin: 16px 0 0; } }
+    @media screen and (max-width: 700px) {
+      :global(.vtex-account) :global(.vtex-account__page) :global(.vtex-my-account-1-x-addressBox) {
+        flex-direction: column; } }
+    :global(.vtex-account) :global(.vtex-account__page) :global(.vtex-my-account-1-x-addressList) {
+      margin-top: 24px; }
+      :global(.vtex-account) :global(.vtex-account__page) :global(.vtex-my-account-1-x-addressList) :global(.t-heading-4) {
+        font-family: var(--font-global);
+        font-size: 16px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 19px;
+        text-align: center;
+        color: #000;
+        display: block;
+        padding: 0 50px; }
+        @media screen and (min-width: 1025px) {
+          :global(.vtex-account) :global(.vtex-account__page) :global(.vtex-my-account-1-x-addressList) :global(.t-heading-4) {
+            margin-top: 26px;
+            padding: 0; } }
+      :global(.vtex-account) :global(.vtex-account__page) :global(.vtex-my-account-1-x-addressList) :global(.address-summary) :global(lh-copy) {
+        color: #2b2b2b; }
+    :global(.vtex-account) :global(.vtex-account__page) :global(.vtex-my-account-1-x-dataEntryLabel) {
+      font-family: var(--font-global);
+      font-size: 14px;
+      font-style: normal;
+      font-weight: 700;
+      line-height: 19px;
+      text-align: left;
+      color: #000000;
+      display: block;
+      margin-bottom: 10px; }
+    :global(.vtex-account) :global(.vtex-account__page) :global(.vtex-my-account-1-x-dataEntryChildren) {
+      font-family: var(--font-global);
+      font-size: 14px;
+      font-style: normal;
+      font-weight: 400;
+      line-height: 19px;
+      text-align: left;
+      color: #3d3935; }
+    :global(.vtex-account) :global(.vtex-account__page) :global(.vtex-my-account-1-x-profileBoxContainer) :global(.vtex-button) {
+      font-family: var(--font-global);
+      font-size: 14px;
+      font-style: normal;
+      font-weight: 700;
+      line-height: 19px;
+      text-align: left;
+      color: #84754E;
+      text-decoration: none;
+      text-transform: capitalize; }
+      :global(.vtex-account) :global(.vtex-account__page) :global(.vtex-my-account-1-x-profileBoxContainer) :global(.vtex-button):hover {
+        background-color: transparent; }
+    :global(.vtex-account) :global(.vtex-account__page) :global(.vtex-profile-form-3-x-toggleBusinessButtonWrapper) {
+      height: 45px; }
+      @media screen and (max-width: 1024px) {
+        :global(.vtex-account) :global(.vtex-account__page) :global(.vtex-profile-form-3-x-toggleBusinessButtonWrapper) {
+          margin-bottom: 17px; } }
+      :global(.vtex-account) :global(.vtex-account__page) :global(.vtex-profile-form-3-x-toggleBusinessButtonWrapper) :global(.vtex-button) {
+        font-family: var(--font-global);
+        font-size: 14px;
+        font-style: normal;
+        font-weight: 700;
+        line-height: 19px;
+        text-align: center;
+        color: #000;
+        border: 1px solid #000;
+        transition: all 0.2s ease;
+        text-transform: uppercase;
+        background-color: #fff !important; }
+        @media screen and (max-width: 1024px) {
+          :global(.vtex-account) :global(.vtex-account__page) :global(.vtex-profile-form-3-x-toggleBusinessButtonWrapper) :global(.vtex-button) {
+            padding: 0 50px; } }
+    @media screen and (max-width: 1024px) {
+      :global(.vtex-account) :global(.vtex-account__page) {
+        padding: 16px; } }
+    :global(.vtex-account) :global(.vtex-account__page) :global(.db) {
+      display: block; }
+    :global(.vtex-account) :global(.vtex-account__page) :global(.db-m) {
+      display: none; }
+  :global(.vtex-account) :global(.vtex-my-account-1-x-newsletterBoxContainer) :global(.vtex-checkbox__inner-container.bg-action-primary) {
+    background-color: #84754E;
+    width: 10px;
+    border-radius: 0;
+    height: 10px;
+    margin: 3px; }
+  :global(.vtex-account) :global(.vtex-my-account-1-x-newsletterBoxContainer) :global(.vtex-my-account-1-x-newsletterContainerTitle) {
+    font-family: var(--font-global);
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 19px;
+    text-align: left;
+    color: #000; }
+  :global(.vtex-account) :global(.vtex-my-account-1-x-newsletterBoxContainer) :global(.vtex-my-account-1-x-newsletterContainerMessage) {
+    font-family: var(--font-global);
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 19px;
+    text-align: left;
+    color: #3D3935;
+    margin: 10px 0 12px;
+    padding: 0; }
+  :global(.vtex-account) :global(.vtex-dropdown__button),
+  :global(.vtex-account) input {
+    font-family: var(--font-global);
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 19px;
+    letter-spacing: 0em;
+    text-align: left;
+    color: #8C8B89;
+    border-radius: 0; }
+  :global(.vtex-account) :global(.vtex-my-account-1-x-profileFormBoxContainer) :global(.vtex-profile-form-3-x-styleguideInput) :global(.vtex-input__label),
+  :global(.vtex-account) :global(.vtex-my-account-1-x-profileFormBoxContainer) :global(.vtex-profile-form-3-x-styleguideInput) :global(.vtex-dropdown__label),
+  :global(.vtex-account) :global(.vtex-my-account-1-x-profileFormBoxContainer) :global(.vtex-profile-form-3-x-styleguideInput) :global(.vtex-address-form-4-x-input),
+  :global(.vtex-account) :global(.vtex-my-account-1-x-profileFormBoxContainer) :global(.vtex-profile-form-3-x-styleguideInput) :global(.vtex-input__error),
+  :global(.vtex-account) :global(.vtex-my-account-1-x-profileFormBoxContainer) :global(.vtex-my-account-1-x-boxContainer) :global(.vtex-input__label),
+  :global(.vtex-account) :global(.vtex-my-account-1-x-profileFormBoxContainer) :global(.vtex-my-account-1-x-boxContainer) :global(.vtex-dropdown__label),
+  :global(.vtex-account) :global(.vtex-my-account-1-x-profileFormBoxContainer) :global(.vtex-my-account-1-x-boxContainer) :global(.vtex-address-form-4-x-input),
+  :global(.vtex-account) :global(.vtex-my-account-1-x-profileFormBoxContainer) :global(.vtex-my-account-1-x-boxContainer) :global(.vtex-input__error),
+  :global(.vtex-account) :global(.vtex-my-account-1-x-profileFormBoxContainer) :global(.vtex-my-authentication-1-x-box_content) :global(.vtex-input__label),
+  :global(.vtex-account) :global(.vtex-my-account-1-x-profileFormBoxContainer) :global(.vtex-my-authentication-1-x-box_content) :global(.vtex-dropdown__label),
+  :global(.vtex-account) :global(.vtex-my-account-1-x-profileFormBoxContainer) :global(.vtex-my-authentication-1-x-box_content) :global(.vtex-address-form-4-x-input),
+  :global(.vtex-account) :global(.vtex-my-account-1-x-profileFormBoxContainer) :global(.vtex-my-authentication-1-x-box_content) :global(.vtex-input__error),
+  :global(.vtex-account) :global(.vtex-my-account-1-x-addressCreate) :global(.vtex-profile-form-3-x-styleguideInput) :global(.vtex-input__label),
+  :global(.vtex-account) :global(.vtex-my-account-1-x-addressCreate) :global(.vtex-profile-form-3-x-styleguideInput) :global(.vtex-dropdown__label),
+  :global(.vtex-account) :global(.vtex-my-account-1-x-addressCreate) :global(.vtex-profile-form-3-x-styleguideInput) :global(.vtex-address-form-4-x-input),
+  :global(.vtex-account) :global(.vtex-my-account-1-x-addressCreate) :global(.vtex-profile-form-3-x-styleguideInput) :global(.vtex-input__error),
+  :global(.vtex-account) :global(.vtex-my-account-1-x-addressCreate) :global(.vtex-my-account-1-x-boxContainer) :global(.vtex-input__label),
+  :global(.vtex-account) :global(.vtex-my-account-1-x-addressCreate) :global(.vtex-my-account-1-x-boxContainer) :global(.vtex-dropdown__label),
+  :global(.vtex-account) :global(.vtex-my-account-1-x-addressCreate) :global(.vtex-my-account-1-x-boxContainer) :global(.vtex-address-form-4-x-input),
+  :global(.vtex-account) :global(.vtex-my-account-1-x-addressCreate) :global(.vtex-my-account-1-x-boxContainer) :global(.vtex-input__error),
+  :global(.vtex-account) :global(.vtex-my-account-1-x-addressCreate) :global(.vtex-my-authentication-1-x-box_content) :global(.vtex-input__label),
+  :global(.vtex-account) :global(.vtex-my-account-1-x-addressCreate) :global(.vtex-my-authentication-1-x-box_content) :global(.vtex-dropdown__label),
+  :global(.vtex-account) :global(.vtex-my-account-1-x-addressCreate) :global(.vtex-my-authentication-1-x-box_content) :global(.vtex-address-form-4-x-input),
+  :global(.vtex-account) :global(.vtex-my-account-1-x-addressCreate) :global(.vtex-my-authentication-1-x-box_content) :global(.vtex-input__error),
+  :global(.vtex-account) :global(.vtex-my-authentication-1-x-box_container) :global(.vtex-profile-form-3-x-styleguideInput) :global(.vtex-input__label),
+  :global(.vtex-account) :global(.vtex-my-authentication-1-x-box_container) :global(.vtex-profile-form-3-x-styleguideInput) :global(.vtex-dropdown__label),
+  :global(.vtex-account) :global(.vtex-my-authentication-1-x-box_container) :global(.vtex-profile-form-3-x-styleguideInput) :global(.vtex-address-form-4-x-input),
+  :global(.vtex-account) :global(.vtex-my-authentication-1-x-box_container) :global(.vtex-profile-form-3-x-styleguideInput) :global(.vtex-input__error),
+  :global(.vtex-account) :global(.vtex-my-authentication-1-x-box_container) :global(.vtex-my-account-1-x-boxContainer) :global(.vtex-input__label),
+  :global(.vtex-account) :global(.vtex-my-authentication-1-x-box_container) :global(.vtex-my-account-1-x-boxContainer) :global(.vtex-dropdown__label),
+  :global(.vtex-account) :global(.vtex-my-authentication-1-x-box_container) :global(.vtex-my-account-1-x-boxContainer) :global(.vtex-address-form-4-x-input),
+  :global(.vtex-account) :global(.vtex-my-authentication-1-x-box_container) :global(.vtex-my-account-1-x-boxContainer) :global(.vtex-input__error),
+  :global(.vtex-account) :global(.vtex-my-authentication-1-x-box_container) :global(.vtex-my-authentication-1-x-box_content) :global(.vtex-input__label),
+  :global(.vtex-account) :global(.vtex-my-authentication-1-x-box_container) :global(.vtex-my-authentication-1-x-box_content) :global(.vtex-dropdown__label),
+  :global(.vtex-account) :global(.vtex-my-authentication-1-x-box_container) :global(.vtex-my-authentication-1-x-box_content) :global(.vtex-address-form-4-x-input),
+  :global(.vtex-account) :global(.vtex-my-authentication-1-x-box_container) :global(.vtex-my-authentication-1-x-box_content) :global(.vtex-input__error) {
+    font-family: var(--font-global);
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 19px;
+    letter-spacing: 0em;
+    text-align: left;
+    color: #000; }
+  :global(.vtex-account) :global(.vtex-my-account-1-x-profileFormBoxContainer) :global(.vtex-profile-form-3-x-styleguideInput) :global(.vtex-address-form-4-x-input),
+  :global(.vtex-account) :global(.vtex-my-account-1-x-profileFormBoxContainer) :global(.vtex-my-account-1-x-boxContainer) :global(.vtex-address-form-4-x-input),
+  :global(.vtex-account) :global(.vtex-my-account-1-x-profileFormBoxContainer) :global(.vtex-my-authentication-1-x-box_content) :global(.vtex-address-form-4-x-input),
+  :global(.vtex-account) :global(.vtex-my-account-1-x-addressCreate) :global(.vtex-profile-form-3-x-styleguideInput) :global(.vtex-address-form-4-x-input),
+  :global(.vtex-account) :global(.vtex-my-account-1-x-addressCreate) :global(.vtex-my-account-1-x-boxContainer) :global(.vtex-address-form-4-x-input),
+  :global(.vtex-account) :global(.vtex-my-account-1-x-addressCreate) :global(.vtex-my-authentication-1-x-box_content) :global(.vtex-address-form-4-x-input),
+  :global(.vtex-account) :global(.vtex-my-authentication-1-x-box_container) :global(.vtex-profile-form-3-x-styleguideInput) :global(.vtex-address-form-4-x-input),
+  :global(.vtex-account) :global(.vtex-my-authentication-1-x-box_container) :global(.vtex-my-account-1-x-boxContainer) :global(.vtex-address-form-4-x-input),
+  :global(.vtex-account) :global(.vtex-my-authentication-1-x-box_container) :global(.vtex-my-authentication-1-x-box_content) :global(.vtex-address-form-4-x-input) {
+    color: #000; }
+  :global(.vtex-account) :global(.vtex-my-account-1-x-profileFormBoxContainer) :global(.vtex-profile-form-3-x-styleguideInput) :global(.vtex-input__error),
+  :global(.vtex-account) :global(.vtex-my-account-1-x-profileFormBoxContainer) :global(.vtex-my-account-1-x-boxContainer) :global(.vtex-input__error),
+  :global(.vtex-account) :global(.vtex-my-account-1-x-profileFormBoxContainer) :global(.vtex-my-authentication-1-x-box_content) :global(.vtex-input__error),
+  :global(.vtex-account) :global(.vtex-my-account-1-x-addressCreate) :global(.vtex-profile-form-3-x-styleguideInput) :global(.vtex-input__error),
+  :global(.vtex-account) :global(.vtex-my-account-1-x-addressCreate) :global(.vtex-my-account-1-x-boxContainer) :global(.vtex-input__error),
+  :global(.vtex-account) :global(.vtex-my-account-1-x-addressCreate) :global(.vtex-my-authentication-1-x-box_content) :global(.vtex-input__error),
+  :global(.vtex-account) :global(.vtex-my-authentication-1-x-box_container) :global(.vtex-profile-form-3-x-styleguideInput) :global(.vtex-input__error),
+  :global(.vtex-account) :global(.vtex-my-authentication-1-x-box_container) :global(.vtex-my-account-1-x-boxContainer) :global(.vtex-input__error),
+  :global(.vtex-account) :global(.vtex-my-authentication-1-x-box_container) :global(.vtex-my-authentication-1-x-box_content) :global(.vtex-input__error) {
+    color: #eb5757; }
+  :global(.vtex-account) :global(.vtex-my-account-1-x-profileFormBoxContainer) :global(.vtex-profile-form-3-x-styleguideInput) :global(.vtex-input-prefix__group),
+  :global(.vtex-account) :global(.vtex-my-account-1-x-profileFormBoxContainer) :global(.vtex-my-account-1-x-boxContainer) :global(.vtex-input-prefix__group),
+  :global(.vtex-account) :global(.vtex-my-account-1-x-profileFormBoxContainer) :global(.vtex-my-authentication-1-x-box_content) :global(.vtex-input-prefix__group),
+  :global(.vtex-account) :global(.vtex-my-account-1-x-addressCreate) :global(.vtex-profile-form-3-x-styleguideInput) :global(.vtex-input-prefix__group),
+  :global(.vtex-account) :global(.vtex-my-account-1-x-addressCreate) :global(.vtex-my-account-1-x-boxContainer) :global(.vtex-input-prefix__group),
+  :global(.vtex-account) :global(.vtex-my-account-1-x-addressCreate) :global(.vtex-my-authentication-1-x-box_content) :global(.vtex-input-prefix__group),
+  :global(.vtex-account) :global(.vtex-my-authentication-1-x-box_container) :global(.vtex-profile-form-3-x-styleguideInput) :global(.vtex-input-prefix__group),
+  :global(.vtex-account) :global(.vtex-my-authentication-1-x-box_container) :global(.vtex-my-account-1-x-boxContainer) :global(.vtex-input-prefix__group),
+  :global(.vtex-account) :global(.vtex-my-authentication-1-x-box_container) :global(.vtex-my-authentication-1-x-box_content) :global(.vtex-input-prefix__group) {
+    border-radius: 0;
+    height: 40px;
+    border: 1px solid #D8D7D7; }
+  :global(.vtex-account) :global(.vtex-my-account-1-x-profileFormBoxContainer) :global(.vtex-profile-form-3-x-styleguideInput) :global(input.b--solid),
+  :global(.vtex-account) :global(.vtex-my-account-1-x-profileFormBoxContainer) :global(.vtex-my-account-1-x-boxContainer) :global(input.b--solid),
+  :global(.vtex-account) :global(.vtex-my-account-1-x-profileFormBoxContainer) :global(.vtex-my-authentication-1-x-box_content) :global(input.b--solid),
+  :global(.vtex-account) :global(.vtex-my-account-1-x-addressCreate) :global(.vtex-profile-form-3-x-styleguideInput) :global(input.b--solid),
+  :global(.vtex-account) :global(.vtex-my-account-1-x-addressCreate) :global(.vtex-my-account-1-x-boxContainer) :global(input.b--solid),
+  :global(.vtex-account) :global(.vtex-my-account-1-x-addressCreate) :global(.vtex-my-authentication-1-x-box_content) :global(input.b--solid),
+  :global(.vtex-account) :global(.vtex-my-authentication-1-x-box_container) :global(.vtex-profile-form-3-x-styleguideInput) :global(input.b--solid),
+  :global(.vtex-account) :global(.vtex-my-authentication-1-x-box_container) :global(.vtex-my-account-1-x-boxContainer) :global(input.b--solid),
+  :global(.vtex-account) :global(.vtex-my-authentication-1-x-box_container) :global(.vtex-my-authentication-1-x-box_content) :global(input.b--solid) {
+    border-color: #bfc0bf; }
+  :global(.vtex-account) :global(.vtex-my-account-1-x-profileFormBoxContainer) :global(.vtex-profile-form-3-x-styleguideInput) :global(.vtex__icon-failure),
+  :global(.vtex-account) :global(.vtex-my-account-1-x-profileFormBoxContainer) :global(.vtex-my-account-1-x-boxContainer) :global(.vtex__icon-failure),
+  :global(.vtex-account) :global(.vtex-my-account-1-x-profileFormBoxContainer) :global(.vtex-my-authentication-1-x-box_content) :global(.vtex__icon-failure),
+  :global(.vtex-account) :global(.vtex-my-account-1-x-addressCreate) :global(.vtex-profile-form-3-x-styleguideInput) :global(.vtex__icon-failure),
+  :global(.vtex-account) :global(.vtex-my-account-1-x-addressCreate) :global(.vtex-my-account-1-x-boxContainer) :global(.vtex__icon-failure),
+  :global(.vtex-account) :global(.vtex-my-account-1-x-addressCreate) :global(.vtex-my-authentication-1-x-box_content) :global(.vtex__icon-failure),
+  :global(.vtex-account) :global(.vtex-my-authentication-1-x-box_container) :global(.vtex-profile-form-3-x-styleguideInput) :global(.vtex__icon-failure),
+  :global(.vtex-account) :global(.vtex-my-authentication-1-x-box_container) :global(.vtex-my-account-1-x-boxContainer) :global(.vtex__icon-failure),
+  :global(.vtex-account) :global(.vtex-my-authentication-1-x-box_container) :global(.vtex-my-authentication-1-x-box_content) :global(.vtex__icon-failure) {
+    color: #000; }
+  :global(.vtex-account) :global(.vtex-my-account-1-x-profileFormBoxContainer) :global(.vtex-profile-form-3-x-styleguideInput) :global(.vtex__icon-success),
+  :global(.vtex-account) :global(.vtex-my-account-1-x-profileFormBoxContainer) :global(.vtex-my-account-1-x-boxContainer) :global(.vtex__icon-success),
+  :global(.vtex-account) :global(.vtex-my-account-1-x-profileFormBoxContainer) :global(.vtex-my-authentication-1-x-box_content) :global(.vtex__icon-success),
+  :global(.vtex-account) :global(.vtex-my-account-1-x-addressCreate) :global(.vtex-profile-form-3-x-styleguideInput) :global(.vtex__icon-success),
+  :global(.vtex-account) :global(.vtex-my-account-1-x-addressCreate) :global(.vtex-my-account-1-x-boxContainer) :global(.vtex__icon-success),
+  :global(.vtex-account) :global(.vtex-my-account-1-x-addressCreate) :global(.vtex-my-authentication-1-x-box_content) :global(.vtex__icon-success),
+  :global(.vtex-account) :global(.vtex-my-authentication-1-x-box_container) :global(.vtex-profile-form-3-x-styleguideInput) :global(.vtex__icon-success),
+  :global(.vtex-account) :global(.vtex-my-authentication-1-x-box_container) :global(.vtex-my-account-1-x-boxContainer) :global(.vtex__icon-success),
+  :global(.vtex-account) :global(.vtex-my-authentication-1-x-box_container) :global(.vtex-my-authentication-1-x-box_content) :global(.vtex__icon-success) {
+    background-image: url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAA8AAAAQCAYAAADJViUEAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAABnSURBVHgB3Y+xEYAgDEU/WcwFYAdcwVMbS6FyCNnBAXQxL2pngUo8G3ll7t5LAvwShRe4VgdeaYaUQ/SNGSHlW3Ef2P6hdrvR1TpcBZJOjQVEP54DKaKKBZioIOalG6YSUnxlLPJlAz/LN8EtAPzoAAAAAElFTkSuQmCC");
+    background-repeat: no-repeat;
+    background-position: center; }
+  :global(.vtex-account) :global(.vtex-my-account-1-x-profileFormBoxContainer) :global(.vtex-button),
+  :global(.vtex-account) :global(.vtex-my-account-1-x-addressCreate) :global(.vtex-button),
+  :global(.vtex-account) :global(.vtex-my-authentication-1-x-box_container) :global(.vtex-button) {
+    font-family: var(--font-global);
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 19px;
+    text-align: center;
+    color: #84754E;
+    background-color: transparent;
+    border: none;
+    border-radius: 0;
+    transition: all 0.2s ease;
+    text-transform: initial; }
+  :global(.vtex-account) :global(.vtex-my-account-1-x-profileFormBoxContainer) :global(.vtex-input-prefix__group) {
+    border: none !important; }
+  :global(.vtex-account) :global(.vtex-my-account-1-x-profileFormBoxContainer) :global(.vtex-button.bg-action-primary) {
+    background-color: #000;
+    color: #fff;
+    text-transform: uppercase; }
+  :global(.vtex-account) :global(.vtex-my-authentication-1-x-authenticationScreen_container) {
+    padding: 0;
+    max-width: 720px; }
+    :global(.vtex-account) :global(.vtex-my-authentication-1-x-authenticationScreen_container) :global(.vtex-my-authentication-1-x-authenticationScreen_passBox),
+    :global(.vtex-account) :global(.vtex-my-authentication-1-x-authenticationScreen_container) :global(.vtex-my-authentication-1-x-box_container) {
+      border: 1px solid #F1F1F1; }
+      :global(.vtex-account) :global(.vtex-my-authentication-1-x-authenticationScreen_container) :global(.vtex-my-authentication-1-x-authenticationScreen_passBox) :global(.vtex-my-authentication-1-x-box_content),
+      :global(.vtex-account) :global(.vtex-my-authentication-1-x-authenticationScreen_container) :global(.vtex-my-authentication-1-x-box_container) :global(.vtex-my-authentication-1-x-box_content) {
+        padding: 20px 20px 10px; }
+        :global(.vtex-account) :global(.vtex-my-authentication-1-x-authenticationScreen_container) :global(.vtex-my-authentication-1-x-authenticationScreen_passBox) :global(.vtex-my-authentication-1-x-box_content) :global(.vtex_my-authentication_maskedPassword_title),
+        :global(.vtex-account) :global(.vtex-my-authentication-1-x-authenticationScreen_container) :global(.vtex-my-authentication-1-x-authenticationScreen_passBox) :global(.vtex-my-authentication-1-x-box_content) :global(.vtex-my-authentication-1-x-loginSessionsBox_title),
+        :global(.vtex-account) :global(.vtex-my-authentication-1-x-authenticationScreen_container) :global(.vtex-my-authentication-1-x-box_container) :global(.vtex-my-authentication-1-x-box_content) :global(.vtex_my-authentication_maskedPassword_title),
+        :global(.vtex-account) :global(.vtex-my-authentication-1-x-authenticationScreen_container) :global(.vtex-my-authentication-1-x-box_container) :global(.vtex-my-authentication-1-x-box_content) :global(.vtex-my-authentication-1-x-loginSessionsBox_title) {
+          font-size: 14px;
+          font-family: var(--font-global);
+          font-weight: 700;
+          color: #000;
+          line-height: 19px; }
+        :global(.vtex-account) :global(.vtex-my-authentication-1-x-authenticationScreen_container) :global(.vtex-my-authentication-1-x-authenticationScreen_passBox) :global(.vtex-my-authentication-1-x-box_content) :global(.vtex_my-authentication_maskedPassword_content),
+        :global(.vtex-account) :global(.vtex-my-authentication-1-x-authenticationScreen_container) :global(.vtex-my-authentication-1-x-authenticationScreen_passBox) :global(.vtex-my-authentication-1-x-box_content) :global(.vtex_my-authentication_loginSessionsBox_content),
+        :global(.vtex-account) :global(.vtex-my-authentication-1-x-authenticationScreen_container) :global(.vtex-my-authentication-1-x-box_container) :global(.vtex-my-authentication-1-x-box_content) :global(.vtex_my-authentication_maskedPassword_content),
+        :global(.vtex-account) :global(.vtex-my-authentication-1-x-authenticationScreen_container) :global(.vtex-my-authentication-1-x-box_container) :global(.vtex-my-authentication-1-x-box_content) :global(.vtex_my-authentication_loginSessionsBox_content) {
+          font-size: 14px;
+          font-family: var(--font-global);
+          font-weight: normal;
+          color: #3D3935;
+          line-height: 19px; }
+        :global(.vtex-account) :global(.vtex-my-authentication-1-x-authenticationScreen_container) :global(.vtex-my-authentication-1-x-authenticationScreen_passBox) :global(.vtex-my-authentication-1-x-box_content) :global(.vtex-my-authentication-1-x-createPassword_text),
+        :global(.vtex-account) :global(.vtex-my-authentication-1-x-authenticationScreen_container) :global(.vtex-my-authentication-1-x-box_container) :global(.vtex-my-authentication-1-x-box_content) :global(.vtex-my-authentication-1-x-createPassword_text) {
+          font-size: 14px;
+          font-family: var(--font-global);
+          font-weight: 400;
+          color: #000;
+          line-height: 19px;
+          margin-bottom: 10px; }
+          :global(.vtex-account) :global(.vtex-my-authentication-1-x-authenticationScreen_container) :global(.vtex-my-authentication-1-x-authenticationScreen_passBox) :global(.vtex-my-authentication-1-x-box_content) :global(.vtex-my-authentication-1-x-createPassword_text) :global(.c-muted-1),
+          :global(.vtex-account) :global(.vtex-my-authentication-1-x-authenticationScreen_container) :global(.vtex-my-authentication-1-x-box_container) :global(.vtex-my-authentication-1-x-box_content) :global(.vtex-my-authentication-1-x-createPassword_text) :global(.c-muted-1) {
+            color: #84754E; }
+      :global(.vtex-account) :global(.vtex-my-authentication-1-x-authenticationScreen_container) :global(.vtex-my-authentication-1-x-authenticationScreen_passBox) :global(.vtex-my-authentication-1-x-savePassButton_container) :global(.vtex-button),
+      :global(.vtex-account) :global(.vtex-my-authentication-1-x-authenticationScreen_container) :global(.vtex-my-authentication-1-x-box_container) :global(.vtex-my-authentication-1-x-savePassButton_container) :global(.vtex-button) {
+        font-family: var(--font-global);
+        font-size: 14px;
+        font-style: normal;
+        font-weight: 700;
+        line-height: 19px;
+        text-align: center;
+        color: #fff;
+        background-color: #000;
+        text-decoration: none;
+        cursor: pointer;
+        text-transform: uppercase;
+        width: 250px;
+        margin-top: 20px;
+        margin-left: 10px; }
+        :global(.vtex-account) :global(.vtex-my-authentication-1-x-authenticationScreen_container) :global(.vtex-my-authentication-1-x-authenticationScreen_passBox) :global(.vtex-my-authentication-1-x-savePassButton_container) :global(.vtex-button):hover,
+        :global(.vtex-account) :global(.vtex-my-authentication-1-x-authenticationScreen_container) :global(.vtex-my-authentication-1-x-box_container) :global(.vtex-my-authentication-1-x-savePassButton_container) :global(.vtex-button):hover {
+          color: #fff;
+          background-color: #000; }
+      :global(.vtex-account) :global(.vtex-my-authentication-1-x-authenticationScreen_container) :global(.vtex-my-authentication-1-x-authenticationScreen_passBox) :global(.vtex-my-authentication-1-x-savePassButton_container) :global(.vtex-button.bg-disabled),
+      :global(.vtex-account) :global(.vtex-my-authentication-1-x-authenticationScreen_container) :global(.vtex-my-authentication-1-x-box_container) :global(.vtex-my-authentication-1-x-savePassButton_container) :global(.vtex-button.bg-disabled) {
+        background: #C2C2C2; }
+    :global(.vtex-account) :global(.vtex-my-authentication-1-x-authenticationScreen_container) :global(.vtex-my-authentication-1-x-box_footer) {
+      display: flex;
+      justify-content: flex-start; }
+      :global(.vtex-account) :global(.vtex-my-authentication-1-x-authenticationScreen_container) :global(.vtex-my-authentication-1-x-box_footer) :global(.vtex-button) {
+        font-family: var(--font-global);
+        font-size: 14px;
+        font-style: normal;
+        font-weight: 700;
+        line-height: 19px;
+        text-align: left;
+        color: #84754E;
+        text-transform: none;
+        background-color: transparent;
+        border: none; }
+        :global(.vtex-account) :global(.vtex-my-authentication-1-x-authenticationScreen_container) :global(.vtex-my-authentication-1-x-box_footer) :global(.vtex-button):hover {
+          background-color: transparent; }
+    :global(.vtex-account) :global(.vtex-my-authentication-1-x-authenticationScreen_container) :global(.vtex-my-authentication-1-x-passValidation_container) :global(.vtex-my-authentication-1-x-passValidation_title) {
+      font-size: 14px;
+      font-family: var(--font-global);
+      font-weight: 400;
+      color: #000;
+      line-height: 19px; }
+    :global(.vtex-account) :global(.vtex-my-authentication-1-x-authenticationScreen_container) :global(.vtex-my-authentication-1-x-passValidation_container) :global(.vtex-my-authentication-1-x-passValidation_content) {
+      font-size: 14px;
+      font-family: var(--font-global);
+      font-weight: 400;
+      color: #000;
+      line-height: 19px; }
+    :global(.vtex-account) :global(.vtex-my-authentication-1-x-authenticationScreen_container) :global(.vtex-my-authentication-1-x-passValidation_container) :global(.vtex-my-authentication-1-x-passValidation_iconSuccess) {
+      background-image: url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAA8AAAAQCAYAAADJViUEAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAABnSURBVHgB3Y+xEYAgDEU/WcwFYAdcwVMbS6FyCNnBAXQxL2pngUo8G3ll7t5LAvwShRe4VgdeaYaUQ/SNGSHlW3Ef2P6hdrvR1TpcBZJOjQVEP54DKaKKBZioIOalG6YSUnxlLPJlAz/LN8EtAPzoAAAAAElFTkSuQmCC");
+      background-repeat: no-repeat;
+      background-size: contain;
+      background-position: center;
+      width: 15px;
+      height: 15px; }
+      :global(.vtex-account) :global(.vtex-my-authentication-1-x-authenticationScreen_container) :global(.vtex-my-authentication-1-x-passValidation_container) :global(.vtex-my-authentication-1-x-passValidation_iconSuccess) :global(.vtex__icon-success) {
+        display: none; }
+  :global(.vtex-account) :global(.vtex-my-authentication-1-x-loginSessionsScreen_container) {
+    margin: 0;
+    padding: 0; }
+    :global(.vtex-account) :global(.vtex-my-authentication-1-x-loginSessionsScreen_container) :global(.vtex-my-authentication-1-x-box_header) :global(.vtex-my-authentication-1-x-loginSession_currSessionText) {
+      color: #8b6da1; }
+    :global(.vtex-account) :global(.vtex-my-authentication-1-x-loginSessionsScreen_container) :global(.vtex-my-authentication-1-x-box_header) rect {
+      fill: #8b6da1; }
+    :global(.vtex-account) :global(.vtex-my-authentication-1-x-loginSessionsScreen_container) :global(.vtex-my-authentication-1-x-loginSessions_list) {
+      gap: 20px; }
+      @media screen and (max-width: 1024px) {
+        :global(.vtex-account) :global(.vtex-my-authentication-1-x-loginSessionsScreen_container) :global(.vtex-my-authentication-1-x-loginSessions_list) {
+          flex-direction: column; }
+          :global(.vtex-account) :global(.vtex-my-authentication-1-x-loginSessionsScreen_container) :global(.vtex-my-authentication-1-x-loginSessions_list) :global(.vtex-my-authentication-1-x-box_container) {
+            width: 100%; } }
+    :global(.vtex-account) :global(.vtex-my-authentication-1-x-loginSessionsScreen_container) :global(.vtex-my-authentication-1-x-box_content),
+    :global(.vtex-account) :global(.vtex-my-authentication-1-x-loginSessionsScreen_container) :global(.vtex-my-authentication-1-x-box_footer) {
+      padding: 24px; }
+      :global(.vtex-account) :global(.vtex-my-authentication-1-x-loginSessionsScreen_container) :global(.vtex-my-authentication-1-x-box_content) div,
+      :global(.vtex-account) :global(.vtex-my-authentication-1-x-loginSessionsScreen_container) :global(.vtex-my-authentication-1-x-box_footer) div {
+        font-family: var(--font-global);
+        font-size: 14px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 19px;
+        text-align: left;
+        color: #000; }
+      :global(.vtex-account) :global(.vtex-my-authentication-1-x-loginSessionsScreen_container) :global(.vtex-my-authentication-1-x-box_content) :global(.vtex-my-authentication-1-x-loginSession_device),
+      :global(.vtex-account) :global(.vtex-my-authentication-1-x-loginSessionsScreen_container) :global(.vtex-my-authentication-1-x-box_footer) :global(.vtex-my-authentication-1-x-loginSession_device) {
+        font-weight: 700; }
+      :global(.vtex-account) :global(.vtex-my-authentication-1-x-loginSessionsScreen_container) :global(.vtex-my-authentication-1-x-box_content) :global(.vtex-button__label),
+      :global(.vtex-account) :global(.vtex-my-authentication-1-x-loginSessionsScreen_container) :global(.vtex-my-authentication-1-x-box_footer) :global(.vtex-button__label) {
+        font-family: var(--font-global);
+        font-size: 14px;
+        font-style: normal;
+        font-weight: 900;
+        line-height: 13px;
+        letter-spacing: 0em;
+        text-align: center;
+        text-transform: uppercase;
+        color: #fff; }
+      :global(.vtex-account) :global(.vtex-my-authentication-1-x-loginSessionsScreen_container) :global(.vtex-my-authentication-1-x-box_content) :global(.c-on-base),
+      :global(.vtex-account) :global(.vtex-my-authentication-1-x-loginSessionsScreen_container) :global(.vtex-my-authentication-1-x-box_footer) :global(.c-on-base) {
+        color: #3d3935; }
+    :global(.vtex-account) :global(.vtex-my-authentication-1-x-loginSessionsScreen_container) :global(.vtex-my-authentication-1-x-loginSessions_box) {
+      padding: 0; }
+      :global(.vtex-account) :global(.vtex-my-authentication-1-x-loginSessionsScreen_container) :global(.vtex-my-authentication-1-x-loginSessions_box) :global(.vtex-my-authentication-1-x-box_header) :global(.vtex-my-authentication-1-x-loginSession_currSessionText) {
+        font-family: var(--font-global);
+        font-size: 14px;
+        line-height: 19px;
+        color: #000; }
+      :global(.vtex-account) :global(.vtex-my-authentication-1-x-loginSessionsScreen_container) :global(.vtex-my-authentication-1-x-loginSessions_box) :global(.vtex-my-authentication-1-x-box_header) :global(.vtex-my-authentication-1-x-loginSession_currSessionIcon) {
+        background-image: url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAA8AAAAPCAYAAAA71pVKAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAACMSURBVHgBpY8LDYAwDEQPFCBhDpgDcALOwAESkAAOsICD0SUdWZr9GC+5LNn62g5IM6GSmWIoIyq4WN7xkZlFUzP9EnJwesNTeoqiaD5jnJSbTxscYkpprIeuosHB3staKC5SdGwZcfOLW/xAyipTr1OPcs09cNfFuvp/U942i/emY7KVBoRR3KR3Fw/kPVAm6PZiCQAAAABJRU5ErkJggg==");
+        width: 15px;
+        height: 15px;
+        background-repeat: no-repeat;
+        background-position: center; }
+        :global(.vtex-account) :global(.vtex-my-authentication-1-x-loginSessionsScreen_container) :global(.vtex-my-authentication-1-x-loginSessions_box) :global(.vtex-my-authentication-1-x-box_header) :global(.vtex-my-authentication-1-x-loginSession_currSessionIcon) :global(svg) {
+          display: none; }
+      :global(.vtex-account) :global(.vtex-my-authentication-1-x-loginSessionsScreen_container) :global(.vtex-my-authentication-1-x-loginSessions_box) :global(.vtex-my-authentication-1-x-box_headerSeparator) {
+        border-top: 1px solid #f1f1f1; }
+  :global(.vtex-account) :global(.vtex-my-authentication-1-x-box_container) {
+    border-radius: 0;
+    border: 1px solid #f1f1f1; }
+
+:global(.vtex-login-2-x-box) {
+  min-width: 100%; }
+
+:global(.vtex-login-2-x-accountOptions) :global(.vtex-login-2-x-button),
+:global(.vtex-login-2-x-accountOptions) :global(.vtex-button) {
+  padding: 0; }
+  :global(.vtex-login-2-x-accountOptions) :global(.vtex-login-2-x-button) :global(.t-action--small),
+  :global(.vtex-login-2-x-accountOptions) :global(.vtex-button) :global(.t-action--small) {
+    font-family: var(--font-global);
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 17px;
+    letter-spacing: 0.04em;
+    text-align: left;
+    letter-spacing: 0em;
+    text-decoration: none;
+    color: #222222;
+    text-transform: capitalize;
+    cursor: pointer;
+    text-align: center;
+    margin: 0; }
+  :global(.vtex-login-2-x-accountOptions) :global(.vtex-login-2-x-button):hover,
+  :global(.vtex-login-2-x-accountOptions) :global(.vtex-button):hover {
+    background-color: transparent; }
+
+:global(.vtex-login-2-x-accountOptions) :global(.b--muted-4) {
+  margin: 8px 0; }
+
+:global(.vtex-login-2-x-accountOptions) hr {
+  display: none; }
+
+.menu {
+  padding: 0 0 0 22px; }
+  @media screen and (min-width: 1024px) {
+    .menu {
+      min-width: 241px; } }
+  @media screen and (max-width: 1024px) {
+    .menu {
+      padding: 30px 76px 0; } }
+
+.userInfo {
+  margin-bottom: 38px; }
+
+.userImage {
+  display: none; }
+
+:global(.vtex-pageHeader-link__container) {
+  margin-bottom: 11px; }
+  :global(.vtex-pageHeader-link__container) :global(.vtex-button) {
+    color: #7f7f7f;
+    background-color: #fff;
+    text-decoration: none; }
+    :global(.vtex-pageHeader-link__container) :global(.vtex-button) :global(.vtex__icon-arrow-back) {
+      display: none; }
+    :global(.vtex-pageHeader-link__container) :global(.vtex-button) :global(.t-action--small) {
+      font-size: 12px;
+      text-transform: capitalize;
+      text-decoration: underline;
+      margin: 0;
+      display: flex;
+      align-items: center; }
+      :global(.vtex-pageHeader-link__container) :global(.vtex-button) :global(.t-action--small)::before {
+        content: url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAEISURBVHgBnZO9rgFBFMfPcvcmt7v3DdziFrdTaVQiEg1ZT2C9wZKgQHxFFCR4AyWVCI2C3QqlUsQDKDdRijlmJCIYZta/mkzO7zdfZwAkUzS072omGr+fd8nCqkpMhaDuWFDPap4zDLjKN0cBRwIGEyQmIFq5xijBq3GJYCSkS1dOPqvjCmppzXuFx2V4EYUHI7Azk1KuMe6AIDc7qKQjOoORgCEDPwjoM9nngRukc1NqLjbroP9/AoC9gP/vy5xvLEcCltl8vQv5fvvg/mhRyY9Iwt3sdLm1qWQoI3l6WlmJAoLUjbDnqH4OkLZygdONQgHL5TPRy7UPh32s3LZseCe1VES/nzsBVZ59Mj3xts0AAAAASUVORK5CYII=");
+        margin-right: 12px; }
+    :global(.vtex-pageHeader-link__container) :global(.vtex-button)::before {
+      content: "" !important; }
+
+:global(.vtex-account__page-body) {
+  margin: 20px 0 0;
+  padding: 0; }
+  @media screen and (max-width: 1024px) {
+    :global(.vtex-account__page-body) {
+      margin: 18px 0 0; } }
+
+.profileBoxContainer {
+  padding: 0 10px 0 0; }
+  @media screen and (max-width: 1024px) {
+    .profileBoxContainer {
+      padding: 0;
+      margin-bottom: 6px; } }
+
+.boxContainerBody {
+  padding: 20px; }
+
+@media screen and (max-width: 1024px) {
+  .nameContainer,
+  .genderContainer,
+  .phoneNumberContainer {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); } }
+
+.boxContainerFooter {
+  padding: 9px 19px 17px; }
+
+.firstNameSubContainer,
+.lastNameSubContainer,
+.emailContainer,
+.documentsSubContainer,
+.genderSubContainer {
+  margin: 0 0 50px; }
+
+.dateOfBirthSubContainer,
+.phoneNumberSubContainer {
+  margin: 0; }
+
+@media screen and (max-width: 1024px) {
+  .passwordBoxContainer {
+    margin-bottom: 14px; } }
+
+.passwordBoxContainer .boxContainerBody {
+  padding: 19px 26px 25px; }
+  @media screen and (max-width: 1024px) {
+    .passwordBoxContainer .boxContainerBody {
+      padding: 18px 21px 33px; } }
+  .passwordBoxContainer .boxContainerBody :global(.t-heading-6) {
+    font-size: 0;
+    max-width: 266px;
+    margin: 0 auto; }
+    .passwordBoxContainer .boxContainerBody :global(.t-heading-6)::after {
+      content: "Você ainda não possui uma senha. Para cadastrar, envie um código de acesso para o seu email.";
+      font-size: 14px;
+      font-family: "Gotham"; }
+  .passwordBoxContainer .boxContainerBody :global(.pt4) :global(.vtex-button),
+  .passwordBoxContainer .boxContainerBody :global(.mb7) :global(.vtex-button) {
+    height: 40px;
+    width: 100%;
+    min-height: 40px;
+    color: #fff;
+    background: #000;
+    border: none;
+    border-radius: 2px;
+    padding: 0;
+    margin: 0;
+    text-transform: none;
+    font-size: 12px;
+    text-decoration: none; }
+  .passwordBoxContainer .boxContainerBody :global(.pt4) :global(.vtex-input),
+  .passwordBoxContainer .boxContainerBody :global(.mb7) :global(.vtex-input) {
+    width: 100%; }
+    .passwordBoxContainer .boxContainerBody :global(.pt4) :global(.vtex-input) :global(.vtex-input__label),
+    .passwordBoxContainer .boxContainerBody :global(.mb7) :global(.vtex-input) :global(.vtex-input__label) {
+      color: #343434;
+      font-size: 12px;
+      font-weight: normal; }
+    .passwordBoxContainer .boxContainerBody :global(.pt4) :global(.vtex-input) :global(.vtex-input-prefix__group),
+    .passwordBoxContainer .boxContainerBody :global(.mb7) :global(.vtex-input) :global(.vtex-input-prefix__group) {
+      min-height: 40px;
+      border-radius: 2px;
+      border: 1px solid #e0e0e0; }
+  .passwordBoxContainer .boxContainerBody :global(.mb7) :global(.f6) {
+    font-size: 12px;
+    color: #343434;
+    font-weight: normal; }
+  .passwordBoxContainer .boxContainerBody :global(.vtex-button) {
+    height: 40px;
+    width: 100%;
+    min-height: 40px;
+    color: #fff;
+    background: #000;
+    border: none;
+    border-radius: 2px;
+    padding: 0;
+    margin: 0;
+    text-transform: uppercase;
+    font-size: 12px;
+    text-decoration: none; }
+    .passwordBoxContainer .boxContainerBody :global(.vtex-button):disabled {
+      background: #ccc !important;
+      border: none; }
+      .passwordBoxContainer .boxContainerBody :global(.vtex-button):disabled :global(.vtex-button__label) {
+        color: #fff; }
+
+.passwordBoxContainer .boxContainerFooter {
+  padding: 16px 19px 17px; }
+
+@media screen and (max-width: 1024px) {
+  .newsletterBoxContainer {
+    margin-top: 0; } }
+
+.newsletterBoxContainer .boxContainer {
+  max-width: 350px; }
+
+.newsletterBoxContainer .boxContainerBody {
+  padding: 20px; }
+
+.newsletterBoxContainer .passwordBox :global(.vtex-checkbox__line-container) {
+  display: flex;
+  align-items: center; }
+
+.newsletterBoxContainer .passwordBox :global(.vtex-checkbox__inner-container) {
+  width: 16px;
+  height: 16px;
+  border: 1px solid #666666;
+  padding: 2px; }
+
+.newsletterBoxContainer .passwordBox :global(.vtex__icon-check) {
+  display: none; }
+
+.newsletterBoxContainer .passwordBox :global(.vtex-checkbox__label) {
+  font-family: var(--font-global);
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 19px;
+  text-align: left;
+  color: #000 !important; }
+
+.profileFormBoxContainer .boxContainer {
+  max-width: 464px; }
+  .profileFormBoxContainer .boxContainer .boxContainerBody {
+    padding: 20px; }
+
+.profileFormBoxContainer :global(.vtex-profile-form-3-x-styleguideInput) {
+  padding-bottom: 13px; }
+  .profileFormBoxContainer :global(.vtex-profile-form-3-x-styleguideInput) :global(.vtex-input__label),
+  .profileFormBoxContainer :global(.vtex-profile-form-3-x-styleguideInput) :global(.vtex-dropdown__label) {
+    font-size: 12px;
+    font-family: "Gotham";
+    line-height: 14px;
+    color: #343434; }
+  .profileFormBoxContainer :global(.vtex-profile-form-3-x-styleguideInput) :global(.vtex-dropdown) :global(.vtex-dropdown__button) {
+    height: 40px;
+    display: flex;
+    align-items: center;
+    position: relative; }
+    .profileFormBoxContainer :global(.vtex-profile-form-3-x-styleguideInput) :global(.vtex-dropdown) :global(.vtex-dropdown__button) :global(.vtex-dropdown__arrow) {
+      position: absolute;
+      right: 14px; }
+  .profileFormBoxContainer :global(.vtex-profile-form-3-x-styleguideInput) :global(.vtex-dropdown) :global(.b--light-gray) {
+    border: 1px solid #e0e0e0;
+    border-radius: 2px; }
+
+.profileFormBoxContainer :global(.vtex-input-prefix__group) {
+  height: 40px; }
+  .profileFormBoxContainer :global(.vtex-input-prefix__group) :global(.b--solid) {
+    border: 1px solid #e0e0e0;
+    border-radius: 2px; }
+
+.profileFormBoxContainer :global(.vtex-button) {
+  height: 40px;
+  width: 100%;
+  min-height: 40px;
+  color: #fff;
+  background: #000;
+  border: none;
+  border-radius: 2px;
+  padding: 0;
+  margin: 0;
+  text-transform: none;
+  font-size: 12px;
+  text-decoration: none; }
+
+@media (min-width: 1024px) {
+  :global(.vtex-account__cards-list) :global(w-80.w-60-l) {
+    width: 100%;
+    margin: 0;
+    text-align: left; } }
+
+:global(.vtex-account__cards-list) :global(.t-heading-4.mt0) {
+  display: block;
+  text-align: center;
+  margin-top: 20px; }
+  @media screen and (min-width: 1025px) {
+    :global(.vtex-account__cards-list) :global(.t-heading-4.mt0) {
+      margin-top: 50px; } }
+  :global(.vtex-account__cards-list) :global(.t-heading-4.mt0) :global(.c-on-base) {
+    font-size: 0; }
+    :global(.vtex-account__cards-list) :global(.t-heading-4.mt0) :global(.c-on-base)::after {
+      content: "Você ainda não possui nenhum cartão cadastrado.";
+      font-family: var(--font-global);
+      font-style: normal;
+      font-weight: normal;
+      font-size: 16px;
+      line-height: 22px;
+      letter-spacing: 0.1em;
+      color: #000; }
+
+:global(.vtex-account__cards-list) :global(.vtex-my-cards-1-x-paymentsList) {
+  justify-content: space-between; }
+
+:global(.vtex-account__cards-list) :global(.vtex-my-cards-1-x-boxContainer) {
+  width: calc(50% - 30px);
+  padding: 0px;
+  padding-bottom: 25px; }
+  :global(.vtex-account__cards-list) :global(.vtex-my-cards-1-x-boxContainer) > article {
+    border-radius: 0;
+    border: 1px solid #bfc0bf; }
+  :global(.vtex-account__cards-list) :global(.vtex-my-cards-1-x-boxContainer) :global(.c-on-base),
+  :global(.vtex-account__cards-list) :global(.vtex-my-cards-1-x-boxContainer) :global(.light) {
+    font-family: var(--font-global);
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 15px;
+    letter-spacing: 0em;
+    text-align: left;
+    color: #595a59; }
+  :global(.vtex-account__cards-list) :global(.vtex-my-cards-1-x-boxContainer) :global(.light) {
+    font-weight: 400;
+    color: #bfc0bf; }
+  :global(.vtex-account__cards-list) :global(.vtex-my-cards-1-x-boxContainer) :global(.vtex-button__label) {
+    font-family: var(--font-global);
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 19px;
+    text-align: left;
+    color: #84754E;
+    text-decoration: underline;
+    text-transform: none; }
+  :global(.vtex-account__cards-list) :global(.vtex-my-cards-1-x-boxContainer) :global(.vtex-button):hover {
+    background: transparent; }
+
+@media (max-width: 767px) {
+  :global(.vtex-account__cards-list) :global(.vtex-my-cards-1-x-paymentsList) {
+    flex-direction: column; }
+  :global(.vtex-account__cards-list) :global(.vtex-my-cards-1-x-boxContainer) {
+    width: 100%; } }
+
+.addressBox :global(.pb5) {
+  width: 100%;
+  padding: 0; }
+
+.addressBox .boxContainer {
+  width: 100%;
+  margin-bottom: 20px; }
+  .addressBox .boxContainer .boxContainerBody {
+    padding: 32px 30px 0; }
+    .addressBox .boxContainer .boxContainerBody :global(.pv4) {
+      width: 100%;
+      padding: 0;
+      height: auto; }
+    .addressBox .boxContainer .boxContainerBody :global(.address-summary) {
+      font-size: 14px;
+      color: #000;
+      font-weight: normal;
+      font-family: var(--font-global); }
+  .addressBox .boxContainer .boxContainerFooter {
+    padding: 22px 19px 20px; }
+    .addressBox .boxContainer .boxContainerFooter :global(.vtex-button) {
+      font-family: var(--font-global);
+      font-size: 14px;
+      font-style: normal;
+      font-weight: 700;
+      line-height: 19px;
+      text-align: left;
+      color: #84754E;
+      text-transform: capitalize; }
+      .addressBox .boxContainer .boxContainerFooter :global(.vtex-button):hover {
+        background-color: transparent; }
+
+.addressCreate .boxContainer .boxContainerBody,
+.addressList .boxContainer .boxContainerBody {
+  padding: 20px; }
+  .addressCreate .boxContainer .boxContainerBody :global(.vtex-address-form__country),
+  .addressList .boxContainer .boxContainerBody :global(.vtex-address-form__country) {
+    padding-bottom: 20px; }
+    .addressCreate .boxContainer .boxContainerBody :global(.vtex-address-form__country) :global(.vtex-dropdown) :global(.vtex-dropdown__label),
+    .addressList .boxContainer .boxContainerBody :global(.vtex-address-form__country) :global(.vtex-dropdown) :global(.vtex-dropdown__label) {
+      font-size: 14px;
+      line-height: 19px;
+      color: #000;
+      font-weight: normal;
+      font-family: var(--font-global); }
+    .addressCreate .boxContainer .boxContainerBody :global(.vtex-address-form__country) :global(.vtex-dropdown) :global(.vtex-address-form-4-x-container),
+    .addressList .boxContainer .boxContainerBody :global(.vtex-address-form__country) :global(.vtex-dropdown) :global(.vtex-address-form-4-x-container) {
+      height: 40px;
+      border: 1px solid #e0e0e0;
+      border-radius: 2px; }
+      .addressCreate .boxContainer .boxContainerBody :global(.vtex-address-form__country) :global(.vtex-dropdown) :global(.vtex-address-form-4-x-container) :global(.vtex-dropdown__button),
+      .addressList .boxContainer .boxContainerBody :global(.vtex-address-form__country) :global(.vtex-dropdown) :global(.vtex-address-form-4-x-container) :global(.vtex-dropdown__button) {
+        display: flex;
+        align-items: center;
+        position: relative; }
+        .addressCreate .boxContainer .boxContainerBody :global(.vtex-address-form__country) :global(.vtex-dropdown) :global(.vtex-address-form-4-x-container) :global(.vtex-dropdown__button) :global(.vtex-dropdown__arrow),
+        .addressList .boxContainer .boxContainerBody :global(.vtex-address-form__country) :global(.vtex-dropdown) :global(.vtex-address-form-4-x-container) :global(.vtex-dropdown__button) :global(.vtex-dropdown__arrow) {
+          position: absolute;
+          top: 12px;
+          right: 14px; }
+  .addressCreate .boxContainer .boxContainerBody :global(.vtex-address-form__postalCode),
+  .addressList .boxContainer .boxContainerBody :global(.vtex-address-form__postalCode) {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 10px;
+    margin-bottom: 20px;
+    padding-bottom: 0; }
+    .addressCreate .boxContainer .boxContainerBody :global(.vtex-address-form__postalCode) :global(.vtex-input),
+    .addressList .boxContainer .boxContainerBody :global(.vtex-address-form__postalCode) :global(.vtex-input) {
+      max-width: 100%; }
+    .addressCreate .boxContainer .boxContainerBody :global(.vtex-address-form__postalCode) :global(.vtex-input__label),
+    .addressList .boxContainer .boxContainerBody :global(.vtex-address-form__postalCode) :global(.vtex-input__label) {
+      font-size: 0;
+      line-height: 19px;
+      color: #000;
+      font-weight: normal; }
+      .addressCreate .boxContainer .boxContainerBody :global(.vtex-address-form__postalCode) :global(.vtex-input__label)::before,
+      .addressList .boxContainer .boxContainerBody :global(.vtex-address-form__postalCode) :global(.vtex-input__label)::before {
+        content: 'Código Postal (CEP)';
+        font-size: 14px; }
+    .addressCreate .boxContainer .boxContainerBody :global(.vtex-address-form__postalCode) :global(.vtex-input-prefix__group),
+    .addressList .boxContainer .boxContainerBody :global(.vtex-address-form__postalCode) :global(.vtex-input-prefix__group) {
+      min-height: 40px;
+      border: 1px solid #D8D7D7;
+      width: 180px; }
+    .addressCreate .boxContainer .boxContainerBody :global(.vtex-address-form__postalCode) :global(.pt4),
+    .addressList .boxContainer .boxContainerBody :global(.vtex-address-form__postalCode) :global(.pt4) {
+      margin-top: 25px; }
+      .addressCreate .boxContainer .boxContainerBody :global(.vtex-address-form__postalCode) :global(.pt4) :global(.c-link) :global(.vtex__icon-external-link),
+      .addressList .boxContainer .boxContainerBody :global(.vtex-address-form__postalCode) :global(.pt4) :global(.c-link) :global(.vtex__icon-external-link) {
+        display: none; }
+  .addressCreate .boxContainer .boxContainerBody :global(.address-summary),
+  .addressList .boxContainer .boxContainerBody :global(.address-summary) {
+    font-size: 14px;
+    line-height: 19px;
+    color: #000;
+    font-weight: normal;
+    font-family: var(--font-global); }
+    .addressCreate .boxContainer .boxContainerBody :global(.address-summary) :global(.c-link.pointer),
+    .addressList .boxContainer .boxContainerBody :global(.address-summary) :global(.c-link.pointer) {
+      text-decoration: underline;
+      color: #84754E;
+      font-weight: 400;
+      font-size: 14px;
+      font-weight: bold; }
+  .addressCreate .boxContainer .boxContainerBody :global(.vtex-button),
+  .addressList .boxContainer .boxContainerBody :global(.vtex-button) {
+    height: 40px;
+    width: 100%;
+    min-height: 40px;
+    font-family: var(--font-global);
+    color: #fff;
+    background: #000;
+    border: none;
+    border-radius: 0;
+    padding: 0;
+    margin: 0;
+    text-transform: uppercase;
+    font-size: 12px;
+    text-decoration: none; }
+    .addressCreate .boxContainer .boxContainerBody :global(.vtex-button):disabled,
+    .addressList .boxContainer .boxContainerBody :global(.vtex-button):disabled {
+      background: #C2C2C2 !important;
+      border: none; }
+      .addressCreate .boxContainer .boxContainerBody :global(.vtex-button):disabled :global(.vtex-button__label),
+      .addressList .boxContainer .boxContainerBody :global(.vtex-button):disabled :global(.vtex-button__label) {
+        color: #fff; }
+  .addressCreate .boxContainer .boxContainerBody :global(.vtex-address-form__street),
+  .addressCreate .boxContainer .boxContainerBody :global(.vtex-address-form__number),
+  .addressCreate .boxContainer .boxContainerBody :global(.vtex-address-form__complement),
+  .addressCreate .boxContainer .boxContainerBody :global(.vtex-address-form__city),
+  .addressCreate .boxContainer .boxContainerBody :global(.vtex-address-form__state),
+  .addressCreate .boxContainer .boxContainerBody :global(.vtex-address-form__receiverName),
+  .addressList .boxContainer .boxContainerBody :global(.vtex-address-form__street),
+  .addressList .boxContainer .boxContainerBody :global(.vtex-address-form__number),
+  .addressList .boxContainer .boxContainerBody :global(.vtex-address-form__complement),
+  .addressList .boxContainer .boxContainerBody :global(.vtex-address-form__city),
+  .addressList .boxContainer .boxContainerBody :global(.vtex-address-form__state),
+  .addressList .boxContainer .boxContainerBody :global(.vtex-address-form__receiverName) {
+    padding: 0 0 20px; }
+    .addressCreate .boxContainer .boxContainerBody :global(.vtex-address-form__street) :global(.vtex-input__label),
+    .addressCreate .boxContainer .boxContainerBody :global(.vtex-address-form__number) :global(.vtex-input__label),
+    .addressCreate .boxContainer .boxContainerBody :global(.vtex-address-form__complement) :global(.vtex-input__label),
+    .addressCreate .boxContainer .boxContainerBody :global(.vtex-address-form__city) :global(.vtex-input__label),
+    .addressCreate .boxContainer .boxContainerBody :global(.vtex-address-form__state) :global(.vtex-input__label),
+    .addressCreate .boxContainer .boxContainerBody :global(.vtex-address-form__receiverName) :global(.vtex-input__label),
+    .addressList .boxContainer .boxContainerBody :global(.vtex-address-form__street) :global(.vtex-input__label),
+    .addressList .boxContainer .boxContainerBody :global(.vtex-address-form__number) :global(.vtex-input__label),
+    .addressList .boxContainer .boxContainerBody :global(.vtex-address-form__complement) :global(.vtex-input__label),
+    .addressList .boxContainer .boxContainerBody :global(.vtex-address-form__city) :global(.vtex-input__label),
+    .addressList .boxContainer .boxContainerBody :global(.vtex-address-form__state) :global(.vtex-input__label),
+    .addressList .boxContainer .boxContainerBody :global(.vtex-address-form__receiverName) :global(.vtex-input__label) {
+      font-size: 14px;
+      line-height: 19px;
+      color: #000;
+      font-weight: normal;
+      font-family: var(--font-global); }
+    .addressCreate .boxContainer .boxContainerBody :global(.vtex-address-form__street) :global(.vtex-input-prefix__group),
+    .addressCreate .boxContainer .boxContainerBody :global(.vtex-address-form__number) :global(.vtex-input-prefix__group),
+    .addressCreate .boxContainer .boxContainerBody :global(.vtex-address-form__complement) :global(.vtex-input-prefix__group),
+    .addressCreate .boxContainer .boxContainerBody :global(.vtex-address-form__city) :global(.vtex-input-prefix__group),
+    .addressCreate .boxContainer .boxContainerBody :global(.vtex-address-form__state) :global(.vtex-input-prefix__group),
+    .addressCreate .boxContainer .boxContainerBody :global(.vtex-address-form__receiverName) :global(.vtex-input-prefix__group),
+    .addressList .boxContainer .boxContainerBody :global(.vtex-address-form__street) :global(.vtex-input-prefix__group),
+    .addressList .boxContainer .boxContainerBody :global(.vtex-address-form__number) :global(.vtex-input-prefix__group),
+    .addressList .boxContainer .boxContainerBody :global(.vtex-address-form__complement) :global(.vtex-input-prefix__group),
+    .addressList .boxContainer .boxContainerBody :global(.vtex-address-form__city) :global(.vtex-input-prefix__group),
+    .addressList .boxContainer .boxContainerBody :global(.vtex-address-form__state) :global(.vtex-input-prefix__group),
+    .addressList .boxContainer .boxContainerBody :global(.vtex-address-form__receiverName) :global(.vtex-input-prefix__group) {
+      min-height: 40px;
+      border-radius: 0;
+      border: 1px solid #D8D7D7; }
+  .addressCreate .boxContainer .boxContainerBody :global(.vtex-address-form__number),
+  .addressList .boxContainer .boxContainerBody :global(.vtex-address-form__number) {
+    display: block; }
+  .addressCreate .boxContainer .boxContainerBody :global(.vtex-address-form__receiverName),
+  .addressList .boxContainer .boxContainerBody :global(.vtex-address-form__receiverName) {
+    padding: 0 0 10px; }
+
+.addressEdit .boxContainer .boxContainerBody {
+  padding: 25px 24px; }
+  .addressEdit .boxContainer .boxContainerBody :global(.vtex-address-form__country) {
+    padding-bottom: 20px; }
+    .addressEdit .boxContainer .boxContainerBody :global(.vtex-address-form__country) :global(.vtex-dropdown) :global(.vtex-dropdown__label) {
+      font-size: 14px;
+      line-height: 19px;
+      color: #000;
+      font-weight: normal;
+      font-family: var(--font-global); }
+    .addressEdit .boxContainer .boxContainerBody :global(.vtex-address-form__country) :global(.vtex-dropdown) :global(.vtex-address-form-4-x-container) {
+      height: 40px;
+      border: 1px solid #e0e0e0;
+      border-radius: 2px; }
+      .addressEdit .boxContainer .boxContainerBody :global(.vtex-address-form__country) :global(.vtex-dropdown) :global(.vtex-address-form-4-x-container) :global(.vtex-dropdown__button) {
+        display: flex;
+        align-items: center;
+        position: relative; }
+        .addressEdit .boxContainer .boxContainerBody :global(.vtex-address-form__country) :global(.vtex-dropdown) :global(.vtex-address-form-4-x-container) :global(.vtex-dropdown__button) :global(.vtex-dropdown__arrow) {
+          position: absolute;
+          top: 12px;
+          right: 14px; }
+  .addressEdit .boxContainer .boxContainerBody :global(.vtex-address-form__postalCode) {
+    display: flex;
+    padding: 0;
+    margin-bottom: 20px;
+    gap: 10px; }
+    .addressEdit .boxContainer .boxContainerBody :global(.vtex-address-form__postalCode) :global(.vtex-input) {
+      max-width: 100%; }
+    .addressEdit .boxContainer .boxContainerBody :global(.vtex-address-form__postalCode) :global(.vtex-input__label) {
+      font-size: 0;
+      line-height: 19px;
+      color: #000;
+      font-weight: normal;
+      font-family: var(--font-global); }
+      .addressEdit .boxContainer .boxContainerBody :global(.vtex-address-form__postalCode) :global(.vtex-input__label)::before {
+        content: 'Código Postal (CEP)';
+        font-size: 14px; }
+    .addressEdit .boxContainer .boxContainerBody :global(.vtex-address-form__postalCode) :global(.vtex-input-prefix__group) {
+      min-height: 40px;
+      border-radius: 2px;
+      border: 1px solid #e0e0e0; }
+    .addressEdit .boxContainer .boxContainerBody :global(.vtex-address-form__postalCode) :global(.pt4) {
+      padding: 0 16px 0;
+      display: flex;
+      align-items: center; }
+      .addressEdit .boxContainer .boxContainerBody :global(.vtex-address-form__postalCode) :global(.pt4) :global(.c-link) {
+        display: block;
+        margin-top: 25px; }
+        .addressEdit .boxContainer .boxContainerBody :global(.vtex-address-form__postalCode) :global(.pt4) :global(.c-link) :global(.vtex__icon-external-link) {
+          display: none; }
+  .addressEdit .boxContainer .boxContainerBody :global(.vtex-button) {
+    height: 40px;
+    width: 100%;
+    min-height: 40px;
+    font-family: var(--font-global);
+    color: #fff;
+    background: #000;
+    border: none;
+    border-radius: 2px;
+    padding: 0;
+    margin: 0;
+    text-transform: uppercase;
+    font-size: 14px;
+    text-decoration: none;
+    margin-top: 10px; }
+    .addressEdit .boxContainer .boxContainerBody :global(.vtex-button):disabled {
+      background: #ccc !important;
+      border: none; }
+      .addressEdit .boxContainer .boxContainerBody :global(.vtex-button):disabled :global(.vtex-button__label) {
+        color: #fff; }
+  .addressEdit .boxContainer .boxContainerBody :global(.vtex-address-form__street),
+  .addressEdit .boxContainer .boxContainerBody :global(.vtex-address-form__number),
+  .addressEdit .boxContainer .boxContainerBody :global(.vtex-address-form__complement),
+  .addressEdit .boxContainer .boxContainerBody :global(.vtex-address-form__city),
+  .addressEdit .boxContainer .boxContainerBody :global(.vtex-address-form__state),
+  .addressEdit .boxContainer .boxContainerBody :global(.vtex-address-form__neighborhood),
+  .addressEdit .boxContainer .boxContainerBody :global(.vtex-address-form__reference),
+  .addressEdit .boxContainer .boxContainerBody :global(.vtex-address-form__receiverName) {
+    padding: 0 0 20px; }
+    .addressEdit .boxContainer .boxContainerBody :global(.vtex-address-form__street) :global(.vtex-input__label),
+    .addressEdit .boxContainer .boxContainerBody :global(.vtex-address-form__number) :global(.vtex-input__label),
+    .addressEdit .boxContainer .boxContainerBody :global(.vtex-address-form__complement) :global(.vtex-input__label),
+    .addressEdit .boxContainer .boxContainerBody :global(.vtex-address-form__city) :global(.vtex-input__label),
+    .addressEdit .boxContainer .boxContainerBody :global(.vtex-address-form__state) :global(.vtex-input__label),
+    .addressEdit .boxContainer .boxContainerBody :global(.vtex-address-form__neighborhood) :global(.vtex-input__label),
+    .addressEdit .boxContainer .boxContainerBody :global(.vtex-address-form__reference) :global(.vtex-input__label),
+    .addressEdit .boxContainer .boxContainerBody :global(.vtex-address-form__receiverName) :global(.vtex-input__label) {
+      font-size: 14px;
+      line-height: 19px;
+      color: #000;
+      font-weight: normal;
+      font-family: var(--font-global); }
+    .addressEdit .boxContainer .boxContainerBody :global(.vtex-address-form__street) :global(.vtex-input-prefix__group),
+    .addressEdit .boxContainer .boxContainerBody :global(.vtex-address-form__number) :global(.vtex-input-prefix__group),
+    .addressEdit .boxContainer .boxContainerBody :global(.vtex-address-form__complement) :global(.vtex-input-prefix__group),
+    .addressEdit .boxContainer .boxContainerBody :global(.vtex-address-form__city) :global(.vtex-input-prefix__group),
+    .addressEdit .boxContainer .boxContainerBody :global(.vtex-address-form__state) :global(.vtex-input-prefix__group),
+    .addressEdit .boxContainer .boxContainerBody :global(.vtex-address-form__neighborhood) :global(.vtex-input-prefix__group),
+    .addressEdit .boxContainer .boxContainerBody :global(.vtex-address-form__reference) :global(.vtex-input-prefix__group),
+    .addressEdit .boxContainer .boxContainerBody :global(.vtex-address-form__receiverName) :global(.vtex-input-prefix__group) {
+      min-height: 40px;
+      border-radius: 2px;
+      border: 1px solid #e0e0e0; }
+  .addressEdit .boxContainer .boxContainerBody :global(.vtex-address-form__number) {
+    display: block; }
+  .addressEdit .boxContainer .boxContainerBody :global(.vtex-address-form__receiverName) {
+    padding: 0 0 10px; }
+  .addressEdit .boxContainer .boxContainerBody :global(.mb7) {
+    margin-bottom: 20px; }
+  .addressEdit .boxContainer .boxContainerBody :global(.address-summary) {
+    font-size: 14px;
+    line-height: 19px;
+    color: #000;
+    font-weight: normal;
+    font-family: var(--font-global); }
+    .addressEdit .boxContainer .boxContainerBody :global(.address-summary) :global(.c-link) {
+      font-family: var(--font-global);
+      font-size: 14px;
+      font-style: normal;
+      font-weight: 700;
+      line-height: 19px;
+      text-decoration: underline;
+      text-align: left;
+      color: #84754E; }
+  .addressEdit .boxContainer .boxContainerBody :global(.mt5) {
+    margin: 10px 0 0; }
+    .addressEdit .boxContainer .boxContainerBody :global(.mt5) :global(.vtex-button) {
+      font-family: var(--font-global);
+      font-size: 14px;
+      font-style: normal;
+      font-weight: bold;
+      line-height: 11px;
+      letter-spacing: 0em;
+      text-align: center;
+      color: #000 !important;
+      border: 1px solid #000;
+      background: #fff;
+      border-radius: 2px; }
+
+:global(.vtex-account__orders-list) {
+  display: flex; }
+  :global(.vtex-account__orders-list) :global(.t-heading-4) {
+    font-family: var(--font-global);
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 19px;
+    text-align: center;
+    color: #000;
+    display: block;
+    padding: 0 50px; }
+    @media screen and (min-width: 1025px) {
+      :global(.vtex-account__orders-list) :global(.t-heading-4) {
+        margin-top: 26px;
+        padding: 0; } }
+  :global(.vtex-account__orders-list) :global(.vtex-my-orders-app-3-x-orderCard) {
+    border: 1px solid #F1F1F1;
+    padding: 0px;
+    margin-top: 0; }
+    :global(.vtex-account__orders-list) :global(.vtex-my-orders-app-3-x-orderCard) :global(.vtex-my-orders-app-3-x-orderHeader) {
+      padding: 20px;
+      background-color: #fff;
+      border-bottom: 1px solid #e0e0e0; }
+      @media (min-width: 1024px) {
+        :global(.vtex-account__orders-list) :global(.vtex-my-orders-app-3-x-orderCard) :global(.vtex-my-orders-app-3-x-orderHeader) {
+          padding: 20px 30px; } }
+      :global(.vtex-account__orders-list) :global(.vtex-my-orders-app-3-x-orderCard) :global(.vtex-my-orders-app-3-x-orderHeader) :global(.vtex-my-orders-app-3-x-orderHeaderLabel) {
+        font-family: var(--font-global);
+        font-style: normal;
+        font-weight: normal;
+        font-size: 14px;
+        line-height: 19px;
+        letter-spacing: 0.04em;
+        color: #000;
+        text-transform: initial; }
+      :global(.vtex-account__orders-list) :global(.vtex-my-orders-app-3-x-orderCard) :global(.vtex-my-orders-app-3-x-orderHeader) :global(.vtex-my-orders-app-3-x-orderHeaderValue) {
+        font-family: var(--font-global);
+        font-style: normal;
+        font-weight: bold;
+        font-size: 14px;
+        line-height: 19px;
+        letter-spacing: 0.04em;
+        color: #000; }
+      :global(.vtex-account__orders-list) :global(.vtex-my-orders-app-3-x-orderCard) :global(.vtex-my-orders-app-3-x-orderHeader) :global(.vtex-my-orders-app-3-x-orderHeaderValue) :global(.absolute) {
+        display: none; }
+      :global(.vtex-account__orders-list) :global(.vtex-my-orders-app-3-x-orderCard) :global(.vtex-my-orders-app-3-x-orderHeader) :global(.vtex-my-orders-app-3-x-orderId) {
+        font-family: var(--font-global);
+        font-style: normal;
+        font-weight: bold;
+        font-size: 14px;
+        line-height: 19px;
+        text-align: right;
+        color: #000; }
+      @media (max-width: 640px) {
+        :global(.vtex-account__orders-list) :global(.vtex-my-orders-app-3-x-orderCard) :global(.vtex-my-orders-app-3-x-orderHeader) :global(.fr.fl-ns.w-50) {
+          justify-content: flex-end;
+          display: grid; }
+        :global(.vtex-account__orders-list) :global(.vtex-my-orders-app-3-x-orderCard) :global(.vtex-my-orders-app-3-x-orderHeader) :global(.vtex-my-orders-app-3-x-orderId) {
+          text-align: left; } }
+      :global(.vtex-account__orders-list) :global(.vtex-my-orders-app-3-x-orderCard) :global(.vtex-my-orders-app-3-x-orderHeader) .c-on-base {
+        font-family: var(--font-global);
+        font-style: normal;
+        font-weight: normal;
+        font-size: 15px;
+        line-height: 120%;
+        display: flex;
+        align-items: center;
+        text-align: center;
+        letter-spacing: 0.04em; }
+    :global(.vtex-account__orders-list) :global(.vtex-my-orders-app-3-x-orderCard) :global(.dib) {
+      border-radius: 0; }
+      :global(.vtex-account__orders-list) :global(.vtex-my-orders-app-3-x-orderCard) :global(.dib):global(.bg-warning) {
+        background-color: #84754E;
+        color: #fff; }
+        :global(.vtex-account__orders-list) :global(.vtex-my-orders-app-3-x-orderCard) :global(.dib):global(.bg-warning) :global(.c-on-base) {
+          color: #fff; }
+    :global(.vtex-account__orders-list) :global(.vtex-my-orders-app-3-x-orderCard) :global(.vtex-my-orders-app-3-x-orderBody) {
+      padding: 20px; }
+      @media (min-width: 1024px) {
+        :global(.vtex-account__orders-list) :global(.vtex-my-orders-app-3-x-orderCard) :global(.vtex-my-orders-app-3-x-orderBody) {
+          padding: 20px 30px; } }
+      :global(.vtex-account__orders-list) :global(.vtex-my-orders-app-3-x-orderCard) :global(.vtex-my-orders-app-3-x-orderBody) :global(.cf.fr) {
+        padding-top: 0; }
+      :global(.vtex-account__orders-list) :global(.vtex-my-orders-app-3-x-orderCard) :global(.vtex-my-orders-app-3-x-orderBody) :global(.vtex-my-orders-app-3-x-orderProduct) {
+        width: 100%;
+        margin-bottom: 15px; }
+        @media screen and (max-width: 1024px) {
+          :global(.vtex-account__orders-list) :global(.vtex-my-orders-app-3-x-orderCard) :global(.vtex-my-orders-app-3-x-orderBody) :global(.vtex-my-orders-app-3-x-orderProduct) {
+            display: flex; } }
+        :global(.vtex-account__orders-list) :global(.vtex-my-orders-app-3-x-orderCard) :global(.vtex-my-orders-app-3-x-orderBody) :global(.vtex-my-orders-app-3-x-orderProduct) :global(.v-top) {
+          width: auto;
+          margin-right: 17px;
+          border-radius: 4px; }
+        :global(.vtex-account__orders-list) :global(.vtex-my-orders-app-3-x-orderCard) :global(.vtex-my-orders-app-3-x-orderBody) :global(.vtex-my-orders-app-3-x-orderProduct) :global(.pl3) {
+          padding: 0; }
+          :global(.vtex-account__orders-list) :global(.vtex-my-orders-app-3-x-orderCard) :global(.vtex-my-orders-app-3-x-orderBody) :global(.vtex-my-orders-app-3-x-orderProduct) :global(.pl3) :global(.vtex-my-orders-app-3-x-orderProductName) {
+            font-family: var(--font-global);
+            font-style: normal;
+            font-weight: normal;
+            font-size: 16px;
+            line-height: 22px;
+            color: #000; }
+          :global(.vtex-account__orders-list) :global(.vtex-my-orders-app-3-x-orderCard) :global(.vtex-my-orders-app-3-x-orderBody) :global(.vtex-my-orders-app-3-x-orderProduct) :global(.pl3) :global(.vtex-my-orders-app-3-x-orderProductShipping) {
+            font-family: var(--font-global);
+            font-style: normal;
+            font-weight: normal;
+            font-size: 14px;
+            line-height: 19px;
+            color: #000;
+            margin: 15px 0 0; }
+          :global(.vtex-account__orders-list) :global(.vtex-my-orders-app-3-x-orderCard) :global(.vtex-my-orders-app-3-x-orderBody) :global(.vtex-my-orders-app-3-x-orderProduct) :global(.pl3) :global(.vtex-my-orders-app-3-x-orderProductQuantityValue) {
+            font-family: var(--font-global);
+            font-style: normal;
+            font-weight: normal;
+            font-size: 14px;
+            line-height: 19px;
+            color: #000; }
+      :global(.vtex-account__orders-list) :global(.vtex-my-orders-app-3-x-orderCard) :global(.vtex-my-orders-app-3-x-orderBody) :global(.vtex-my-orders-app-3-x-detailsBtn),
+      :global(.vtex-account__orders-list) :global(.vtex-my-orders-app-3-x-orderCard) :global(.vtex-my-orders-app-3-x-orderBody) :global(.vtex-my-orders-app-3-x-invoiceBtn),
+      :global(.vtex-account__orders-list) :global(.vtex-my-orders-app-3-x-orderCard) :global(.vtex-my-orders-app-3-x-orderBody) :global(.vtex-my-orders-app-3-x-reorderBtn),
+      :global(.vtex-account__orders-list) :global(.vtex-my-orders-app-3-x-orderCard) :global(.vtex-my-orders-app-3-x-orderBody) :global(.vtex-my-orders-app-3-x-cancelBtn) {
+        height: 40px;
+        width: 100%;
+        min-height: 40px;
+        font-family: var(--font-global);
+        color: #fff;
+        background: #000;
+        border: 1px solid #000;
+        border-radius: 0;
+        padding: 0;
+        margin: 0;
+        text-transform: uppercase;
+        font-size: 0;
+        text-decoration: none;
+        display: flex;
+        align-items: center;
+        justify-content: center; }
+        :global(.vtex-account__orders-list) :global(.vtex-my-orders-app-3-x-orderCard) :global(.vtex-my-orders-app-3-x-orderBody) :global(.vtex-my-orders-app-3-x-detailsBtn) :global(.pv2),
+        :global(.vtex-account__orders-list) :global(.vtex-my-orders-app-3-x-orderCard) :global(.vtex-my-orders-app-3-x-orderBody) :global(.vtex-my-orders-app-3-x-invoiceBtn) :global(.pv2),
+        :global(.vtex-account__orders-list) :global(.vtex-my-orders-app-3-x-orderCard) :global(.vtex-my-orders-app-3-x-orderBody) :global(.vtex-my-orders-app-3-x-reorderBtn) :global(.pv2),
+        :global(.vtex-account__orders-list) :global(.vtex-my-orders-app-3-x-orderCard) :global(.vtex-my-orders-app-3-x-orderBody) :global(.vtex-my-orders-app-3-x-cancelBtn) :global(.pv2) {
+          font-size: 0; }
+          :global(.vtex-account__orders-list) :global(.vtex-my-orders-app-3-x-orderCard) :global(.vtex-my-orders-app-3-x-orderBody) :global(.vtex-my-orders-app-3-x-detailsBtn) :global(.pv2)::after,
+          :global(.vtex-account__orders-list) :global(.vtex-my-orders-app-3-x-orderCard) :global(.vtex-my-orders-app-3-x-orderBody) :global(.vtex-my-orders-app-3-x-invoiceBtn) :global(.pv2)::after,
+          :global(.vtex-account__orders-list) :global(.vtex-my-orders-app-3-x-orderCard) :global(.vtex-my-orders-app-3-x-orderBody) :global(.vtex-my-orders-app-3-x-reorderBtn) :global(.pv2)::after,
+          :global(.vtex-account__orders-list) :global(.vtex-my-orders-app-3-x-orderCard) :global(.vtex-my-orders-app-3-x-orderBody) :global(.vtex-my-orders-app-3-x-cancelBtn) :global(.pv2)::after {
+            font-family: var(--font-global);
+            content: "Ver detalhes";
+            font-size: 14px;
+            font-weight: bold;
+            color: #fff; }
+      :global(.vtex-account__orders-list) :global(.vtex-my-orders-app-3-x-orderCard) :global(.vtex-my-orders-app-3-x-orderBody) :global(.vtex-my-orders-app-3-x-invoiceBtn),
+      :global(.vtex-account__orders-list) :global(.vtex-my-orders-app-3-x-orderCard) :global(.vtex-my-orders-app-3-x-orderBody) :global(.vtex-my-orders-app-3-x-reorderBtn),
+      :global(.vtex-account__orders-list) :global(.vtex-my-orders-app-3-x-orderCard) :global(.vtex-my-orders-app-3-x-orderBody) :global(.vtex-my-orders-app-3-x-cancelBtn) {
+        color: #000;
+        font-family: var(--font-global);
+        background: #fff;
+        font-weight: bold;
+        font-size: 14px;
+        margin-bottom: 10px; }
+        :global(.vtex-account__orders-list) :global(.vtex-my-orders-app-3-x-orderCard) :global(.vtex-my-orders-app-3-x-orderBody) :global(.vtex-my-orders-app-3-x-invoiceBtn) span,
+        :global(.vtex-account__orders-list) :global(.vtex-my-orders-app-3-x-orderCard) :global(.vtex-my-orders-app-3-x-orderBody) :global(.vtex-my-orders-app-3-x-reorderBtn) span,
+        :global(.vtex-account__orders-list) :global(.vtex-my-orders-app-3-x-orderCard) :global(.vtex-my-orders-app-3-x-orderBody) :global(.vtex-my-orders-app-3-x-cancelBtn) span {
+          text-align: center; }
+        :global(.vtex-account__orders-list) :global(.vtex-my-orders-app-3-x-orderCard) :global(.vtex-my-orders-app-3-x-orderBody) :global(.vtex-my-orders-app-3-x-invoiceBtn) svg,
+        :global(.vtex-account__orders-list) :global(.vtex-my-orders-app-3-x-orderCard) :global(.vtex-my-orders-app-3-x-orderBody) :global(.vtex-my-orders-app-3-x-reorderBtn) svg,
+        :global(.vtex-account__orders-list) :global(.vtex-my-orders-app-3-x-orderCard) :global(.vtex-my-orders-app-3-x-orderBody) :global(.vtex-my-orders-app-3-x-cancelBtn) svg {
+          display: none; }
+      :global(.vtex-account__orders-list) :global(.vtex-my-orders-app-3-x-orderCard) :global(.vtex-my-orders-app-3-x-orderBody) :global(.vtex-my-orders-app-3-x-cancelBtn) {
+        display: none; }
+
+:global(.vtex-account__order-details) :global(list.tl.tr-ns.ma0.pa0-s) {
+  margin-top: -75px; }
+
+:global(.vtex-account__order-details) :global(.pv3) {
+  width: 35%; }
+  @media screen and (max-width: 1024px) {
+    :global(.vtex-account__order-details) :global(.pv3) {
+      width: 100%; } }
+  :global(.vtex-account__order-details) :global(.pv3) :global(.c-on-base) {
+    font-family: var(--font-global);
+    font-style: normal;
+    font-weight: normal;
+    font-size: 12px;
+    line-height: 140%;
+    letter-spacing: 0.04em;
+    color: #000; }
+    :global(.vtex-account__order-details) :global(.pv3) :global(.c-on-base) :global(.dib) {
+      border-radius: 0;
+      background-color: #84754E;
+      margin-left: 20px; }
+    :global(.vtex-account__order-details) :global(.pv3) :global(.c-on-base) :global(.c-on-base) {
+      color: #fff;
+      font-weight: bold; }
+
+:global(.vtex-account__order-details) :global(.pv3-ns) {
+  width: 65%; }
+  @media screen and (max-width: 1024px) {
+    :global(.vtex-account__order-details) :global(.pv3-ns) {
+      width: 100%; } }
+  :global(.vtex-account__order-details) :global(.pv3-ns) :global(.list) {
+    display: flex;
+    align-items: flex-end;
+    flex-direction: column; }
+    @media screen and (max-width: 1024px) {
+      :global(.vtex-account__order-details) :global(.pv3-ns) :global(.list) {
+        width: 100%;
+        align-items: flex-start;
+        margin-top: 7px; }
+        :global(.vtex-account__order-details) :global(.pv3-ns) :global(.list) :global(.db) {
+          width: 100%; }
+        :global(.vtex-account__order-details) :global(.pv3-ns) :global(.list) :global(.mb5) {
+          margin-bottom: 0; } }
+    :global(.vtex-account__order-details) :global(.pv3-ns) :global(.list) :global(.mr7-ns) {
+      margin: 0; }
+    :global(.vtex-account__order-details) :global(.pv3-ns) :global(.list) :global(.c-link) {
+      height: 40px;
+      width: 100%;
+      min-height: 40px;
+      color: #fff;
+      background: #000;
+      border: none;
+      padding: 0;
+      margin: 0 0 10px;
+      text-transform: none;
+      font-size: 14px;
+      font-weight: bold;
+      font-family: var(--font-global);
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      justify-content: center; }
+      :global(.vtex-account__order-details) :global(.pv3-ns) :global(.list) :global(.c-link) :global(.dib) {
+        color: #fff !important; }
+      @media screen and (min-width: 1024px) {
+        :global(.vtex-account__order-details) :global(.pv3-ns) :global(.list) :global(.c-link) {
+          width: 250px;
+          padding: 0; } }
+      :global(.vtex-account__order-details) :global(.pv3-ns) :global(.list) :global(.c-link) :global(.hh1) {
+        display: none; }
+      :global(.vtex-account__order-details) :global(.pv3-ns) :global(.list) :global(.c-link) :global(.dib) {
+        color: #2b2b2b;
+        font-family: var(--font-global);
+        font-size: 14px;
+        font-style: normal;
+        font-weight: 900;
+        line-height: 13px;
+        letter-spacing: 0em;
+        text-align: center;
+        text-transform: uppercase;
+        margin-left: 0 !important; }
+      :global(.vtex-account__order-details) :global(.pv3-ns) :global(.list) :global(.c-link) :global(.absolute) {
+        width: 100%;
+        max-width: 100%; }
+        :global(.vtex-account__order-details) :global(.pv3-ns) :global(.list) :global(.c-link) :global(.absolute) :global(.c-link) {
+          width: 100%; }
+    :global(.vtex-account__order-details) :global(.pv3-ns) :global(.list) li:last-child {
+      display: none; }
+    :global(.vtex-account__order-details) :global(.pv3-ns) :global(.list) :global(.no-underline) :global(.c-link) {
+      color: #003c5a;
+      background: transparent;
+      border: 1px solid #003c5a;
+      border-radius: 2px;
+      font-weight: bold;
+      font-size: 12px;
+      margin-bottom: 10px; }
+
+:global(.vtex-account__order-details) :global(.mb2-l) {
+  display: flex;
+  justify-content: space-between; }
+  @media screen and (max-width: 1024px) {
+    :global(.vtex-account__order-details) :global(.mb2-l) {
+      flex-wrap: wrap; } }
+  :global(.vtex-account__order-details) :global(.mb2-l) :global(.w-third-m) {
+    max-width: 310px; }
+    @media screen and (max-width: 1024px) {
+      :global(.vtex-account__order-details) :global(.mb2-l) :global(.w-third-m) {
+        max-width: 100%; } }
+    :global(.vtex-account__order-details) :global(.mb2-l) :global(.w-third-m) :global(.ba) {
+      border: 1px solid #f1f1f1;
+      overflow: hidden;
+      height: auto;
+      min-height: 180px;
+      padding: 20px; }
+      :global(.vtex-account__order-details) :global(.mb2-l) :global(.w-third-m) :global(.ba) :global(.lh-copy) {
+        font-family: var(--font-global);
+        font-size: 14px;
+        font-style: normal;
+        font-weight: normal;
+        line-height: 19px;
+        letter-spacing: 0em;
+        text-align: left;
+        color: #000; }
+        :global(.vtex-account__order-details) :global(.mb2-l) :global(.w-third-m) :global(.ba) :global(.lh-copy) strong {
+          color: #2b2b2b;
+          margin-bottom: 4px;
+          font-weight: normal; }
+      :global(.vtex-account__order-details) :global(.mb2-l) :global(.w-third-m) :global(.ba) :global(.c-on-base) {
+        font-family: var(--font-global);
+        font-size: 12px;
+        font-style: normal;
+        font-weight: bold;
+        line-height: 19px;
+        letter-spacing: 0em;
+        text-align: left;
+        color: #000 !important;
+        margin-bottom: 10px !important;
+        text-transform: uppercase !important; }
+        :global(.vtex-account__order-details) :global(.mb2-l) :global(.w-third-m) :global(.ba) :global(.c-on-base) strong {
+          font-weight: normal;
+          color: #2b2b2b; }
+      :global(.vtex-account__order-details) :global(.mb2-l) :global(.w-third-m) :global(.ba) :global(.c-on-base) {
+        font-size: 14px;
+        color: #2b2b2b;
+        font-weight: bold;
+        text-transform: none;
+        letter-spacing: initial; }
+      :global(.vtex-account__order-details) :global(.mb2-l) :global(.w-third-m) :global(.ba) :global(.mb5) {
+        display: flex;
+        align-items: flex-start;
+        position: relative;
+        margin-bottom: 0; }
+        :global(.vtex-account__order-details) :global(.mb2-l) :global(.w-third-m) :global(.ba) :global(.mb5) :global(.mr3) {
+          margin-top: -2px; }
+        :global(.vtex-account__order-details) :global(.mb2-l) :global(.w-third-m) :global(.ba) :global(.mb5) :global(.lh-copy) {
+          color: #2b2b2b; }
+        :global(.vtex-account__order-details) :global(.mb2-l) :global(.w-third-m) :global(.ba) :global(.mb5) :global(.dib.ma0) {
+          display: flex;
+          flex-direction: column;
+          width: 100%; }
+          :global(.vtex-account__order-details) :global(.mb2-l) :global(.w-third-m) :global(.ba) :global(.mb5) :global(.dib.ma0) :global(.dib) {
+            position: absolute;
+            margin-top: 15px;
+            top: 7px;
+            left: 0; }
+          :global(.vtex-account__order-details) :global(.mb2-l) :global(.w-third-m) :global(.ba) :global(.mb5) :global(.dib.ma0) section {
+            width: calc(100% + 35px);
+            margin-left: -35px;
+            margin-top: 20px; }
+            :global(.vtex-account__order-details) :global(.mb2-l) :global(.w-third-m) :global(.ba) :global(.mb5) :global(.dib.ma0) section ul {
+              margin-top: 5px;
+              margin-left: 1px;
+              font-family: var(--font-global);
+              color: #2b2b2b; }
+          :global(.vtex-account__order-details) :global(.mb2-l) :global(.w-third-m) :global(.ba) :global(.mb5) :global(.dib.ma0) :global(.input-reset) {
+            width: 100%;
+            height: 40px;
+            color: #2b2b2b;
+            background-color: white;
+            border: 1px solid #2b2b2b;
+            font-family: var(--font-global);
+            font-size: 14px;
+            text-transform: uppercase;
+            text-align: center;
+            display: flex;
+            align-items: center;
+            justify-content: center; }
+            :global(.vtex-account__order-details) :global(.mb2-l) :global(.w-third-m) :global(.ba) :global(.mb5) :global(.dib.ma0) :global(.input-reset) svg {
+              display: none; }
+      :global(.vtex-account__order-details) :global(.mb2-l) :global(.w-third-m) :global(.ba) :global(.myo-invoice-btn) :global(.bg-base) {
+        display: none; }
+      :global(.vtex-account__order-details) :global(.mb2-l) :global(.w-third-m) :global(.ba) :global(.myo-invoice-btn) :global(.ml3) {
+        height: 40px;
+        width: 100%;
+        min-height: 40px;
+        color: #2b2b2b;
+        background: white;
+        border: 1px solid #2b2b2b;
+        padding: 0;
+        font-size: 12px;
+        font-weight: bold;
+        text-decoration: none;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-transform: uppercase;
+        font-family: var(--font-global);
+        font-size: 14px;
+        text-align: center;
+        margin: 0; }
+      :global(.vtex-account__order-details) :global(.mb2-l) :global(.w-third-m) :global(.ba) :global(.cf) :global(.c-on-base) {
+        font-size: 12px;
+        color: #2b2b2b;
+        font-weight: normal;
+        text-transform: none; }
+      :global(.vtex-account__order-details) :global(.mb2-l) :global(.w-third-m) :global(.ba) :global(.cf) :global(.mb7) {
+        font-weight: bold; }
+      :global(.vtex-account__order-details) :global(.mb2-l) :global(.w-third-m) :global(.ba) :global(.dib.fr.f6.fw5.c-on-base.w-50.tr):last-child,
+      :global(.vtex-account__order-details) :global(.mb2-l) :global(.w-third-m) :global(.ba) :global(.dib.f6.fw4.c-on-base.w-40.tr) {
+        text-align: right; }
+
+:global(.vtex-account__order-details) :global(.myo-progress-bar) {
+  border: none;
+  padding: 0; }
+  @media screen and (max-width: 1024px) {
+    :global(.vtex-account__order-details) :global(.myo-progress-bar) {
+      height: auto; } }
+  :global(.vtex-account__order-details) :global(.myo-progress-bar) :global(.myo-progress-bar__title-font) {
+    font-family: var(--font-global);
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 28px;
+    letter-spacing: 0em;
+    text-align: left;
+    color: #000;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: initial;
+    margin: 20px 0;
+    padding: 0; }
+  :global(.vtex-account__order-details) :global(.myo-progress-bar) :global(.pt7) {
+    padding: 0;
+    margin: 0 auto;
+    max-width: 630px; }
+    @media screen and (max-width: 1024px) {
+      :global(.vtex-account__order-details) :global(.myo-progress-bar) :global(.pt7) {
+        margin: 39px auto 0; } }
+    :global(.vtex-account__order-details) :global(.myo-progress-bar) :global(.pt7) :global(.myo-progress-bar__mobile-text) {
+      font-size: 14px; }
+      :global(.vtex-account__order-details) :global(.myo-progress-bar) :global(.pt7) :global(.myo-progress-bar__mobile-text) :global(.c-link) {
+        font-family: var(--font-global);
+        font-style: normal;
+        font-weight: bold;
+        font-size: 14px;
+        line-height: 140%;
+        text-align: center;
+        letter-spacing: 0.1em;
+        color: #84754E; }
+    :global(.vtex-account__order-details) :global(.myo-progress-bar) :global(.pt7) :global(.myo-progress-bar) :global(.bg-success) {
+      background-color: #8C8B89; }
+    :global(.vtex-account__order-details) :global(.myo-progress-bar) :global(.pt7) :global(.myo-progress-bar) :global(.b--success) {
+      border-color: #8C8B89; }
+    :global(.vtex-account__order-details) :global(.myo-progress-bar) :global(.pt7) :global(.myo-progress-bar) :global(.c-success) {
+      color: #84754E; }
+      @media (min-width: 1024px) {
+        :global(.vtex-account__order-details) :global(.myo-progress-bar) :global(.pt7) :global(.myo-progress-bar) :global(.c-success) {
+          color: #8C8B89; } }
+    @media (min-width: 1024px) {
+      :global(.vtex-account__order-details) :global(.myo-progress-bar) :global(.pt7) :global(.myo-progress-bar) :global(.myo-progress-bar__line.b--success) {
+        border-color: #84754E; } }
+    @media (min-width: 1024px) {
+      :global(.vtex-account__order-details) :global(.myo-progress-bar) :global(.pt7) :global(.myo-progress-bar) :global(.myo-progress-bar__circle.bg-success) {
+        background-color: #84754E; } }
+    @media (min-width: 1024px) {
+      :global(.vtex-account__order-details) :global(.myo-progress-bar) :global(.pt7) :global(.myo-progress-bar) :global(.myo-progress-bar__ma-inner-circle.bg-success) {
+        background-color: #84754E; } }
+    @media (min-width: 1024px) {
+      :global(.vtex-account__order-details) :global(.myo-progress-bar) :global(.pt7) :global(.myo-progress-bar) :global(.myo-progress-bar__ma-inner-circle.c-success) {
+        background-color: #84754E; } }
+    @media (min-width: 1024px) {
+      :global(.vtex-account__order-details) :global(.myo-progress-bar) :global(.pt7) :global(.myo-progress-bar) :global(.myo-progress-bar__ma-inner-circle.bg-success)
+~ :global(.myo-progress-bar__highlighted-circle) :global(.myo-progress-bar__text) {
+        color: #84754E; } }
+    :global(.vtex-account__order-details) :global(.myo-progress-bar) :global(.pt7) :global(.myo-progress-bar) :global(.myo-progress-bar__text) {
+      font-family: var(--font-global);
+      font-size: 14px;
+      font-style: normal;
+      font-weight: 400;
+      line-height: 17px;
+      letter-spacing: 0em;
+      text-align: center; }
+      @media (min-width: 1024px) {
+        :global(.vtex-account__order-details) :global(.myo-progress-bar) :global(.pt7) :global(.myo-progress-bar) :global(.myo-progress-bar__text) {
+          color: #7e7f88; } }
+
+:global(.vtex-account__order-details) :global(.pv7) {
+  padding: 0;
+  width: 100%; }
+  @media screen and (max-width: 1024px) {
+    :global(.vtex-account__order-details) :global(.pv7) {
+      margin-top: 40px; } }
+  :global(.vtex-account__order-details) :global(.pv7) :global(.flex-column) :global(.myo-margin-right) :global(.lh-copy) {
+    font-family: var(--font-global);
+    font-style: normal;
+    font-weight: bold;
+    font-size: 14px;
+    line-height: 19px;
+    color: #000;
+    text-transform: uppercase; }
+  :global(.vtex-account__order-details) :global(.pv7) :global(.flex-column) :global(.flex-row-l) :global(.mr3) {
+    font-family: var(--font-global);
+    font-style: normal;
+    font-weight: normal;
+    font-size: 14px;
+    line-height: 19px;
+    letter-spacing: 0.04em;
+    color: #000; }
+  :global(.vtex-account__order-details) :global(.pv7) :global(.flex-column) :global(.flex-row-l) :global(.dib) {
+    display: none; }
+  :global(.vtex-account__order-details) :global(.pv7) :global(.vtex-my-orders-app-3-x-productTable) {
+    margin-top: 20px;
+    border-collapse: initial;
+    border-spacing: 0; }
+    :global(.vtex-account__order-details) :global(.pv7) :global(.vtex-my-orders-app-3-x-productTable) :global(.tl) :global(.pa0) {
+      font-family: var(--font-global);
+      font-size: 14px;
+      font-style: normal;
+      font-weight: normal;
+      line-height: 19px;
+      text-align: left;
+      color: #000;
+      padding: 0;
+      padding-bottom: 10px; }
+    :global(.vtex-account__order-details) :global(.pv7) :global(.vtex-my-orders-app-3-x-productTable) :global(.tl) :global(.pa0.w-30.w-20-ns.pb3) {
+      text-align: right; }
+    @media screen and (max-width: 1024px) {
+      :global(.vtex-account__order-details) :global(.pv7) :global(.vtex-my-orders-app-3-x-productTable) :global(.tl) :global(.w-60) {
+        width: 55%; }
+      :global(.vtex-account__order-details) :global(.pv7) :global(.vtex-my-orders-app-3-x-productTable) :global(.tl) :global(.w-20),
+      :global(.vtex-account__order-details) :global(.pv7) :global(.vtex-my-orders-app-3-x-productTable) :global(.tl) :global(.w-30) {
+        width: 22.5%; } }
+    :global(.vtex-account__order-details) :global(.pv7) :global(.vtex-my-orders-app-3-x-productTable) :global(.vtex-my-orders-app-3-x-productRow) {
+      border: none; }
+      @media screen and (max-width: 1024px) {
+        :global(.vtex-account__order-details) :global(.pv7) :global(.vtex-my-orders-app-3-x-productTable) :global(.vtex-my-orders-app-3-x-productRow) :global(.vtex-my-orders-app-3-x-productInfo) {
+          width: 55%; } }
+      :global(.vtex-account__order-details) :global(.pv7) :global(.vtex-my-orders-app-3-x-productTable) :global(.vtex-my-orders-app-3-x-productRow) :global(.vtex-my-orders-app-3-x-productInfo),
+      :global(.vtex-account__order-details) :global(.pv7) :global(.vtex-my-orders-app-3-x-productTable) :global(.vtex-my-orders-app-3-x-productRow) :global(.vtex-my-orders-app-3-x-productPrice),
+      :global(.vtex-account__order-details) :global(.pv7) :global(.vtex-my-orders-app-3-x-productTable) :global(.vtex-my-orders-app-3-x-productRow) :global(.vtex-my-orders-app-3-x-productQuantity),
+      :global(.vtex-account__order-details) :global(.pv7) :global(.vtex-my-orders-app-3-x-productTable) :global(.vtex-my-orders-app-3-x-productRow) :global(.vtex-my-orders-app-3-x-productTotalPrice) {
+        border-top: 1px solid #cdcdcd;
+        padding: 16px; }
+        @media screen and (max-width: 1024px) {
+          :global(.vtex-account__order-details) :global(.pv7) :global(.vtex-my-orders-app-3-x-productTable) :global(.vtex-my-orders-app-3-x-productRow) :global(.vtex-my-orders-app-3-x-productInfo),
+          :global(.vtex-account__order-details) :global(.pv7) :global(.vtex-my-orders-app-3-x-productTable) :global(.vtex-my-orders-app-3-x-productRow) :global(.vtex-my-orders-app-3-x-productPrice),
+          :global(.vtex-account__order-details) :global(.pv7) :global(.vtex-my-orders-app-3-x-productTable) :global(.vtex-my-orders-app-3-x-productRow) :global(.vtex-my-orders-app-3-x-productQuantity),
+          :global(.vtex-account__order-details) :global(.pv7) :global(.vtex-my-orders-app-3-x-productTable) :global(.vtex-my-orders-app-3-x-productRow) :global(.vtex-my-orders-app-3-x-productTotalPrice) {
+            padding-left: 0; } }
+        :global(.vtex-account__order-details) :global(.pv7) :global(.vtex-my-orders-app-3-x-productTable) :global(.vtex-my-orders-app-3-x-productRow) :global(.vtex-my-orders-app-3-x-productInfo) :global(.vtex-my-orders-app-3-x-sellerName),
+        :global(.vtex-account__order-details) :global(.pv7) :global(.vtex-my-orders-app-3-x-productTable) :global(.vtex-my-orders-app-3-x-productRow) :global(.vtex-my-orders-app-3-x-productInfo) :global(.vtex-my-orders-app-3-x-productName),
+        :global(.vtex-account__order-details) :global(.pv7) :global(.vtex-my-orders-app-3-x-productTable) :global(.vtex-my-orders-app-3-x-productRow) :global(.vtex-my-orders-app-3-x-productPrice) :global(.vtex-my-orders-app-3-x-sellerName),
+        :global(.vtex-account__order-details) :global(.pv7) :global(.vtex-my-orders-app-3-x-productTable) :global(.vtex-my-orders-app-3-x-productRow) :global(.vtex-my-orders-app-3-x-productPrice) :global(.vtex-my-orders-app-3-x-productName),
+        :global(.vtex-account__order-details) :global(.pv7) :global(.vtex-my-orders-app-3-x-productTable) :global(.vtex-my-orders-app-3-x-productRow) :global(.vtex-my-orders-app-3-x-productQuantity) :global(.vtex-my-orders-app-3-x-sellerName),
+        :global(.vtex-account__order-details) :global(.pv7) :global(.vtex-my-orders-app-3-x-productTable) :global(.vtex-my-orders-app-3-x-productRow) :global(.vtex-my-orders-app-3-x-productQuantity) :global(.vtex-my-orders-app-3-x-productName),
+        :global(.vtex-account__order-details) :global(.pv7) :global(.vtex-my-orders-app-3-x-productTable) :global(.vtex-my-orders-app-3-x-productRow) :global(.vtex-my-orders-app-3-x-productTotalPrice) :global(.vtex-my-orders-app-3-x-sellerName),
+        :global(.vtex-account__order-details) :global(.pv7) :global(.vtex-my-orders-app-3-x-productTable) :global(.vtex-my-orders-app-3-x-productRow) :global(.vtex-my-orders-app-3-x-productTotalPrice) :global(.vtex-my-orders-app-3-x-productName) {
+          font-family: var(--font-global);
+          font-size: 14px;
+          font-style: normal;
+          font-weight: normal;
+          line-height: 16px;
+          letter-spacing: 0em;
+          text-align: left;
+          color: #000;
+          text-decoration: none; }
+          @media (min-width: 1024px) {
+            :global(.vtex-account__order-details) :global(.pv7) :global(.vtex-my-orders-app-3-x-productTable) :global(.vtex-my-orders-app-3-x-productRow) :global(.vtex-my-orders-app-3-x-productInfo) :global(.vtex-my-orders-app-3-x-sellerName),
+            :global(.vtex-account__order-details) :global(.pv7) :global(.vtex-my-orders-app-3-x-productTable) :global(.vtex-my-orders-app-3-x-productRow) :global(.vtex-my-orders-app-3-x-productInfo) :global(.vtex-my-orders-app-3-x-productName),
+            :global(.vtex-account__order-details) :global(.pv7) :global(.vtex-my-orders-app-3-x-productTable) :global(.vtex-my-orders-app-3-x-productRow) :global(.vtex-my-orders-app-3-x-productPrice) :global(.vtex-my-orders-app-3-x-sellerName),
+            :global(.vtex-account__order-details) :global(.pv7) :global(.vtex-my-orders-app-3-x-productTable) :global(.vtex-my-orders-app-3-x-productRow) :global(.vtex-my-orders-app-3-x-productPrice) :global(.vtex-my-orders-app-3-x-productName),
+            :global(.vtex-account__order-details) :global(.pv7) :global(.vtex-my-orders-app-3-x-productTable) :global(.vtex-my-orders-app-3-x-productRow) :global(.vtex-my-orders-app-3-x-productQuantity) :global(.vtex-my-orders-app-3-x-sellerName),
+            :global(.vtex-account__order-details) :global(.pv7) :global(.vtex-my-orders-app-3-x-productTable) :global(.vtex-my-orders-app-3-x-productRow) :global(.vtex-my-orders-app-3-x-productQuantity) :global(.vtex-my-orders-app-3-x-productName),
+            :global(.vtex-account__order-details) :global(.pv7) :global(.vtex-my-orders-app-3-x-productTable) :global(.vtex-my-orders-app-3-x-productRow) :global(.vtex-my-orders-app-3-x-productTotalPrice) :global(.vtex-my-orders-app-3-x-sellerName),
+            :global(.vtex-account__order-details) :global(.pv7) :global(.vtex-my-orders-app-3-x-productTable) :global(.vtex-my-orders-app-3-x-productRow) :global(.vtex-my-orders-app-3-x-productTotalPrice) :global(.vtex-my-orders-app-3-x-productName) {
+              font-weight: normal; } }
+      :global(.vtex-account__order-details) :global(.pv7) :global(.vtex-my-orders-app-3-x-productTable) :global(.vtex-my-orders-app-3-x-productRow) :global(.vtex-my-orders-app-3-x-productPrice),
+      :global(.vtex-account__order-details) :global(.pv7) :global(.vtex-my-orders-app-3-x-productTable) :global(.vtex-my-orders-app-3-x-productRow) :global(.vtex-my-orders-app-3-x-productQuantity) {
+        padding: 40px 16px 0 0;
+        font-family: var(--font-global);
+        font-style: normal;
+        font-weight: normal;
+        font-size: 14px;
+        line-height: 140%;
+        letter-spacing: 0.1em;
+        color: #2b2b2b; }
+      :global(.vtex-account__order-details) :global(.pv7) :global(.vtex-my-orders-app-3-x-productTable) :global(.vtex-my-orders-app-3-x-productRow) :global(.vtex-my-orders-app-3-x-productTotalPrice) {
+        padding: 40px 0 0 0;
+        font-family: var(--font-global);
+        font-style: normal;
+        font-weight: bold;
+        font-size: 14px;
+        line-height: 140%;
+        letter-spacing: 0.1em;
+        color: #2b2b2b; }
+
+:global(.vtex-styleguide-9-x-mh100) {
+  max-width: 311px;
+  min-height: 172px;
+  border-radius: 0px; }
+  @media screen and (max-width: 1024px) {
+    :global(.vtex-styleguide-9-x-mh100) {
+      padding: 0 !important; } }
+  :global(.vtex-styleguide-9-x-mh100) :global(.ph6) {
+    overflow: hidden;
+    padding: 40px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-direction: column; }
+    :global(.vtex-styleguide-9-x-mh100) :global(.ph6) :global(.t-heading-5) {
+      font-family: var(--font-global);
+      font-size: 12px;
+      font-style: normal;
+      font-weight: 400;
+      line-height: 15px;
+      letter-spacing: 0em;
+      text-align: center;
+      color: #37373c; }
+    :global(.vtex-styleguide-9-x-mh100) :global(.ph6) :global(.mt7) {
+      margin: 0; }
+    :global(.vtex-styleguide-9-x-mh100) :global(.ph6) :global(.mr4) :global(.vtex-button) {
+      height: 40px;
+      min-height: 40px;
+      color: #000;
+      background: transparent;
+      border: 1px solid #000;
+      border-radius: 2px;
+      padding: 0;
+      margin: 0;
+      text-transform: uppercase;
+      font-size: 12px;
+      text-decoration: none; }
+    :global(.vtex-styleguide-9-x-mh100) :global(.ph6) :global(.vtex-button) {
+      height: 40px;
+      min-height: 40px;
+      color: #fff;
+      background: #000;
+      border: none;
+      border-radius: 2px;
+      padding: 0;
+      margin: 0;
+      text-transform: none;
+      font-family: var(--font-global);
+      font-size: 14px;
+      font-style: normal;
+      text-transform: uppercase;
+      font-weight: 900;
+      line-height: 13px;
+      letter-spacing: 0em;
+      text-align: center;
+      text-decoration: none; }

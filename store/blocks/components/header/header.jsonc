@@ -1,0 +1,107 @@
+{
+  "header": {
+    "blocks": ["header-layout.desktop", "header-layout.mobile"]
+  },
+  "header.full": {
+    "blocks": ["header-layout.desktop", "header-layout.mobile"]
+  },
+  "header-layout.desktop": {
+    "title": "Header Desktop",
+    "children": ["react-header"]
+  },
+  "header-layout.mobile": {
+    "title": "Header Mobile",
+    "children": ["react-header"]
+  },
+
+  "react-header": {
+    "props": {
+      "SearchBar": "search-bar#header",
+      "LoginButton": "login",
+      "Minicart": "minicart.v2",
+      "Navbar": "react-navbar",
+      "MenuMobile": "drawer#react-menu",
+      "Logo": "logo#tennisbar",
+      "LogoBlack": "logo#tennisbar-black",
+      "LogoBlackMobile": "logo#tennisbar-mobile-black",
+      "LogoMobile": "logo#tennisbar-mobile",
+      "loginButtonIcon": "assets/images/loginButtonIcon.png",
+      "infos": {
+        "whatsappLink": "/test",
+        "moreLinks": [
+          {
+            "icon": "assets/images/favorite-icon.png",
+            "iconBlack": "assets/images/black-favorite-icon.png",
+            "link": "/test-link"
+          }
+        ]
+      },
+      "searchImgs": {
+        "open": "/arquivos/search-lupa.png",
+        "closed": "assets/images/X.png",
+        "openBlack": "assets/images/black-search.png",
+        "closedBlack": "assets/images/black-x.png"
+      },
+      "shippingText": "Frete grátis nas compras acima de R$399"
+    }
+  },
+
+  "search-bar#header": {
+    "blocks": ["autocomplete-result-list.v2"],
+    "props": {
+      "placeholder": "O que está buscando?",
+      "openAutocompleteOnFocus": true
+    }
+  },
+  "autocomplete-result-list.v2": {
+    "blocks": ["product-summary.shelf#auto-complet"]
+  },
+
+  "product-summary.shelf#auto-complet": {
+    "children": [
+      "product-summary-image",
+      "product-rating-summary",
+      "product-summary-name",
+      "product-summary-price"
+    ]
+  },
+
+  "logo#tennisbar": {
+    "props": {
+      "title": "Logo",
+      "href": "/",
+      "url": "assets/images/logo.png",
+      "width": 230,
+      "loading": "server"
+    }
+  },
+
+  "logo#tennisbar-black": {
+    "props": {
+      "title": "Logo",
+      "href": "/",
+      "url": "assets/images/logo-black.png",
+      "width": 230,
+      "loading": "server"
+    }
+  },
+
+  "logo#tennisbar-mobile": {
+    "props": {
+      "title": "Logo Mobile",
+      "href": "/",
+      "url": "assets/images/logo-mobile.png",
+      "width": 130,
+      "loading": "server"
+    }
+  },
+  "logo#tennisbar-mobile-black": {
+    "props": {
+      "title": "Logo Mobile Black",
+      "href": "/",
+      "url": "assets/images/logo-black-mobile.png",
+      "width": 130,
+      "loading": "server"
+    }
+  }
+}

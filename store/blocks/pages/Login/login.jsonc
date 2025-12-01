@@ -1,0 +1,27 @@
+{
+  "store.login": {
+    "blocks": ["react-login-page", "login", "login-content"]
+  },
+
+  "react-login-page": {
+    "props": {
+      "back_to_home_img_url": "assets/images/X.png"
+    }
+  },
+
+  "login": {
+    "props": {
+      "logInButtonBehavior": "popover",
+      "accountOptionLinks": [
+        {
+          "label": "MINHA CONTA",
+          "path": "/account"
+        },
+        {
+          "label": "MEUS PEDIDOS",
+          "path": "/account#/televendas"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "react-shelf#product-shelf1": {
+    "props": {
+      "VtexShelf": "list-context.product-list#product-shelf1",
+      "title": "Leve também"
+    }
+  },
+
+  "shelf.relatedProducts#quem-viu-viu-tambem": {
+    "props": {
+      "recommendation": "view",
+      "itemsPerPage": 4
+    },
+    "blocks": ["product-summary.shelf#product-shelf1"]
+  },
+
+  "list-context.product-list#product-shelf1": {
+    "blocks": ["product-summary.shelf#default"],
+    "children": ["slider-layout#default"]
+  },
+
+  "product-summary.shelf#product-shelf1": {
+    "props": {
+      "itemsPerPage": 4,
+      "maxItems": 4
+    },
+    "children": [
+      "react-product-flags",
+      "product-summary-name",
+      "product-summary-space",
+      "product-summary-price",
+      "add-to-cart-button"
+    ]
+  },
+
+  "slider-layout#product-shelf1": {
+    "props": {
+      "itemsPerPage": {
+        "desktop": 4,
+        "tablet": 2,
+        "phone": 1
+      },
+      "showNavigationArrows": "always",
+      "showPaginationDots": "desktopOnly",
+      "infinite": false,
+      "fullWidth": true,
+      "blockClass": "product-shelf1"
+    }
+  },
+
+  "react-shelf#combina-com": {
+    "props": {
+      "VtexShelf": "list-context.product-list#combina-com",
+      "title": "Combina com",
+      "description": ""
+    }
+  },
+
+  "list-context.product-list#combina-com": {
+    "blocks": ["product-summary.shelf#combina-com"],
+    "children": ["slider-layout#combina-com"]
+  },
+
+  "product-summary.shelf#combina-com": {
+    "children": [
+      "react-product-flags",
+      "product-summary-name",
+      "product-summary-space",
+      "product-summary-price",
+      "add-to-cart-button"
+    ]
+  },
+
+  "slider-layout#combina-com": {
+    "props": {
+      "itemsPerPage": {
+        "desktop": 4,
+        "tablet": 2,
+        "phone": 1
+      },
+      "showNavigationArrows": "always",
+      "showPaginationDots": "desktopOnly",
+      "infinite": false,
+      "fullWidth": true,
+      "blockClass": "product-shelf1"
+    }
+  }
+}

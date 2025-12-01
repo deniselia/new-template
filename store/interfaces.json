@@ -1,0 +1,326 @@
+{
+  "react-header": {
+    "component": "Header",
+    "render": "server"
+  },
+  "react-home-page": {
+    "component": "Home",
+    "composition": "children",
+    "render": "server"
+  },
+  "react-search-page": {
+    "component": "Search",
+    "render": "server"
+  },
+  "react-product-page": {
+    "component": "Product",
+    "composition": "children"
+  },
+  "react-login-page": {
+    "component": "Login"
+  },
+  "react-navbar": {
+    "component": "Navbar"
+  },
+  "react-banner-slider": {
+    "component": "BannerSlider",
+    "render": "client"
+  },
+  "react-icon": {
+    "component": "Icon",
+    "render": "server"
+  },
+  "react-imageWithButtonAndText": {
+    "component": "ImageWithButtonAndText",
+    "render": "client"
+  },
+  "react-imageWithButtonAndTextSlider": {
+    "component": "ImageWithButtonAndTextSlider",
+    "render": "client"
+  },
+  "react-shelf": {
+    "component": "Shelf",
+    "render": "lazy"
+  },
+  "react-custom-slider": {
+    "component": "CustomSlider",
+    "render": "client"
+  },
+  "react-newsletter-modal": {
+    "component": "NewsletterModal",
+    "render": "server"
+  },
+  "react-newsletter-successAndfailureBlock": {
+    "component": "NewsletterSuccessAndFailureBlock",
+    "render": "lazy",
+    "content": {
+      "title": "NewsletterSuccessAndFailureBlock",
+      "properties": {
+        "image": {
+          "title": "icone",
+          "type": "string",
+          "widget": {
+            "ui:widget": "image-uploader"
+          },
+          "default": "#"
+        },
+        "title": {
+          "title": "titulo desejado",
+          "type": "string",
+          "default": ""
+        },
+        "description": {
+          "title": "Descrição desejada",
+          "type": "string",
+          "default": ""
+        }
+      }
+    }
+  },
+  "react-footer": {
+    "component": "Footer",
+    "content": {
+      "title": "Dados Footer",
+      "type": "object",
+      "properties": {
+        "accordionsFooter": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "title": "Menu acordeon",
+            "properties": {
+              "title": {
+                "type": "string",
+                "title": "Título",
+                "default": ""
+              },
+              "text": {
+                "title": "Texto",
+                "$ref": "app:vtex.native-types#/definitions/richText",
+                "default": ""
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "react-multi-installments": {
+    "component": "MultiInstallments"
+  },
+  "react-overlay-custom": {
+    "component": "OverlayCustom",
+    "composition": "children"
+  },
+  "react-discount-flag": {
+    "component": "DiscountFlag"
+  },
+  "react-gallery-slider": {
+    "component": "GallerySlider",
+    "render": "lazy"
+  },
+  "react-about-us-page": {
+    "component": "AboutUs"
+  },
+  "react-banner-institutional": {
+    "component": "BannerTopInstitutional"
+  },
+  "react-institutional-menu": {
+    "component": "InstitutionalMenu"
+  },
+  "react-institutional-title": {
+    "component": "InstitutionalTitle"
+  },
+  "react-institucional-questions": {
+    "component": "InstitutionalQuestions",
+    "content": {
+      "title": "Questions Institutional",
+      "properties": {
+        "questions": {
+          "title": "Questions",
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "question": {
+                "title": "Question",
+                "type": "string",
+                "default": ""
+              },
+              "answers": {
+                "title": "Answers",
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "answer": {
+                      "title": "Answer",
+                      "$ref": "app:vtex.native-types#/definitions/richText",
+                      "default": ""
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "react-info-card": {
+    "component": "InstitutionalCard"
+  },
+  "react-sustainability-card": {
+    "component": "InstitutionalCardSustainability",
+    "render": "server"
+  },
+  "react-form-faleconosco": {
+    "component": "FormFaleConosco"
+  },
+  "react-form-seja-um-franqueado": {
+    "component": "FormSejaUmFranqueado"
+  },
+  "react-institutional-page": {
+    "component": "Institutional",
+    "composition": "children"
+  },
+  "react-faq-page": {
+    "component": "FAQ"
+  },
+  "react-contact-us-page": {
+    "component": "ContactUs"
+  },
+  "react-contact-us-form": {
+    "component": "ContactUsForm"
+  },
+  "react-account-page": {
+    "component": "Account"
+  },
+  "react-blog-page": {
+    "component": "Blog"
+  },
+  "react-accordion": {
+    "component": "Accordion",
+    "composition": "children",
+    "content": {
+      "title": "admin/editor.accordion-list.title",
+      "properties": {
+        "title": {
+          "type": "string",
+          "default": ""
+        },
+        "text": {
+          "$ref": "app:vtex.native-types#/definitions/richText",
+          "default": ""
+        }
+      }
+    }
+  },
+  "react-accordion-list": {
+    "component": "AccordionList",
+    "render": "server",
+    "content": {
+      "title": "admin/editor.accordion-list.title",
+      "properties": {
+        "accordions": {
+          "type": "array",
+          "title": "Accordions",
+          "items": {
+            "type": "object",
+            "title": "Accordion",
+            "properties": {
+              "sectionTitle": {
+                "type": "string",
+                "title": "título da seção de accordions (colocar apenas no primeiro de cada seção)",
+                "default": ""
+              },
+              "title": {
+                "type": "string",
+                "default": ""
+              },
+              "text": {
+                "$ref": "app:vtex.native-types#/definitions/richText",
+                "default": ""
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "react-filter-color-wrapper": {
+    "component": "FilterColorWrapper",
+    "render": "client"
+  },
+  "react-product-flags": {
+    "component": "ProductFlags"
+  },
+  "react-404-page": {
+    "component": "NotFound"
+  },
+  "custom-share": {
+    "component": "CustomShare",
+    "render": "client"
+  },
+  "custom-share-desktop": {
+    "component": "CustomShareDesktop",
+    "render": "client"
+  },
+  "custom-measure-pdp": {
+    "component": "MeasurePdp",
+    "render": "client"
+  },
+  "react-color-skus": {
+    "component": "ColorSkus",
+    "render": "client"
+  },
+  "react-flag-image": {
+    "component": "FlagImage"
+  },
+  "react-variations-custom": {
+    "component": "VariationsCustom"
+  },
+  "react-custom-newsletter": {
+    "component": "CustomNewsletter"
+  },
+  "react-be-part-of-it": {
+    "component": "BePartOfIt"
+  },
+  "react-select-category-by-gender": {
+    "component": "SelectCategoryByGender"
+  },
+  "react-select-by-style": {
+    "component": "SelectByStyle"
+  },
+  "react-switch-shelf-with-banner": {
+    "component": "SwithShelfWithBanner",
+    "allowed": [
+      "product-summary"
+    ]
+  },
+  "react-product-description-in-shelf": {
+    "component": "ProductDescriptionShelf"
+  },
+  "react-social-networks": {
+    "component": "SocialNetworks"
+  },
+  "react-free-delivery": {
+    "component": "FreeDelivery"
+  },
+  "react-drawer-order-by": {
+    "component": "DrawerOrderBy",
+    "render": "client"
+  },
+  "react-store-whatsapp": {
+    "component": "StoreWhatsApp"
+  },
+  "react-store-list": {
+    "component": "StoreLocatorCustomList"
+  },
+  "react-testdnis": {
+    "component": "testdnis"
+  },
+  "react-testdnis-page": {
+    "component": "testdnisPage"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "store.custom#faq": {
+    "blocks": ["react-faq-page"]
+  },
+
+  "react-faq-page": {
+    "title": "Conteúdo página dúvidas frequentes",
+    "props": {
+      "Title": "react-institutional-title#faq",
+      "Menu": "react-institutional-menu",
+      "questions": [
+        {
+          "title": "Qual é nosso horário de atendimento? Qual é nosso horário de atendimento?",
+          "answer": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Impedit esse atque facilis id, quam recusandae fugiat eos sed, dolores necessitatibus ipsa, ullam fugit exercitationem ratione consectetur! Cupiditate nam amet necessitatibus?"
+        },
+        {
+          "title": "Qual é nosso horário de atendimento? Qual é nosso horário de atendimento?",
+          "answer": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Impedit esse atque facilis id, quam recusandae fugiat eos sed, dolores necessitatibus ipsa, ullam fugit exercitationem ratione consectetur! Cupiditate nam amet necessitatibus?"
+        },
+        {
+          "title": "Qual é nosso horário de atendimento? Qual é nosso horário de atendimento?",
+          "answer": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Impedit esse atque facilis id, quam recusandae fugiat eos sed, dolores necessitatibus ipsa, ullam fugit exercitationem ratione consectetur! Cupiditate nam amet necessitatibus?"
+        }
+      ]
+    }
+  },
+
+  "react-institutional-title#faq": {
+    "props": {
+      "title": "Dúvidas Frequentes"
+    }
+  }
+}

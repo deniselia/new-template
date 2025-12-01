@@ -1,0 +1,16 @@
+.variations-custom-container #variation-size,
+.variations-custom-container #variation-color {
+  font-family: "Josefin Sans", sans-serif;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 17px;
+  letter-spacing: .04em;
+  text-align: left;
+  display: flex;
+  align-items: center;
+  color: #5a5b61; }
+
+.variations-custom-container #variation-color {
+  width: 70%;
+  text-transform: capitalize; }

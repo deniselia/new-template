@@ -1,0 +1,15 @@
+details {
+  width: 100%; }
+  details summary {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    list-style: none; }
+    details summary span:not(:last-child) {
+      width: 100%; }
+    details summary .arrow-wrapper.up {
+      transform: rotate(180deg); }
+  details p {
+    font-size: 14px;
+    line-height: 140%;
+    letter-spacing: 0.1em; }

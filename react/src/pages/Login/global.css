@@ -1,0 +1,100 @@
+footer.tennisbar-footer {
+  display: none; }
+
+.loginPage-Button {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  margin-top: 20px;
+  margin-right: 20px;
+  display: none; }
+
+.react-header .loginButtonContainer {
+  min-width: 30px; }
+
+.vtex-login-2-x-container {
+  display: none; }
+
+@media (min-width: 768px) {
+  .vtex-login-2-x-contentAlwaysWithOptions {
+    gap: 30px; } }
+
+.vtex-login-2-x-content .vtex-login-2-x-contentForm {
+  width: 100%; }
+
+.vtex-login-2-x-content .vtex-login-2-x-formLinkContainer {
+  justify-content: center; }
+  .vtex-login-2-x-content .vtex-login-2-x-formLinkContainer .vtex-login-2-x-forgotPasswordLink {
+    color: #000;
+    font-size: 0.875rem;
+    font-family: "PT Sans", sans-serif;
+    text-decoration: underline; }
+
+.vtex-login-2-x-content .vtex-login-2-x-emailVerification h3,
+.vtex-login-2-x-content .vtex-login-2-x-codeConfirmation h3 {
+  color: #000;
+  font-family: "PT Sans", sans-serif;
+  font-size: 1rem;
+  font-weight: 400; }
+
+.vtex-login-2-x-content .vtex-login-2-x-emailVerification form,
+.vtex-login-2-x-content .vtex-login-2-x-codeConfirmation form {
+  display: flex;
+  flex-direction: column; }
+  .vtex-login-2-x-content .vtex-login-2-x-emailVerification form .vtex-login-2-x-inputContainer .vtex-input-prefix__group,
+  .vtex-login-2-x-content .vtex-login-2-x-codeConfirmation form .vtex-login-2-x-inputContainer .vtex-input-prefix__group {
+    border: 1px solid #E0E0E0;
+    border-radius: 0; }
+  .vtex-login-2-x-content .vtex-login-2-x-emailVerification form input,
+  .vtex-login-2-x-content .vtex-login-2-x-codeConfirmation form input {
+    color: #818284;
+    font-size: 14px;
+    border: 0; }
+  .vtex-login-2-x-content .vtex-login-2-x-emailVerification form .vtex-login-2-x-formFooter,
+  .vtex-login-2-x-content .vtex-login-2-x-codeConfirmation form .vtex-login-2-x-formFooter {
+    border: 0; }
+    .vtex-login-2-x-content .vtex-login-2-x-emailVerification form .vtex-login-2-x-formFooter .vtex-login-2-x-sendButton button.vtex-button,
+    .vtex-login-2-x-content .vtex-login-2-x-codeConfirmation form .vtex-login-2-x-formFooter .vtex-login-2-x-sendButton button.vtex-button {
+      background: #000;
+      color: #fff;
+      border: 1px solid #000;
+      border-radius: 0; }
+  .vtex-login-2-x-content .vtex-login-2-x-emailVerification form .vtex-login-2-x-dontHaveAccount,
+  .vtex-login-2-x-content .vtex-login-2-x-codeConfirmation form .vtex-login-2-x-dontHaveAccount {
+    color: #000;
+    font-size: 0.875rem;
+    font-family: "PT Sans", sans-serif;
+    text-decoration: underline; }
+
+.vtex-login-2-x-content .vtex-login-2-x-loginOptionsContainer {
+  margin-top: 20px;
+  width: 100%; }
+  .vtex-login-2-x-content .vtex-login-2-x-loginOptionsContainer h3 {
+    margin: 0 0 15px 0;
+    color: #000;
+    font-family: "PT Sans", sans-serif;
+    font-size: 1rem;
+    font-weight: 400; }
+  .vtex-login-2-x-content .vtex-login-2-x-loginOptionsContainer ul .vtex-login-2-x-optionsListItem button.vtex-button {
+    background: #fff;
+    border-radius: 0;
+    border: 1px solid #000; }
+    .vtex-login-2-x-content .vtex-login-2-x-loginOptionsContainer ul .vtex-login-2-x-optionsListItem button.vtex-button span {
+      color: #000;
+      font-family: "PT Sans", sans-serif;
+      font-size: 1rem;
+      font-weight: 400; }
+  .vtex-login-2-x-content .vtex-login-2-x-loginOptionsContainer ul .vtex-login-2-x-optionsListItem .vtex-login-2-x-googleOptionBtn button.vtex-button {
+    background: #E33E2B;
+    border: 0; }
+    .vtex-login-2-x-content .vtex-login-2-x-loginOptionsContainer ul .vtex-login-2-x-optionsListItem .vtex-login-2-x-googleOptionBtn button.vtex-button span {
+      color: #fff; }
+    .vtex-login-2-x-content .vtex-login-2-x-loginOptionsContainer ul .vtex-login-2-x-optionsListItem .vtex-login-2-x-googleOptionBtn button.vtex-button svg {
+      display: none; }
+  .vtex-login-2-x-content .vtex-login-2-x-loginOptionsContainer ul .vtex-login-2-x-optionsListItem .vtex-login-2-x-facebookOptionBtn button.vtex-button {
+    background: #2462A8;
+    border: 0; }
+    .vtex-login-2-x-content .vtex-login-2-x-loginOptionsContainer ul .vtex-login-2-x-optionsListItem .vtex-login-2-x-facebookOptionBtn button.vtex-button span {
+      color: #fff; }
+    .vtex-login-2-x-content .vtex-login-2-x-loginOptionsContainer ul .vtex-login-2-x-optionsListItem .vtex-login-2-x-facebookOptionBtn button.vtex-button svg {
+      display: none; }

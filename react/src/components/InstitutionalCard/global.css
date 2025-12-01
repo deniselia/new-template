@@ -1,0 +1,97 @@
+.institutional__card {
+  max-width: 1920px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0;
+  overflow: hidden; }
+  .institutional__card--info {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    background-color: #f7f7f9; }
+    @media screen and (min-width: 1025px) {
+      .institutional__card--info {
+        flex-direction: row;
+        justify-content: space-between; }
+        .institutional__card--info:nth-of-type(even) {
+          background-color: #fff; }
+          .institutional__card--info:nth-of-type(even) .institutional__card--banner {
+            order: 2; }
+          .institutional__card--info:nth-of-type(even) .institutional__card--description {
+            order: 1; } }
+  @media screen and (min-width: 1025px) {
+    .institutional__card--banner, .institutional__card--description {
+      flex: 1 0 50%; } }
+  .institutional__card--description {
+    padding: 23px 50px 37px; }
+    @media screen and (min-width: 1025px) {
+      .institutional__card--description {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        padding: 50px 80px; } }
+    .institutional__card--description h1 {
+      font-size: 24px;
+      margin: 0;
+      font-family: "Gotham", serif;
+      font-weight: normal;
+      text-align: left; }
+      @media screen and (min-width: 1025px) {
+        .institutional__card--description h1 {
+          text-align: center;
+          font-size: 30px; } }
+    .institutional__card--description p {
+      font-size: 14px;
+      font-family: "PT Sans", sans-serif;
+      margin: 20px 0 0;
+      color: #7e7f88;
+      line-height: 19px;
+      text-align: left; }
+      @media screen and (min-width: 1025px) {
+        .institutional__card--description p {
+          max-width: 624px;
+          text-align: center; } }
+
+.slick-list {
+  width: 100%; }
+
+.slick-slide {
+  height: auto; }
+
+.slick-track {
+  display: flex !important;
+  align-items: flex-start;
+  justify-content: flex-start;
+  left: 0;
+  top: 0; }
+
+.slick-list, .slick-slider, .slick-track {
+  position: relative;
+  display: block; }
+
+.slick-next, .slick-prev {
+  position: absolute;
+  font-size: 0;
+  line-height: 0;
+  top: 50%;
+  transform: translate(0, -50%);
+  cursor: pointer;
+  color: transparent;
+  outline: 0;
+  background: transparent;
+  border: none;
+  z-index: 1; }
+  .slick-next.slick-disabled, .slick-prev.slick-disabled {
+    opacity: 0.6; }
+
+.slick-prev {
+  left: 0px; }
+  .slick-prev::before {
+    content: url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAwAAAAUCAYAAAC58NwRAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAEESURBVHgBjZNNTsMwEEZnxpFCu2GauBLLcoNwA7gBN4AjcAPYcQyOEG4QOAFX6JIdYdNWIvXgaaOqTeXY38K25PekGf8AJIa5vNcZ4yCzMVktApVz3XUWgxGzxjlhEbprfTAMXy2Ito2IA5GtwstgSSFYQ2FY2iF8JjDPK6Luaw93Z/CJYK29JZLGV/newy2EGywfi8JKUczfIBYPPinMbJ8hIVrSZb+OXqLGrNerz8lkCojwkudT3GxWH6OCDirl+cUvEb6mSIf4Y+2bL+PNH0mVl35mM1vrWxruY0hCdLXfbod3MvL4eIFoGkQC54yXvpejQkhK+UBH0t8NpIR3KR90/Q8Y7IV3L966zQAAAABJRU5ErkJggg=="); }
+
+.slick-next {
+  right: 0; }
+  .slick-next::before {
+    content: url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAwAAAAUCAYAAAC58NwRAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAEBSURBVHgBlZO9jQJBDIVtLwmX3P5KF1ICV8KGl10HV8KVACVQAh1ABxuSUgIhEgFDggjAxgaEVrtoZnjJ7kjv09h+HgBVmha/EKtUleflPsvKhf2H/ORUzFgDyBhx0IQgbN00QkwaRALmpHZuu/ECsRBCvycvRF1AW9qIXL5FxBFdtKdq7AUekBM51wqtiaQHeZVl1VzHLprVn52TEHA6HZfD4Qcg4ky/B4I43YbDDJ9Bp5YzvZdUTiLMxaxdv1ePZvdBs+1SUZTN3dwf56BrtgVkllSENOXdugu0lu9rZMmKMGjStSX+qgJ8x2xKrAwiXNnuqPnHZ34qz6v/mNdmugLYzH18jhlEewAAAABJRU5ErkJggg=="); }

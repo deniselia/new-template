@@ -1,0 +1,247 @@
+@charset "UTF-8";
+@import url("../css/variables.css");
+:global(div#root) {
+  color: #000; }
+  :global(div#root) :global(.t-heading-4) {
+    font-family: 'Brandon Grotesque';
+    font-size: 14px;
+    font-style: normal;
+    font-weight: bold;
+    line-height: 19px;
+    text-align: left;
+    color: #000;
+    padding: 0;
+    margin-bottom: 20px; }
+  :global(div#root) :global(.rccs__card--front),
+  :global(div#root) :global(.rccs__card__background) {
+    background: #000 !important; }
+    :global(div#root) :global(.rccs__card--front) :global(.rccs__expiry__value),
+    :global(div#root) :global(.rccs__card__background) :global(.rccs__expiry__value) {
+      width: 100%;
+      display: flex;
+      justify-content: center;
+      font-size: 16px; }
+  :global(div#root) :global(.overflow-y-auto) {
+    max-height: initial !important;
+    max-width: 100%;
+    overflow-y: initial; }
+    :global(div#root) :global(.overflow-y-auto) :global(.vtex-radioGroup) {
+      margin-top: 20px; }
+    :global(div#root) :global(.overflow-y-auto) :global(.vtex-radioGroup__radioLabel) {
+      border: 1px solid #D8D7D7 !important;
+      border-top: 1px solid #D8D7D7 !important;
+      border-radius: 0; }
+      :global(div#root) :global(.overflow-y-auto) :global(.vtex-radioGroup__radioLabel) + :global(.vtex-radioGroup__radioLabel) {
+        margin-top: 5px; }
+      :global(div#root) :global(.overflow-y-auto) :global(.vtex-radioGroup__radioLabel) :global(.vtex-radio) {
+        align-items: center; }
+  :global(div#root) :global(.rccs__card--front) div,
+  :global(div#root) :global(.vtex-input__label),
+  :global(div#root) :global(.vtex-dropdown__label),
+  :global(div#root) :global(.vtex-dropdown__container),
+  :global(div#root) :global(.vtex-input-prefix__group),
+  :global(div#root) :global(.vtex-dropdown__caption),
+  :global(div#root) :global(.vtex-radio__label) span,
+  :global(div#root) :global(.address-summary) span,
+  :global(div#root) select, :global(div#root) option {
+    font-family: 'Brandon Grotesque';
+    font-size: 14px;
+    font-style: normal;
+    font-weight: normal;
+    line-height: 19px;
+    text-align: left;
+    color: #000;
+    border-radius: 0;
+    border: 0px; }
+    :global(div#root) :global(.rccs__card--front) div input,
+    :global(div#root) :global(.vtex-input__label) input,
+    :global(div#root) :global(.vtex-dropdown__label) input,
+    :global(div#root) :global(.vtex-dropdown__container) input,
+    :global(div#root) :global(.vtex-input-prefix__group) input,
+    :global(div#root) :global(.vtex-dropdown__caption) input,
+    :global(div#root) :global(.vtex-radio__label) span input,
+    :global(div#root) :global(.address-summary) span input,
+    :global(div#root) select input, :global(div#root) option input {
+      font-family: 'Brandon Grotesque';
+      font-size: 14px;
+      font-style: normal;
+      font-weight: normal;
+      line-height: 19px;
+      text-align: left;
+      color: #8C8B89; }
+    :global(div#root) :global(.rccs__card--front) div :global(.vtex-dropdown__arrow),
+    :global(div#root) :global(.vtex-input__label) :global(.vtex-dropdown__arrow),
+    :global(div#root) :global(.vtex-dropdown__label) :global(.vtex-dropdown__arrow),
+    :global(div#root) :global(.vtex-dropdown__container) :global(.vtex-dropdown__arrow),
+    :global(div#root) :global(.vtex-input-prefix__group) :global(.vtex-dropdown__arrow),
+    :global(div#root) :global(.vtex-dropdown__caption) :global(.vtex-dropdown__arrow),
+    :global(div#root) :global(.vtex-radio__label) span :global(.vtex-dropdown__arrow),
+    :global(div#root) :global(.address-summary) span :global(.vtex-dropdown__arrow),
+    :global(div#root) select :global(.vtex-dropdown__arrow), :global(div#root) option :global(.vtex-dropdown__arrow) {
+      color: #64615D; }
+  :global(div#root) :global(.vtex-input-prefix__group) {
+    border: 1px solid #D8D7D7; }
+  :global(div#root) :global(.vtex-dropdown__container) {
+    border: 1px solid #D8D7D7;
+    color: #8C8B89; }
+  :global(div#root) :global(.rccs__card--front) div {
+    color: #fff; }
+  :global(div#root) :global(.vtex-radio__fakeRadio.b--action-primary) {
+    border: 1px solid #8C8B89; }
+    :global(div#root) :global(.vtex-radio__fakeRadio.b--action-primary) :global(.vtex-radio__fakeRadioInner) {
+      background-color: #84754E; }
+  :global(div#root) :global(.overflow-y-auto)::-webkit-scrollbar {
+    width: 4px;
+    height: 4px; }
+  :global(div#root) :global(.overflow-y-auto)::-webkit-scrollbar-button {
+    width: 0px;
+    height: 0px; }
+  :global(div#root) :global(.overflow-y-auto)::-webkit-scrollbar-thumb {
+    background: #e1e1e1;
+    border: 2px none #ffffff;
+    border-radius: 17px; }
+  :global(div#root) :global(.overflow-y-auto)::-webkit-scrollbar-thumb:hover {
+    background: #8B6DA1; }
+  :global(div#root) :global(.overflow-y-auto)::-webkit-scrollbar-thumb:active {
+    background: #8B6DA1; }
+  :global(div#root) :global(.overflow-y-auto)::-webkit-scrollbar-track {
+    background: #666666;
+    border: 27px none #ffffff;
+    border-radius: 50px; }
+  :global(div#root) :global(.overflow-y-auto)::-webkit-scrollbar-track:hover {
+    background: #666666; }
+  :global(div#root) :global(.overflow-y-auto)::-webkit-scrollbar-track:active {
+    background: #333333; }
+  :global(div#root) :global(.overflow-y-auto)::-webkit-scrollbar-corner {
+    background: transparent; }
+  :global(div#root) :global(.mb7) {
+    margin-bottom: 10px; }
+    :global(div#root) :global(.mb7) :global(.vtex-button) {
+      font-family: "Brandon Grotesque";
+      font-size: 14px;
+      font-style: normal;
+      font-weight: bold;
+      line-height: 19px;
+      text-align: left;
+      color: #84754E;
+      text-decoration: underline; }
+      :global(div#root) :global(.mb7) :global(.vtex-button):hover {
+        background-color: transparent; }
+      :global(div#root) :global(.mb7) :global(.vtex-button) :global(.vtex-button__label) {
+        text-align: left;
+        text-transform: none;
+        margin: 0; }
+        :global(div#root) :global(.mb7) :global(.vtex-button) :global(.vtex-button__label) span {
+          margin: 0; }
+      :global(div#root) :global(.mb7) :global(.vtex-button) :global(.vtex__icon-arrow-back) {
+        display: none; }
+  :global(div#root) :global(.mt5) :global(.vtex-button) {
+    color: #84754E;
+    font-family: "Brandon Grotesque";
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 19px;
+    text-align: center;
+    border-radius: 0;
+    text-transform: capitalize;
+    cursor: pointer;
+    transition: 0.2s all ease; }
+    :global(div#root) :global(.mt5) :global(.vtex-button) :global(.vtex-button__label) {
+      padding: 0 10px; }
+  :global(div#root) :global(.mt5) :global(.ml5) {
+    margin: 0;
+    width: 100%; }
+    :global(div#root) :global(.mt5) :global(.ml5) :global(.vtex-button) {
+      color: #000;
+      background-color: #fff;
+      font-family: "Brandon Grotesque";
+      text-transform: uppercase;
+      height: 40px;
+      width: 100%;
+      font-size: 14px;
+      border: 1px solid #000; }
+  :global(div#root) :global(.flex.mt5) {
+    display: flex;
+    flex-direction: column;
+    gap: 20px 0; }
+    @media (min-width: 1024px) {
+      :global(div#root) :global(.flex.mt5) {
+        flex-direction: row;
+        gap: 0 15px; } }
+  :global(div#root) :global(.flex.mt5) > :global(.vtex-button),
+  :global(div#root) :global(.address-summary) > :global(.vtex-button) {
+    height: 40px;
+    background-color: #000;
+    color: #fff;
+    border: none;
+    font-family: "Brandon Grotesque";
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 19px;
+    text-align: center;
+    border-radius: 0;
+    text-transform: uppercase;
+    text-decoration: none;
+    cursor: pointer;
+    max-width: 220px; }
+    @media only screen and (max-width: 1024px) {
+      :global(div#root) :global(.flex.mt5) > :global(.vtex-button),
+      :global(div#root) :global(.address-summary) > :global(.vtex-button) {
+        max-width: 100%; } }
+  :global(div#root) :global(.flex.mt5) > :global(#force-shipping-fields),
+  :global(div#root) :global(.address-summary) > :global(#force-shipping-fields) {
+    background-color: transparent;
+    color: #84754E;
+    text-transform: capitalize; }
+  :global(div#root) :global(.vtex-address-form__postalCode) {
+    display: flex;
+    align-items: center;
+    gap: 15px; }
+    :global(div#root) :global(.vtex-address-form__postalCode) :global(.vtex-input) {
+      max-width: 180px; }
+      :global(div#root) :global(.vtex-address-form__postalCode) :global(.vtex-input) :global(.vtex-input__label) {
+        font-size: 0; }
+        :global(div#root) :global(.vtex-address-form__postalCode) :global(.vtex-input) :global(.vtex-input__label)::before {
+          content: 'Código Postal (CEP)';
+          font-size: 14px; }
+    :global(div#root) :global(.vtex-address-form__postalCode) a {
+      color: #84754E;
+      display: block;
+      margin-top: 25px;
+      font-family: "Brandon Grotesque";
+      font-size: 0;
+      font-style: normal;
+      font-weight: 400;
+      line-height: 15px;
+      text-align: left;
+      text-decoration: underline; }
+      :global(div#root) :global(.vtex-address-form__postalCode) a::before {
+        content: 'Não sei meu CEP';
+        font-size: 14px; }
+      :global(div#root) :global(.vtex-address-form__postalCode) a :global(.ml2), :global(div#root) :global(.vtex-address-form__postalCode) a svg {
+        display: none; }
+  :global(div#root) :global(.hr) {
+    margin: 18px 0;
+    border: 1px solid #f1f1f1; }
+
+:global(.vtex-my-authentication-1-x-loginSession_currSessionIcon) {
+  color: #000000; }
+  :global(.vtex-my-authentication-1-x-loginSession_currSessionIcon) svg {
+    color: #000; }
+  :global(.vtex-my-authentication-1-x-loginSession_currSessionIcon) path, :global(.vtex-my-authentication-1-x-loginSession_currSessionIcon) rect {
+    fill: #000; }
+
+:global(.vtex-my-authentication-1-x-loginSession_currSessionText) {
+  color: #000; }
+
+:global(.vtex-my-authentication-1-x-loginSessionsScreen_container),
+:global(.vtex-my-authentication-1-x-loginSessions_box) {
+  padding-left: 0; }
+
+:global(.vtex-my-authentication-1-x-box_container) {
+  border-radius: 0; }
+
+:global(.vtex-my-authentication-1-x-savePassButton_container) {
+  margin: 0; }

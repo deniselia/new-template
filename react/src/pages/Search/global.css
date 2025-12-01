@@ -1,0 +1,1351 @@
+@charset "UTF-8";
+:global(.vtex-search-result-3-x-searchResultContainer) {
+  padding: 0;
+  margin: 0;
+  max-width: 100%; }
+
+:global(.reactSearchPage) :global(.banner) :global(.search-wrapper) {
+  height: 90px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #f1f1f1; }
+  @media (min-width: 1024px) {
+    :global(.reactSearchPage) :global(.banner) :global(.search-wrapper) {
+      height: 150px; } }
+
+:global(.reactSearchPage) :global(.banner) :global(.search-wrapper.category) h1 {
+  margin: 0;
+  font-family: var(--font-global);
+  font-style: normal;
+  font-weight: 420;
+  font-size: 30px;
+  line-height: 120%;
+  display: flex;
+  align-items: center;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #000000; }
+
+:global(.reactSearchPage) :global(.banner) :global(.search-wrapper.search) {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 5px;
+  padding: 0 16px; }
+  @media (min-width: 1024px) {
+    :global(.reactSearchPage) :global(.banner) :global(.search-wrapper.search) {
+      gap: 10px;
+      padding: 0 10%; } }
+  :global(.reactSearchPage) :global(.banner) :global(.search-wrapper.search):before {
+    content: "Você buscou por:";
+    font-family: var(--font-global);
+    font-style: normal;
+    font-weight: 390;
+    font-size: 16px;
+    line-height: 140%;
+    display: flex;
+    align-items: center;
+    letter-spacing: 0.04em;
+    color: #000000; }
+  :global(.reactSearchPage) :global(.banner) :global(.search-wrapper.search) h1 {
+    margin: 0;
+    font-family: var(--font-global);
+    font-style: normal;
+    font-weight: 420;
+    font-size: 30px;
+    line-height: 120%;
+    display: flex;
+    align-items: center;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: #000000; }
+
+:global(.reactSearchPage) :global(section.multiple-banner) {
+  position: relative;
+  min-height: 150px;
+  display: flex;
+  background-color: #f2f2f2;
+  justify-content: center;
+  align-items: center;
+  background-color: #f2f2f2; }
+  :global(.reactSearchPage) :global(section.multiple-banner) img {
+    width: 100%; }
+  :global(.reactSearchPage) :global(section.multiple-banner) :global(.vtex-search-result-3-x-galleryTitle--layout) {
+    text-align: center;
+    margin: 0;
+    line-height: 1;
+    text-transform: uppercase;
+    font-family: var(--font-global);
+    font-size: 48px;
+    font-style: normal;
+    font-weight: 400;
+    letter-spacing: 0.04em;
+    text-align: left;
+    color: #2b2b2b;
+    display: none; }
+    @media (max-width: 1024px) {
+      :global(.reactSearchPage) :global(section.multiple-banner) :global(.vtex-search-result-3-x-galleryTitle--layout) {
+        font-size: 20px; } }
+
+:global(.reactSearchPage) :global(.totalProductsAndOrderbyContainer) {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between; }
+  :global(.reactSearchPage) :global(.totalProductsAndOrderbyContainer) :global(.filters-order) {
+    display: flex;
+    align-items: flex-end;
+    justify-content: flex-end;
+    width: 100%; }
+    :global(.reactSearchPage) :global(.totalProductsAndOrderbyContainer) :global(.filters-order) > div {
+      display: flex;
+      align-items: flex-end;
+      gap: 25px; }
+    :global(.reactSearchPage) :global(.totalProductsAndOrderbyContainer) :global(.filters-order) :global(.vtex-search-result-3-x-totalProducts--layout) {
+      padding: 13px 20px 11px; }
+  :global(.reactSearchPage) :global(.totalProductsAndOrderbyContainer) strong {
+    font-family: "Gotham Black";
+    font-size: 30px;
+    font-style: normal;
+    font-weight: 900;
+    line-height: 29px;
+    letter-spacing: 0em;
+    text-align: left;
+    color: #000;
+    width: 100%;
+    padding-left: 4rem; }
+    @media (max-width: 1024px) {
+      :global(.reactSearchPage) :global(.totalProductsAndOrderbyContainer) strong {
+        padding-left: 0; } }
+  :global(.reactSearchPage) :global(.totalProductsAndOrderbyContainer) span,
+  :global(.reactSearchPage) :global(.totalProductsAndOrderbyContainer) button {
+    font-family: var(--font-global);
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 17px;
+    letter-spacing: 0.04em;
+    text-align: left;
+    color: #212121;
+    text-transform: capitalize; }
+  :global(.reactSearchPage) :global(.totalProductsAndOrderbyContainer) :global(.vtex-search-result-3-x-filterPopupTitle),
+  :global(.reactSearchPage) :global(.totalProductsAndOrderbyContainer) :global(.vtex-search-result-3-x-orderByText) {
+    font-family: var(--font-global);
+    font-size: 0;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 17px;
+    letter-spacing: 0.04em;
+    text-align: left;
+    color: #7e7f88;
+    text-transform: capitalize; }
+  :global(.reactSearchPage) :global(.totalProductsAndOrderbyContainer) :global(.vtex-search-result-3-x-orderBy--layout) {
+    margin-left: 10px; }
+    :global(.reactSearchPage) :global(.totalProductsAndOrderbyContainer) :global(.vtex-search-result-3-x-orderBy--layout) :global(.vtex-search-result-3-x-filterPopupTitle)::before {
+      content: "Ordernar";
+      font-size: 12px;
+      padding-right: 50px; }
+      @media (max-width: 768px) {
+        :global(.reactSearchPage) :global(.totalProductsAndOrderbyContainer) :global(.vtex-search-result-3-x-orderBy--layout) :global(.vtex-search-result-3-x-filterPopupTitle)::before {
+          padding: 0; } }
+    :global(.reactSearchPage) :global(.totalProductsAndOrderbyContainer) :global(.vtex-search-result-3-x-orderBy--layout) :global(.vtex-search-result-3-x-filterPopupArrowIcon) {
+      padding-right: 0;
+      color: #7e7f88; }
+      :global(.reactSearchPage) :global(.totalProductsAndOrderbyContainer) :global(.vtex-search-result-3-x-orderBy--layout) :global(.vtex-search-result-3-x-filterPopupArrowIcon) svg {
+        display: none; }
+      :global(.reactSearchPage) :global(.totalProductsAndOrderbyContainer) :global(.vtex-search-result-3-x-orderBy--layout) :global(.vtex-search-result-3-x-filterPopupArrowIcon):before {
+        content: url("/arquivos/arrow_ordernar.png");
+        height: 7px;
+        width: 12px; }
+  :global(.reactSearchPage) :global(.totalProductsAndOrderbyContainer) :global(.vtex-search-result-3-x-filterPopupButton),
+  :global(.reactSearchPage) :global(.totalProductsAndOrderbyContainer) :global(.vtex-search-result-3-x-orderByButton) {
+    border-bottom: 1px solid #7e7f88;
+    padding: 13px 0px 5px;
+    border-radius: 2px;
+    height: auto;
+    justify-content: center; }
+  :global(.reactSearchPage) :global(.totalProductsAndOrderbyContainer) :global(.vtex-search-result-3-x-orderByOptionsContainer) {
+    top: 100%;
+    min-width: 100%;
+    z-index: 1; }
+  :global(.reactSearchPage) :global(.totalProductsAndOrderbyContainer) :global(.vtex-search-result-3-x-orderByOptionItem) {
+    min-width: 100%; }
+
+:global(.reactSearchPage) :global(section.products) {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  margin: 0;
+  padding: 0;
+  justify-content: flex-start; }
+  @media (min-width: 1024px) {
+    :global(.reactSearchPage) :global(section.products) :global(.top-content) {
+      padding: 0 15px;
+      position: relative; } }
+  @media (min-width: 1440px) {
+    :global(.reactSearchPage) :global(section.products) :global(.top-content) {
+      padding: 0 50px; } }
+  :global(.reactSearchPage) :global(section.products) :global(.filters) {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 20px;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    z-index: 4;
+    background-color: white;
+    padding: 12px 16px; }
+    @media (min-width: 1024px) {
+      :global(.reactSearchPage) :global(section.products) :global(.filters) {
+        margin-bottom: 40px;
+        position: initial;
+        background-color: inherit;
+        padding: 0;
+        margin-top: 10px; } }
+    :global(.reactSearchPage) :global(section.products) :global(.filters) :global(.filter-wrapper) {
+      position: relative;
+      width: 50%; }
+      @media (min-width: 1024px) {
+        :global(.reactSearchPage) :global(section.products) :global(.filters) :global(.filter-wrapper) {
+          width: 100%;
+          display: flex;
+          align-items: flex-start;
+          justify-content: space-between; } }
+      :global(.reactSearchPage) :global(section.products) :global(.filters) :global(.filter-wrapper) :global(.vtex-search-result-3-x-filtersWrapperMobile) :global(.vtex-search-result-3-x-filterPopupButton) {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 0 10px;
+        width: 100%;
+        height: 45px; }
+        :global(.reactSearchPage) :global(section.products) :global(.filters) :global(.filter-wrapper) :global(.vtex-search-result-3-x-filtersWrapperMobile) :global(.vtex-search-result-3-x-filterPopupButton) :global(.vtex-search-result-3-x-filterPopupTitle) {
+          margin: 0;
+          padding: 0;
+          font-size: 0; }
+          :global(.reactSearchPage) :global(section.products) :global(.filters) :global(.filter-wrapper) :global(.vtex-search-result-3-x-filtersWrapperMobile) :global(.vtex-search-result-3-x-filterPopupButton) :global(.vtex-search-result-3-x-filterPopupTitle):before {
+            content: "Filtrar por";
+            font-family: var(--font-global);
+            font-style: normal;
+            font-weight: 390;
+            font-size: 16px;
+            line-height: 140%;
+            /* identical to box height, or 22px */
+            display: flex;
+            align-items: center;
+            letter-spacing: 0.04em;
+            /* $c-gray/$c-gray-darkest */
+            text-transform: none;
+            color: #000000; }
+      :global(.reactSearchPage) :global(section.products) :global(.filters) :global(.filter-wrapper) :global(.vtex-search-result-3-x-filters--layout) {
+        width: 100%;
+        background-color: white;
+        border: 1px solid black;
+        height: 45px; }
+        @media (min-width: 1024px) {
+          :global(.reactSearchPage) :global(section.products) :global(.filters) :global(.filter-wrapper) :global(.vtex-search-result-3-x-filters--layout) {
+            border: 0;
+            height: initial; } }
+        :global(.reactSearchPage) :global(section.products) :global(.filters) :global(.filter-wrapper) :global(.vtex-search-result-3-x-filters--layout) :global(.vtex-search-result-3-x-filtersWrapper) {
+          display: flex;
+          gap: 20px; }
+          @media (min-width: 1024px) {
+            :global(.reactSearchPage) :global(section.products) :global(.filters) :global(.filter-wrapper) :global(.vtex-search-result-3-x-filters--layout) :global(.vtex-search-result-3-x-filtersWrapper) {
+              border: 0;
+              height: initial;
+              display: grid;
+              grid-template-columns: repeat(7, 1fr);
+              width: min-content;
+              margin: 0 auto; } }
+          :global(.reactSearchPage) :global(section.products) :global(.filters) :global(.filter-wrapper) :global(.vtex-search-result-3-x-filters--layout) :global(.vtex-search-result-3-x-filtersWrapper) :global(.vtex-search-result-3-x-filter__container--title) {
+            display: none; }
+          :global(.reactSearchPage) :global(section.products) :global(.filters) :global(.filter-wrapper) :global(.vtex-search-result-3-x-filters--layout) :global(.vtex-search-result-3-x-filtersWrapper) :global(.vtex-search-result-3-x-filter__container) {
+            position: relative;
+            border: 0;
+            width: 100%;
+            min-width: 120px; }
+            @media (min-width: 1800px) {
+              :global(.reactSearchPage) :global(section.products) :global(.filters) :global(.filter-wrapper) :global(.vtex-search-result-3-x-filters--layout) :global(.vtex-search-result-3-x-filtersWrapper) :global(.vtex-search-result-3-x-filter__container) {
+                max-width: 200px; } }
+            :global(.reactSearchPage) :global(section.products) :global(.filters) :global(.filter-wrapper) :global(.vtex-search-result-3-x-filters--layout) :global(.vtex-search-result-3-x-filtersWrapper) :global(.vtex-search-result-3-x-filter__container) :global(.vtex-search-result-3-x-filterAvailable) {
+              padding: 0;
+              padding: 10px;
+              border: 1px solid #d8d7d7;
+              width: 100%; }
+            :global(.reactSearchPage) :global(section.products) :global(.filters) :global(.filter-wrapper) :global(.vtex-search-result-3-x-filters--layout) :global(.vtex-search-result-3-x-filtersWrapper) :global(.vtex-search-result-3-x-filter__container) :global(.vtex-search-result-3-x-filterTemplateOverflow) {
+              position: absolute;
+              max-height: initial !important;
+              background-color: white;
+              left: 0;
+              right: 0;
+              z-index: 1; }
+            :global(.reactSearchPage) :global(section.products) :global(.filters) :global(.filter-wrapper) :global(.vtex-search-result-3-x-filters--layout) :global(.vtex-search-result-3-x-filtersWrapper) :global(.vtex-search-result-3-x-filter__container) :global(.vtex-search-result-3-x-filterIsOpen)
+~ :global(.vtex-search-result-3-x-filterTemplateOverflow) {
+              border: 1px solid #d8d7d7;
+              padding: 10px; }
+          :global(.reactSearchPage) :global(section.products) :global(.filters) :global(.filter-wrapper) :global(.vtex-search-result-3-x-filters--layout) :global(.vtex-search-result-3-x-filtersWrapper) :global(.vtex-search-result-3-x-filter__container--selectedFilters) {
+            position: absolute;
+            bottom: -40px;
+            border: 0; }
+            :global(.reactSearchPage) :global(section.products) :global(.filters) :global(.filter-wrapper) :global(.vtex-search-result-3-x-filters--layout) :global(.vtex-search-result-3-x-filtersWrapper) :global(.vtex-search-result-3-x-filter__container--selectedFilters) :global(.vtex-search-result-3-x-filterTemplateOverflow) {
+              position: initial;
+              border: 0;
+              background-color: initial; }
+            :global(.reactSearchPage) :global(section.products) :global(.filters) :global(.filter-wrapper) :global(.vtex-search-result-3-x-filters--layout) :global(.vtex-search-result-3-x-filtersWrapper) :global(.vtex-search-result-3-x-filter__container--selectedFilters) :global(.vtex-checkbox__label) {
+              display: flex;
+              align-items: flex-start;
+              justify-content: center;
+              gap: 10px; }
+            :global(.reactSearchPage) :global(section.products) :global(.filters) :global(.filter-wrapper) :global(.vtex-search-result-3-x-filters--layout) :global(.vtex-search-result-3-x-filtersWrapper) :global(.vtex-search-result-3-x-filter__container--selectedFilters) :global(.selected-filter-item) {
+              background: #000000;
+              font-family: var(--font-global);
+              padding: 0 9px;
+              font-style: normal;
+              font-weight: 390;
+              font-size: 14px;
+              line-height: 140%;
+              display: flex;
+              align-items: center;
+              letter-spacing: 0.04em;
+              /* #c-white */
+              color: #ffffff; }
+          :global(.reactSearchPage) :global(section.products) :global(.filters) :global(.filter-wrapper) :global(.vtex-search-result-3-x-filters--layout) :global(.vtex-search-result-3-x-filtersWrapper) :global(.vtex-search-result-3-x-filter__container--priceRange) {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 100%;
+            gap: 20px;
+            width: 380px;
+            border: 0;
+            min-width: initial;
+            max-width: initial; }
+            :global(.reactSearchPage) :global(section.products) :global(.filters) :global(.filter-wrapper) :global(.vtex-search-result-3-x-filters--layout) :global(.vtex-search-result-3-x-filtersWrapper) :global(.vtex-search-result-3-x-filter__container--priceRange) :global(.vtex-search-result-3-x-filterAvailable) {
+              display: none; }
+            :global(.reactSearchPage) :global(section.products) :global(.filters) :global(.filter-wrapper) :global(.vtex-search-result-3-x-filters--layout) :global(.vtex-search-result-3-x-filtersWrapper) :global(.vtex-search-result-3-x-filter__container--priceRange) :global(.vtex-search-result-3-x-filterTitle) {
+              display: none; }
+            :global(.reactSearchPage) :global(section.products) :global(.filters) :global(.filter-wrapper) :global(.vtex-search-result-3-x-filters--layout) :global(.vtex-search-result-3-x-filtersWrapper) :global(.vtex-search-result-3-x-filter__container--priceRange) :global(.vtex-search-result-3-x-filterTemplateOverflow) {
+              width: 100%;
+              padding: 0;
+              position: relative;
+              border: 0;
+              background-color: initial;
+              z-index: 0; }
+            :global(.reactSearchPage) :global(section.products) :global(.filters) :global(.filter-wrapper) :global(.vtex-search-result-3-x-filters--layout) :global(.vtex-search-result-3-x-filtersWrapper) :global(.vtex-search-result-3-x-filter__container--priceRange) :global(.vtex-slider-container) {
+              display: flex;
+              align-items: center;
+              justify-content: center;
+              gap: 20px; }
+              :global(.reactSearchPage) :global(section.products) :global(.filters) :global(.filter-wrapper) :global(.vtex-search-result-3-x-filters--layout) :global(.vtex-search-result-3-x-filtersWrapper) :global(.vtex-search-result-3-x-filter__container--priceRange) :global(.vtex-slider-container) :global(.vtex-slider__values-container) {
+                display: flex;
+                align-items: center;
+                justify-content: center; }
+                :global(.reactSearchPage) :global(section.products) :global(.filters) :global(.filter-wrapper) :global(.vtex-search-result-3-x-filters--layout) :global(.vtex-search-result-3-x-filtersWrapper) :global(.vtex-search-result-3-x-filter__container--priceRange) :global(.vtex-slider-container) :global(.vtex-slider__values-container) label {
+                  display: flex;
+                  align-items: center;
+                  justify-content: center; }
+              :global(.reactSearchPage) :global(section.products) :global(.filters) :global(.filter-wrapper) :global(.vtex-search-result-3-x-filters--layout) :global(.vtex-search-result-3-x-filtersWrapper) :global(.vtex-search-result-3-x-filter__container--priceRange) :global(.vtex-slider-container) :global(.vtex-slider) {
+                min-width: 140px;
+                max-width: 290px;
+                width: 100%; }
+      :global(.reactSearchPage) :global(section.products) :global(.filters) :global(.filter-wrapper) :global(.filter-content) {
+        display: flex;
+        align-items: flex-start;
+        justify-content: flex-start;
+        display: none; }
+        :global(.reactSearchPage) :global(section.products) :global(.filters) :global(.filter-wrapper) :global(.filter-content) :global(.clear-filters) {
+          width: 110px;
+          margin-top: 10px;
+          display: none; }
+          @media (min-width: 1024px) {
+            :global(.reactSearchPage) :global(section.products) :global(.filters) :global(.filter-wrapper) :global(.filter-content) :global(.clear-filters) {
+              display: flex; } }
+          :global(.reactSearchPage) :global(section.products) :global(.filters) :global(.filter-wrapper) :global(.filter-content) :global(.clear-filters) a {
+            font-family: var(--font-global);
+            font-style: normal;
+            font-weight: 390;
+            font-size: 16px;
+            line-height: 140%;
+            display: flex;
+            align-items: center;
+            letter-spacing: 0.04em;
+            text-decoration: none;
+            text-decoration-line: underline;
+            color: #000000; }
+    :global(.reactSearchPage) :global(section.products) :global(.filters) :global(.filter-wrapper.q8-length) :global(.vtex-search-result-3-x-filtersWrapper) {
+      grid-template-columns: repeat(7, 1fr); }
+      :global(.reactSearchPage) :global(section.products) :global(.filters) :global(.filter-wrapper.q8-length) :global(.vtex-search-result-3-x-filtersWrapper) :global(.vtex-search-result-3-x-filter__container--priceRange) {
+        grid-column: 1/3; }
+    :global(.reactSearchPage) :global(section.products) :global(.filters) :global(.filter-wrapper.dp8) :global(.vtex-search-result-3-x-filter__container),
+    :global(.reactSearchPage) :global(section.products) :global(.filters) :global(.filter-wrapper.dp6) :global(.vtex-search-result-3-x-filter__container) {
+      display: none; }
+    :global(.reactSearchPage) :global(section.products) :global(.filters) :global(.filter-wrapper.dp8) :global(.vtex-search-result-3-x-filter__container--linha),
+    :global(.reactSearchPage) :global(section.products) :global(.filters) :global(.filter-wrapper.dp6) :global(.vtex-search-result-3-x-filter__container--linha) {
+      display: block; }
+    :global(.reactSearchPage) :global(section.products) :global(.filters) :global(.filter-wrapper.dp8) :global(.vtex-search-result-3-x-filter__container--perfil),
+    :global(.reactSearchPage) :global(section.products) :global(.filters) :global(.filter-wrapper.dp6) :global(.vtex-search-result-3-x-filter__container--perfil) {
+      display: block; }
+    :global(.reactSearchPage) :global(section.products) :global(.filters) :global(.filter-wrapper.dp19) :global(.vtex-search-result-3-x-filter__container) {
+      display: none; }
+    :global(.reactSearchPage) :global(section.products) :global(.filters) :global(.filter-wrapper.dp19) :global(.vtex-search-result-3-x-filter__container--linha) {
+      display: block; }
+    :global(.reactSearchPage) :global(section.products) :global(.filters) :global(.filter-wrapper.dp37) :global(.vtex-search-result-3-x-filter__container) {
+      display: none; }
+    :global(.reactSearchPage) :global(section.products) :global(.filters) :global(.filter-wrapper.dp37) :global(.vtex-search-result-3-x-filter__container--linha) {
+      display: block; }
+    :global(.reactSearchPage) :global(section.products) :global(.filters) :global(.filter-wrapper.dp37) :global(.vtex-search-result-3-x-filter__container--perfil) {
+      display: block; }
+    :global(.reactSearchPage) :global(section.products) :global(.filters) :global(.filter-wrapper.dp1) :global(.vtex-search-result-3-x-filter__container),
+    :global(.reactSearchPage) :global(section.products) :global(.filters) :global(.filter-wrapper.dp4) :global(.vtex-search-result-3-x-filter__container) {
+      display: none; }
+    :global(.reactSearchPage) :global(section.products) :global(.filters) :global(.filter-wrapper.dp1) :global(.vtex-search-result-3-x-filter__container--linha),
+    :global(.reactSearchPage) :global(section.products) :global(.filters) :global(.filter-wrapper.dp4) :global(.vtex-search-result-3-x-filter__container--linha) {
+      display: block; }
+    :global(.reactSearchPage) :global(section.products) :global(.filters) :global(.filter-wrapper.dp1) :global(.vtex-search-result-3-x-filter__container--perfil),
+    :global(.reactSearchPage) :global(section.products) :global(.filters) :global(.filter-wrapper.dp4) :global(.vtex-search-result-3-x-filter__container--perfil) {
+      display: block; }
+    :global(.reactSearchPage) :global(section.products) :global(.filters) :global(.filter-wrapper.dp0) :global(.vtex-search-result-3-x-filter__container--priceRange),
+    :global(.reactSearchPage) :global(section.products) :global(.filters) :global(.filter-wrapper.dpsearch) :global(.vtex-search-result-3-x-filter__container--priceRange) {
+      grid-column: 1/3; }
+    @media (min-width: 1024px) {
+      :global(.reactSearchPage) :global(section.products) :global(.filters) :global(.filter-wrapper.dp0.q6-length) {
+        display: flex; } }
+    :global(.reactSearchPage) :global(section.products) :global(.filters) :global(.filter-wrapper.dp0.q6-length) :global(.filters-order-wrapper) {
+      position: initial; }
+    :global(.reactSearchPage) :global(section.products) :global(.filters) :global(.filter-wrapper.dp0.q7-length) :global(.vtex-search-result-3-x-filtersWrapper) {
+      grid-template-columns: repeat(6, 1fr); }
+      :global(.reactSearchPage) :global(section.products) :global(.filters) :global(.filter-wrapper.dp0.q7-length) :global(.vtex-search-result-3-x-filtersWrapper) :global(.vtex-search-result-3-x-filter__container--priceRange) {
+        grid-column: 1/3; }
+    :global(.reactSearchPage) :global(section.products) :global(.filters) :global(.filters-order-wrapper) {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 20px;
+      width: 50%; }
+      @media (min-width: 1024px) {
+        :global(.reactSearchPage) :global(section.products) :global(.filters) :global(.filters-order-wrapper) {
+          width: initial;
+          margin-left: auto; } }
+      @media (min-width: 1800px) {
+        :global(.reactSearchPage) :global(section.products) :global(.filters) :global(.filters-order-wrapper) {
+          position: initial; } }
+      :global(.reactSearchPage) :global(section.products) :global(.filters) :global(.filters-order-wrapper) :global(.vtex-search-result-3-x-totalProducts--layout) {
+        padding: 0; }
+        :global(.reactSearchPage) :global(section.products) :global(.filters) :global(.filters-order-wrapper) :global(.vtex-search-result-3-x-totalProducts--layout) span {
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          gap: 4px;
+          font-family: var(--font-global);
+          font-style: normal;
+          font-weight: 390;
+          font-size: 16px;
+          line-height: 140%;
+          /* identical to box height, or 22px */
+          display: flex;
+          align-items: center;
+          letter-spacing: 0.04em;
+          /* $c-gray/$c-gray-darkest */
+          color: #000000; }
+      :global(.reactSearchPage) :global(section.products) :global(.filters) :global(.filters-order-wrapper) :global(.order) {
+        width: 100%;
+        height: 45px;
+        background-color: white;
+        border: 1px solid;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 10px; }
+        :global(.reactSearchPage) :global(section.products) :global(.filters) :global(.filters-order-wrapper) :global(.order)::after {
+          content: "";
+          background: url(/arquivos/generic-arrow.png) no-repeat center;
+          width: 10px;
+          height: 10px;
+          transform: rotate(180deg); }
+        :global(.reactSearchPage) :global(section.products) :global(.filters) :global(.filters-order-wrapper) :global(.order) :global(.vtex-store-drawer-0-x-openIconContainer) {
+          padding: 0; }
+          :global(.reactSearchPage) :global(section.products) :global(.filters) :global(.filters-order-wrapper) :global(.order) :global(.vtex-store-drawer-0-x-openIconContainer) :global(.vtex-rich-text-0-x-paragraph--open-drawer-ordenar) {
+            font-family: var(--font-global);
+            font-style: normal;
+            font-weight: 390;
+            font-size: 16px;
+            line-height: 140%;
+            /* identical to box height, or 22px */
+            display: flex;
+            align-items: center;
+            letter-spacing: 0.04em;
+            /* $c-gray/$c-gray-darkest */
+            color: #000000;
+            border: 0;
+            margin: 0; }
+      :global(.reactSearchPage) :global(section.products) :global(.filters) :global(.filters-order-wrapper) :global(.vtex-search-result-3-x-orderBy--layout) :global(.vtex-search-result-3-x-orderByButton) {
+        padding: 0;
+        width: 100%;
+        border: 1px solid black; }
+        @media (min-width: 1024px) {
+          :global(.reactSearchPage) :global(section.products) :global(.filters) :global(.filters-order-wrapper) :global(.vtex-search-result-3-x-orderBy--layout) :global(.vtex-search-result-3-x-orderByButton) {
+            border: 1px solid #d8d7d7;
+            width: 250px; } }
+        :global(.reactSearchPage) :global(section.products) :global(.filters) :global(.filters-order-wrapper) :global(.vtex-search-result-3-x-orderBy--layout) :global(.vtex-search-result-3-x-orderByButton) :global(.vtex-search-result-3-x-filterPopupTitle) {
+          font-size: 0px;
+          width: 100%;
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+          padding: 0 10px;
+          height: 45px; }
+          @media (min-width: 1024px) {
+            :global(.reactSearchPage) :global(section.products) :global(.filters) :global(.filters-order-wrapper) :global(.vtex-search-result-3-x-orderBy--layout) :global(.vtex-search-result-3-x-orderByButton) :global(.vtex-search-result-3-x-filterPopupTitle) {
+              height: initial;
+              padding: 10px; } }
+          :global(.reactSearchPage) :global(section.products) :global(.filters) :global(.filters-order-wrapper) :global(.vtex-search-result-3-x-orderBy--layout) :global(.vtex-search-result-3-x-orderByButton) :global(.vtex-search-result-3-x-filterPopupTitle) :global(.vtex-search-result-3-x-orderByText) {
+            font-family: var(--font-global);
+            font-style: normal;
+            font-weight: 390;
+            font-size: 16px;
+            line-height: 140%;
+            /* identical to box height, or 22px */
+            display: flex;
+            align-items: center;
+            letter-spacing: 0.04em;
+            /* $c-gray/$c-gray-darkest */
+            color: #000000; }
+      @media (min-width: 1024px) {
+        :global(.reactSearchPage) :global(section.products) :global(.filters) :global(.filters-order-wrapper) :global(.vtex-search-result-3-x-orderByOptionsContainer) {
+          top: 40px; } }
+    :global(.reactSearchPage) :global(section.products) :global(.filters) :global(.vtex-search-result-3-x-filter__container) {
+      border-color: #ececf0; }
+    :global(.reactSearchPage) :global(section.products) :global(.filters) :global(.vtex-search-result-3-x-filter__container--title) {
+      border: none; }
+      :global(.reactSearchPage) :global(section.products) :global(.filters) :global(.vtex-search-result-3-x-filter__container--title) :global(.vtex-search-result-3-x-filterMessage) {
+        font-family: var(--font-global);
+        font-size: 16px;
+        font-style: normal;
+        font-weight: 700;
+        line-height: 22px;
+        letter-spacing: 0.1em;
+        text-align: left;
+        color: #5a5b61; }
+    :global(.reactSearchPage) :global(section.products) :global(.filters) :global(.vtex-search-result-3-x-filter__container--selectedFilters) {
+      margin-top: 15px;
+      padding-bottom: 10px; }
+      :global(.reactSearchPage) :global(section.products) :global(.filters) :global(.vtex-search-result-3-x-filter__container--selectedFilters) :global(.vtex-search-result-3-x-filterTemplateOverflow) {
+        padding: 0;
+        margin: 0;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: flex-start;
+        gap: 10px; }
+        :global(.reactSearchPage) :global(section.products) :global(.filters) :global(.vtex-search-result-3-x-filter__container--selectedFilters) :global(.vtex-search-result-3-x-filterTemplateOverflow) :global(.vtex-search-result-3-x-filterItem) :global(.vtex-checkbox__box)::after {
+          content: "";
+          display: block;
+          width: 12px;
+          height: 12px;
+          background-image: url("/arquivos/icon_remove_filter.png"); }
+        :global(.reactSearchPage) :global(section.products) :global(.filters) :global(.vtex-search-result-3-x-filter__container--selectedFilters) :global(.vtex-search-result-3-x-filterTemplateOverflow) :global(.vtex-search-result-3-x-filterItem) :global(.vtex-checkbox__box) :global(.vtex-checkbox__box.c-on-disabled)::after {
+          background-image: none; }
+        :global(.reactSearchPage) :global(section.products) :global(.filters) :global(.vtex-search-result-3-x-filter__container--selectedFilters) :global(.vtex-search-result-3-x-filterTemplateOverflow) :global(.vtex-search-result-3-x-filterItem) :global(.vtex__icon-check) {
+          width: 0; }
+      :global(.reactSearchPage) :global(section.products) :global(.filters) :global(.vtex-search-result-3-x-filter__container--selectedFilters) :global(.vtex-search-result-3-x-filterItem) {
+        width: auto;
+        margin-right: 20px; }
+        :global(.reactSearchPage) :global(section.products) :global(.filters) :global(.vtex-search-result-3-x-filter__container--selectedFilters) :global(.vtex-search-result-3-x-filterItem) :global(.vtex-checkbox__line-container) {
+          width: auto;
+          height: 100%;
+          flex-direction: row-reverse;
+          align-items: center; }
+          :global(.reactSearchPage) :global(section.products) :global(.filters) :global(.vtex-search-result-3-x-filter__container--selectedFilters) :global(.vtex-search-result-3-x-filterItem) :global(.vtex-checkbox__line-container) :global(.vtex-checkbox__label) {
+            width: auto;
+            text-transform: capitalize;
+            min-width: 24px;
+            text-align: center; }
+          :global(.reactSearchPage) :global(section.products) :global(.filters) :global(.vtex-search-result-3-x-filter__container--selectedFilters) :global(.vtex-search-result-3-x-filterItem) :global(.vtex-checkbox__line-container) :global(.vtex-checkbox__container) {
+            margin: 0;
+            width: 0;
+            position: initial; }
+            :global(.reactSearchPage) :global(section.products) :global(.filters) :global(.vtex-search-result-3-x-filter__container--selectedFilters) :global(.vtex-search-result-3-x-filterItem) :global(.vtex-checkbox__line-container) :global(.vtex-checkbox__container) :global(.vtex-checkbox__inner-container) {
+              display: none; }
+            :global(.reactSearchPage) :global(section.products) :global(.filters) :global(.vtex-search-result-3-x-filter__container--selectedFilters) :global(.vtex-search-result-3-x-filterItem) :global(.vtex-checkbox__line-container) :global(.vtex-checkbox__container) :global(.vtex-checkbox__box-wrapper),
+            :global(.reactSearchPage) :global(section.products) :global(.filters) :global(.vtex-search-result-3-x-filter__container--selectedFilters) :global(.vtex-search-result-3-x-filterItem) :global(.vtex-checkbox__line-container) :global(.vtex-checkbox__container) :global(.vtex-checkbox__input) {
+              background-color: transparent;
+              right: -20px;
+              left: auto !important;
+              top: 2px; }
+    :global(.reactSearchPage) :global(section.products) :global(.filters) :global(.vtex-search-result-3-x-filterSelected) {
+      display: none; }
+    :global(.reactSearchPage) :global(section.products) :global(.filters) :global(.vtex-search-result-3-x-filterTitle) {
+      font-family: var(--font-global);
+      font-style: normal;
+      font-weight: 390;
+      font-size: 16px;
+      line-height: 140%;
+      /* identical to box height, or 22px */
+      display: flex;
+      align-items: center;
+      letter-spacing: 0.04em;
+      /* $c-gray/$c-gray-darkest */
+      color: #000000;
+      white-space: nowrap; }
+      :global(.reactSearchPage) :global(section.products) :global(.filters) :global(.vtex-search-result-3-x-filterTitle) :global(.vtex-search-result-3-x-filterIcon) {
+        padding: 0; }
+        :global(.reactSearchPage) :global(section.products) :global(.filters) :global(.vtex-search-result-3-x-filterTitle) :global(.vtex-search-result-3-x-filterIcon) svg {
+          display: none; }
+        :global(.reactSearchPage) :global(section.products) :global(.filters) :global(.vtex-search-result-3-x-filterTitle) :global(.vtex-search-result-3-x-filterIcon)::before {
+          content: "";
+          background: url(/arquivos/generic-arrow.png) no-repeat center;
+          transform: rotate(180deg);
+          width: 20px;
+          height: 20px;
+          display: flex; }
+    :global(.reactSearchPage) :global(section.products) :global(.filters) :global(.vtex-search-result-3-x-filterIsOpen) :global(.vtex-search-result-3-x-filterTitle) :global(.vtex-search-result-3-x-filterIcon)::before {
+      transform: rotate(0deg); }
+    :global(.reactSearchPage) :global(section.products) :global(.filters) :global(.vtex-checkbox__label) {
+      font-family: var(--font-global);
+      font-style: normal;
+      font-weight: 390;
+      font-size: 16px;
+      line-height: 140%;
+      /* identical to box height, or 22px */
+      display: flex;
+      align-items: center;
+      letter-spacing: 0.04em;
+      /* $c-gray/$c-gray-darkest */
+      color: #000000; }
+    :global(.reactSearchPage) :global(section.products) :global(.filters) :global(.vtex-slider__base-internal),
+    :global(.reactSearchPage) :global(section.products) :global(.filters) :global(.vtex-slider__selector) {
+      background: #5a5b61; }
+    :global(.reactSearchPage) :global(section.products) :global(.filters) :global(.vtex-search-result-3-x-filterContent) :global(.vtex-search-result-3-x-filterItem) {
+      margin-bottom: 10px; }
+    :global(.reactSearchPage) :global(section.products) :global(.filters) :global(.vtex-search-result-3-x-filterContent) :global(.vtex-checkbox__line-container) {
+      align-items: center; }
+    :global(.reactSearchPage) :global(section.products) :global(.filters) :global(.vtex-checkbox__box-wrapper) :global(.vtex-checkbox__box) {
+      border-radius: 0; }
+      :global(.reactSearchPage) :global(section.products) :global(.filters) :global(.vtex-checkbox__box-wrapper) :global(.vtex-checkbox__box) svg {
+        color: #fff;
+        transition: 1s; }
+  :global(.reactSearchPage) :global(section.products) :g :global(.vtex-product-summary-2-x-element) {
+    position: relative; }
+    :global(.reactSearchPage) :global(section.products) :g :global(.vtex-product-summary-2-x-element) :global(.vtex-wish-list-1-x-wishlistIconContainer) :global(button.vtex-button) {
+      background-color: transparent;
+      position: absolute;
+      top: 15px;
+      right: 0px;
+      z-index: 2;
+      width: max-content; }
+      :global(.reactSearchPage) :global(section.products) :g :global(.vtex-product-summary-2-x-element) :global(.vtex-wish-list-1-x-wishlistIconContainer) :global(button.vtex-button) :global(.vtex-button__label) :global(.vtex-wish-list-1-x-fill) {
+        background: url(/arquivos/add-to-wish-list-icon.png) no-repeat center !important; }
+      :global(.reactSearchPage) :global(section.products) :g :global(.vtex-product-summary-2-x-element) :global(.vtex-wish-list-1-x-wishlistIconContainer) :global(button.vtex-button) :global(.vtex-button__label) :global(.vtex-wish-list-1-x-outline) {
+        background: url(/arquivos/icon-favorite.png) no-repeat center !important; }
+    :global(.reactSearchPage) :global(section.products) :g :global(.vtex-product-summary-2-x-element) :global(.flag-discount-container) {
+      position: absolute;
+      left: 15px;
+      top: 15px;
+      z-index: 2;
+      background-color: black;
+      color: white;
+      font-family: var(--font-global);
+      font-style: normal;
+      font-weight: 900;
+      font-size: 14px;
+      line-height: 100%;
+      display: flex;
+      align-items: center;
+      text-align: center;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: #ffffff;
+      padding: 8px; }
+    :global(.reactSearchPage) :global(section.products) :g :global(.vtex-product-summary-2-x-element) :global(.vtex-store-components-3-x-sellingPriceValue) {
+      color: black !important; }
+  :global(.reactSearchPage) :global(section.products) :global(.product_list) {
+    width: 100%;
+    max-width: 1512px;
+    margin: 0 auto; }
+    @media (min-width: 1024px) {
+      :global(.reactSearchPage) :global(section.products) :global(.product_list) {
+        padding: 0 30px; } }
+    @media (min-width: 1660px) {
+      :global(.reactSearchPage) :global(section.products) :global(.product_list) {
+        padding: 0; } }
+    :global(.reactSearchPage) :global(section.products) :global(.product_list) :global(.vtex-search-result-3-x-gallery--search) {
+      padding: 0;
+      gap: 20px 0;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      align-items: stretch;
+      justify-items: center; }
+      @media (min-width: 1024px) {
+        :global(.reactSearchPage) :global(section.products) :global(.product_list) :global(.vtex-search-result-3-x-gallery--search) {
+          gap: 60px 0;
+          grid-template-columns: 1fr 1fr 1fr; } }
+    :global(.reactSearchPage) :global(section.products) :global(.product_list) :global(.vtex-flex-layout-0-x-flexRowContent--shelf_image) {
+      margin-bottom: 10px; }
+      :global(.reactSearchPage) :global(section.products) :global(.product_list) :global(.vtex-flex-layout-0-x-flexRowContent--shelf_image) :global(.vtex-store-components-3-x-discountContainer),
+      :global(.reactSearchPage) :global(section.products) :global(.product_list) :global(.vtex-flex-layout-0-x-flexRowContent--shelf_image) :global(.vtex-product-summary-2-x-imageContainer) {
+        width: 100%; }
+        :global(.reactSearchPage) :global(section.products) :global(.product_list) :global(.vtex-flex-layout-0-x-flexRowContent--shelf_image) :global(.vtex-store-components-3-x-discountContainer) :global(.vtex-product-summary-2-x-imageNormal),
+        :global(.reactSearchPage) :global(section.products) :global(.product_list) :global(.vtex-flex-layout-0-x-flexRowContent--shelf_image) :global(.vtex-product-summary-2-x-imageContainer) :global(.vtex-product-summary-2-x-imageNormal) {
+          max-width: 100% !important;
+          height: auto !important; }
+    :global(.reactSearchPage) :global(section.products) :global(.product_list) :global(.vtex-product-summary-2-x-nameContainer),
+    :global(.reactSearchPage) :global(section.products) :global(.product_list) :global(.vtex-product-summary-2-x-priceContainer) {
+      padding: 0 0 5px 0; }
+      :global(.reactSearchPage) :global(section.products) :global(.product_list) :global(.vtex-product-summary-2-x-nameContainer) :global(.vtex-store-components-3-x-priceContainer),
+      :global(.reactSearchPage) :global(section.products) :global(.product_list) :global(.vtex-product-summary-2-x-priceContainer) :global(.vtex-store-components-3-x-priceContainer) {
+        gap: 10px; }
+    :global(.reactSearchPage) :global(section.products) :global(.product_list) :global(.vtex-product-summary-2-x-productBrand) {
+      font-family: var(--font-global);
+      font-style: normal;
+      font-weight: 700;
+      font-size: 16px;
+      line-height: 140%;
+      display: flex;
+      align-items: center;
+      text-align: center;
+      letter-spacing: 0.04em;
+      color: #000000; }
+    :global(.reactSearchPage) :global(section.products) :global(.product_list) :global(.product-description-shelf) {
+      margin-top: 10px;
+      font-family: var(--font-global);
+      font-style: normal;
+      font-weight: 390;
+      font-size: 16px;
+      line-height: 140%;
+      /* or 22px */
+      text-align: center;
+      letter-spacing: 0.04em;
+      /* $c-gray/$c-gray-darkest */
+      color: #000000;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      /* number of lines to show */
+      line-clamp: 2;
+      -webkit-box-orient: vertiwcal;
+      display: none;
+      margin: 0; }
+      @media (min-width: 1024px) {
+        :global(.reactSearchPage) :global(section.products) :global(.product_list) :global(.product-description-shelf) {
+          -webkit-line-clamp: 1;
+          /* number of lines to show */
+          line-clamp: 1;
+          -webkit-box-orient: vertical;
+          display: block; } }
+    :global(.reactSearchPage) :global(section.products) :global(.product_list) :global(.product-tag-shelf) {
+      font-family: var(--font-global);
+      font-style: normal;
+      font-weight: 390;
+      font-size: 12px;
+      line-height: 140%;
+      /* identical to box height, or 17px */
+      text-align: center;
+      letter-spacing: 0.1em;
+      /* $c-gray/$c-gray */
+      text-transform: uppercase;
+      color: #8c8b89;
+      margin-bottom: 10px;
+      display: none; }
+    :global(.reactSearchPage) :global(section.products) :global(.product_list) :global(.vtex-search-result-3-x-buttonShowMore) button {
+      margin-top: 50px;
+      background-color: #fff;
+      color: #000;
+      font-size: 14px;
+      border-radius: 0;
+      border: 1px solid #000;
+      width: 100%;
+      max-width: 250px;
+      height: 40px;
+      transition: all 0.2s; }
+      @media (min-width: 1024px) {
+        :global(.reactSearchPage) :global(section.products) :global(.product_list) :global(.vtex-search-result-3-x-buttonShowMore) button {
+          margin-top: 60px; } }
+      :global(.reactSearchPage) :global(section.products) :global(.product_list) :global(.vtex-search-result-3-x-buttonShowMore) button :global(.vtex-button__label) {
+        font-size: 0; }
+        :global(.reactSearchPage) :global(section.products) :global(.product_list) :global(.vtex-search-result-3-x-buttonShowMore) button :global(.vtex-button__label):before {
+          content: "VER MAIS PRODUTOS";
+          font-family: var(--font-global);
+          font-style: normal;
+          font-weight: 700;
+          font-size: 14px;
+          line-height: 140%;
+          display: flex;
+          align-items: center;
+          text-align: center;
+          letter-spacing: 0.04em;
+          text-transform: uppercase;
+          /* $c-gray/$c-gray-darkest */
+          color: #000000; }
+  @media (max-width: 1024px) {
+    :global(.reactSearchPage) :global(section.products) {
+      flex-direction: column;
+      align-items: center;
+      padding: 10px 30px;
+      margin-top: 20px; }
+      :global(.reactSearchPage) :global(section.products) :global(.product_list) {
+        width: 100%;
+        margin-top: 0; }
+        :global(.reactSearchPage) :global(section.products) :global(.product_list) :global(.vtex-search-result-3-x-galleryItem),
+        :global(.reactSearchPage) :global(section.products) :global(.product_list) :global(.vtex-search-result-3-x-galleryItem--normal) {
+          width: 100%;
+          max-width: 100% !important;
+          padding: 0; }
+        :global(.reactSearchPage) :global(section.products) :global(.product_list) :global(.vtex-search-result-3-x-gallery) {
+          margin: 0;
+          grid-template-columns: 1fr 1fr;
+          gap: 15px;
+          display: grid; } }
+  @media (max-width: 768px) {
+    :global(.reactSearchPage) :global(section.products) {
+      padding: 10px 15px; } }
+
+:global(.reactSearchPage) :global(.vtex-breadcrumb-1-x-container) {
+  display: none; }
+  @media (min-width: 1024px) {
+    :global(.reactSearchPage) :global(.vtex-breadcrumb-1-x-container) {
+      display: flex; } }
+  :global(.reactSearchPage) :global(.vtex-breadcrumb-1-x-container) :global(.vtex-breadcrumb-1-x-homeLink) {
+    line-height: 18px !important; }
+    :global(.reactSearchPage) :global(.vtex-breadcrumb-1-x-container) :global(.vtex-breadcrumb-1-x-homeLink) svg {
+      display: none; }
+    :global(.reactSearchPage) :global(.vtex-breadcrumb-1-x-container) :global(.vtex-breadcrumb-1-x-homeLink):before {
+      content: "Home";
+      font-family: var(--font-global);
+      font-size: 12px;
+      font-style: normal;
+      font-weight: 400;
+      letter-spacing: 0.04em;
+      text-align: left;
+      line-height: 17px;
+      color: #7e7f88; }
+  :global(.reactSearchPage) :global(.vtex-breadcrumb-1-x-container) :global(.vtex-breadcrumb-1-x-link),
+  :global(.reactSearchPage) :global(.vtex-breadcrumb-1-x-container) :global(.vtex-breadcrumb-1-x-arrow::before) {
+    font-family: var(--font-global);
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 1;
+    letter-spacing: 0.04em;
+    text-align: left;
+    color: #7e7f88; }
+  :global(.reactSearchPage) :global(.vtex-breadcrumb-1-x-container) :global(.vtex-breadcrumb-1-x-arrow::before) {
+    content: ">"; }
+  @media (max-width: 1024px) {
+    :global(.reactSearchPage) :global(.vtex-breadcrumb-1-x-container) {
+      padding: 15px; } }
+
+:global(.reactSearchPage) :global(.react-tennisbar-shelf.shelf-unmissalbleOffers) {
+  margin-top: 20px; }
+
+:global(.reactSearchPage) :global(.vtex-search-result-3-x-galleryItem) {
+  max-width: 160px !important; }
+  @media (min-width: 1024px) {
+    :global(.reactSearchPage) :global(.vtex-search-result-3-x-galleryItem) {
+      max-width: 352px !important; } }
+  @media (min-width: 1660px) {
+    :global(.reactSearchPage) :global(.vtex-search-result-3-x-galleryItem) {
+      max-width: 480px !important; } }
+
+:global(.reactSearchPage) :global(.vtex-search-result-3-x-galleryItem) :global(.vtex-product-summary-2-x-container) {
+  max-width: 100% !important; }
+
+:global(.reactSearchPage) :global(.vtex-search-result-3-x-filter__container) :global(.vtex-checkbox__container) {
+  display: none; }
+
+:global(.reactSearchPage) :global(.vtex-search-result-3-x-filter__container--selectedFilters) :global(.vtex-checkbox__container) {
+  display: block; }
+
+:global(.reactSearchPage) :global(.vtex-search-result-3-x-filter__container--selectedFilters) :global(.vtex-search-result-3-x-filterTemplateOverflow) {
+  display: flex;
+  flex-direction: row !important;
+  align-items: center;
+  justify-content: center;
+  gap: 5px; }
+  :global(.reactSearchPage) :global(.vtex-search-result-3-x-filter__container--selectedFilters) :global(.vtex-search-result-3-x-filterTemplateOverflow) :global(.vtex-search-result-3-x-filterItem) {
+    margin: 0 !important; }
+  :global(.reactSearchPage) :global(.vtex-search-result-3-x-filter__container--selectedFilters) :global(.vtex-search-result-3-x-filterTemplateOverflow) :global(.vtex-checkbox__label) {
+    background: #000000;
+    font-family: var(--font-global);
+    padding: 0 9px;
+    font-style: normal;
+    font-weight: 390;
+    font-size: 14px;
+    line-height: 140%;
+    display: flex;
+    align-items: center;
+    letter-spacing: 0.04em;
+    /* #c-white */
+    color: #ffffff !important; }
+    :global(.reactSearchPage) :global(.vtex-search-result-3-x-filter__container--selectedFilters) :global(.vtex-search-result-3-x-filterTemplateOverflow) :global(.vtex-checkbox__label):after {
+      content: "X";
+      color: white;
+      display: flex;
+      font-size: 15px;
+      margin-left: 5px; }
+
+:global(.reactSearchPage) :global(.vtex-search-result-3-x-filter__container--cor) :global(.vtex-checkbox__line-container) {
+  width: 32px;
+  height: 32px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 1px solid #d1d3da;
+  margin: 0; }
+
+:global(.reactSearchPage) :global(.vtex-search-result-3-x-filter__container--cor) :global(.vtex-search-result-3-x-filterTemplateOverflow) {
+  overflow-x: hidden; }
+
+:global(.reactSearchPage) :global(.vtex-search-result-3-x-filter__container--cor) :global(.vtex-search-result-3-x-filterContent) {
+  display: flex;
+  justify-content: flex-start;
+  flex-wrap: wrap; }
+  :global(.reactSearchPage) :global(.vtex-search-result-3-x-filter__container--cor) :global(.vtex-search-result-3-x-filterContent) :global(.vtex-search-result-3-x-filterItem) {
+    width: max-content;
+    margin-right: 10px; }
+
+:global(.reactSearchPage) :global(.vtex-search-result-3-x-filter__container--cor) :global(.vtex-checkbox__container),
+:global(.reactSearchPage) :global(.vtex-search-result-3-x-filter__container--cor) :global(.vtex-checkbox__input) {
+  width: 24px;
+  height: 24px;
+  display: block;
+  margin: 0; }
+  :global(.reactSearchPage) :global(.vtex-search-result-3-x-filter__container--cor) :global(.vtex-checkbox__container) :global(.vtex-checkbox__box-wrapper),
+  :global(.reactSearchPage) :global(.vtex-search-result-3-x-filter__container--cor) :global(.vtex-checkbox__container) :global(.vtex-checkbox__inner-container),
+  :global(.reactSearchPage) :global(.vtex-search-result-3-x-filter__container--cor) :global(.vtex-checkbox__input) :global(.vtex-checkbox__box-wrapper),
+  :global(.reactSearchPage) :global(.vtex-search-result-3-x-filter__container--cor) :global(.vtex-checkbox__input) :global(.vtex-checkbox__inner-container) {
+    display: none; }
+
+:global(.reactSearchPage) :global(.vtex-search-result-3-x-filter__container--cor) :global(.vtex-checkbox__container) {
+  border: 1px solid #f0f0f0; }
+
+:global(.reactSearchPage) :global(.vtex-search-result-3-x-filter__container--cor) :global(.vtex-checkbox__label) {
+  display: none; }
+
+:global(.reactSearchPage) :global(.extra-text) {
+  width: 100%;
+  max-width: 1512px;
+  padding: 0 16px;
+  margin: 30px auto; }
+  @media (min-width: 1024px) {
+    :global(.reactSearchPage) :global(.extra-text) {
+      margin: 80px auto; } }
+  :global(.reactSearchPage) :global(.extra-text) :global(.vtex-rich-text-0-x-container) {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start; }
+    @media (min-width: 1024px) {
+      :global(.reactSearchPage) :global(.extra-text) :global(.vtex-rich-text-0-x-container) {
+        justify-content: center; } }
+  :global(.reactSearchPage) :global(.extra-text) :global(.vtex-rich-text-0-x-wrapper) {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start; }
+    @media (min-width: 1024px) {
+      :global(.reactSearchPage) :global(.extra-text) :global(.vtex-rich-text-0-x-wrapper) {
+        align-items: center; } }
+  :global(.reactSearchPage) :global(.extra-text) :global(.vtex-rich-text-0-x-heading) {
+    font-family: var(--font-global);
+    font-style: normal;
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 120%;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: #000000;
+    text-align: center;
+    margin-block-start: 0;
+    margin-block-end: 0;
+    margin-bottom: 20px; }
+    @media (min-width: 1024px) {
+      :global(.reactSearchPage) :global(.extra-text) :global(.vtex-rich-text-0-x-heading) {
+        font-size: 24px; } }
+  :global(.reactSearchPage) :global(.extra-text) :global(.vtex-rich-text-0-x-paragraph) {
+    font-family: var(--font-global);
+    font-style: normal;
+    font-weight: 390;
+    font-size: 16px;
+    line-height: 140%;
+    letter-spacing: 0.04em;
+    color: #000000;
+    margin-block-start: 0;
+    margin-block-end: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px; }
+    @media (min-width: 1024px) {
+      :global(.reactSearchPage) :global(.extra-text) :global(.vtex-rich-text-0-x-paragraph) {
+        text-align: center;
+        align-items: center; } }
+    :global(.reactSearchPage) :global(.extra-text) :global(.vtex-rich-text-0-x-paragraph) :global(.vtex-rich-text-0-x-link) {
+      font-family: var(--font-global);
+      font-style: normal;
+      font-weight: 420;
+      font-size: 14px;
+      line-height: 140%;
+      display: flex;
+      align-items: center;
+      letter-spacing: 0.04em;
+      text-decoration-line: underline;
+      text-transform: uppercase;
+      color: #84754e; }
+
+:global(.reactSearchPage) :global(.vtex-flex-layout-0-x-flexRow--shelf_image) :global(.vtex-store-components-3-x-container) {
+  padding: 0; }
+
+:global(.reactSearchPage) :global(.vtex-flex-layout-0-x-flexRowContent--shelf_image) {
+  position: relative; }
+  :global(.reactSearchPage) :global(.vtex-flex-layout-0-x-flexRowContent--shelf_image) :global(.vtex-flex-layout-0-x-stretchChildrenWidth) {
+    width: 100% !important; }
+    :global(.reactSearchPage) :global(.vtex-flex-layout-0-x-flexRowContent--shelf_image) :global(.vtex-flex-layout-0-x-stretchChildrenWidth) :global(.vtex-store-components-3-x-skuSelectorName),
+    :global(.reactSearchPage) :global(.vtex-flex-layout-0-x-flexRowContent--shelf_image) :global(.vtex-flex-layout-0-x-stretchChildrenWidth) :global(.vtex-product-summary-2-x-frameAround--shelf),
+    :global(.reactSearchPage) :global(.vtex-flex-layout-0-x-flexRowContent--shelf_image) :global(.vtex-flex-layout-0-x-stretchChildrenWidth) :global(.absolute) {
+      display: none; }
+    :global(.reactSearchPage) :global(.vtex-flex-layout-0-x-flexRowContent--shelf_image) :global(.vtex-flex-layout-0-x-stretchChildrenWidth) :global(.vtex-store-components-3-x-discountInsideContainer) {
+      display: block !important; }
+    :global(.reactSearchPage) :global(.vtex-flex-layout-0-x-flexRowContent--shelf_image) :global(.vtex-flex-layout-0-x-stretchChildrenWidth) :global(.vtex-product-summary-2-x-buyButtonContainer) {
+      padding: 0; }
+    :global(.reactSearchPage) :global(.vtex-flex-layout-0-x-flexRowContent--shelf_image) :global(.vtex-flex-layout-0-x-stretchChildrenWidth) :global(.vtex-add-to-cart-button-0-x-buttonText) {
+      font-family: "Gotham Black";
+      font-size: 0px;
+      font-style: normal;
+      font-weight: 900;
+      letter-spacing: 0em;
+      text-align: center; }
+      :global(.reactSearchPage) :global(.vtex-flex-layout-0-x-flexRowContent--shelf_image) :global(.vtex-flex-layout-0-x-stretchChildrenWidth) :global(.vtex-add-to-cart-button-0-x-buttonText):before {
+        content: "COMPRAR";
+        font-size: 14px; }
+    :global(.reactSearchPage) :global(.vtex-flex-layout-0-x-flexRowContent--shelf_image) :global(.vtex-flex-layout-0-x-stretchChildrenWidth) :global(.vtex-store-components-3-x-skuSelectorTextContainer) {
+      margin: 0; }
+    :global(.reactSearchPage) :global(.vtex-flex-layout-0-x-flexRowContent--shelf_image) :global(.vtex-flex-layout-0-x-stretchChildrenWidth) :global(.react-image-sku) {
+      padding-top: 5px;
+      justify-content: center; }
+      :global(.reactSearchPage) :global(.vtex-flex-layout-0-x-flexRowContent--shelf_image) :global(.vtex-flex-layout-0-x-stretchChildrenWidth) :global(.react-image-sku) img {
+        width: 42px; }
+    :global(.reactSearchPage) :global(.vtex-flex-layout-0-x-flexRowContent--shelf_image) :global(.vtex-flex-layout-0-x-stretchChildrenWidth) :global(.vtex-product-summary-2-x-skuSelectorItem--shelf) {
+      width: 38px;
+      height: 26px; }
+    :global(.reactSearchPage) :global(.vtex-flex-layout-0-x-flexRowContent--shelf_image) :global(.vtex-flex-layout-0-x-stretchChildrenWidth) :global(.vtex-product-summary-2-x-skuSelectorInternalBox--shelf) {
+      border-radius: 0;
+      border: 1px solid #f2f2f2;
+      background: #fff; }
+    :global(.reactSearchPage) :global(.vtex-flex-layout-0-x-flexRowContent--shelf_image) :global(.vtex-flex-layout-0-x-stretchChildrenWidth) :global(.vtex-product-summary-2-x-skuSelectorItem--selected) {
+      border: 1px solid #000; }
+    :global(.reactSearchPage) :global(.vtex-flex-layout-0-x-flexRowContent--shelf_image) :global(.vtex-flex-layout-0-x-stretchChildrenWidth) :global(.vtex-product-summary-2-x-valueWrapper--shelf) {
+      padding: 0;
+      font-family: var(--font-global);
+      font-size: 14px;
+      font-style: normal;
+      font-weight: 400;
+      line-height: 1;
+      letter-spacing: 0em;
+      text-align: center;
+      color: #5a5b61; }
+    :global(.reactSearchPage) :global(.vtex-flex-layout-0-x-flexRowContent--shelf_image) :global(.vtex-flex-layout-0-x-stretchChildrenWidth) :global(.vtex-store-components-3-x-skuSelectorSubcontainer--tamanho) {
+      margin-bottom: 5px; }
+    :global(.reactSearchPage) :global(.vtex-flex-layout-0-x-flexRowContent--shelf_image) :global(.vtex-flex-layout-0-x-stretchChildrenWidth) :global(.vtex-store-components-3-x-skuSelectorOptionsList) {
+      justify-content: center;
+      width: 100%;
+      margin: 0;
+      gap: 4px; }
+    :global(.reactSearchPage) :global(.vtex-flex-layout-0-x-flexRowContent--shelf_image) :global(.vtex-flex-layout-0-x-stretchChildrenWidth):last-child {
+      position: absolute;
+      opacity: 0;
+      background: rgba(255, 255, 255, 0.7);
+      bottom: 0;
+      left: 0; }
+
+:global(.reactSearchPage) :global(.vtex-search-result-3-x-galleryItem):hover :global(.vtex-flex-layout-0-x-flexRowContent--shelf_image) :global(.vtex-flex-layout-0-x-stretchChildrenWidth):last-child {
+  opacity: 1;
+  background: rgba(255, 255, 255, 0.7); }
+
+@media (max-width: 1024px) {
+  :global(.reactSearchPage) :global(.totalProductsAndOrderbyContainer) {
+    flex-direction: column;
+    margin-bottom: 30px; }
+    :global(.reactSearchPage) :global(.totalProductsAndOrderbyContainer) :global(.filters-order) {
+      justify-content: space-between; }
+      :global(.reactSearchPage) :global(.totalProductsAndOrderbyContainer) :global(.filters-order) :global(.vtex-search-result-3-x-totalProducts--layout) {
+        padding: 13px 20px 10px;
+        padding-left: 0; }
+        :global(.reactSearchPage) :global(.totalProductsAndOrderbyContainer) :global(.filters-order) :global(.vtex-search-result-3-x-totalProducts--layout) span {
+          font-family: "Montserrat";
+          font-size: 14px;
+          font-style: normal;
+          font-weight: 400;
+          line-height: 17px;
+          letter-spacing: 0em;
+          text-align: left;
+          color: #000; }
+      :global(.reactSearchPage) :global(.totalProductsAndOrderbyContainer) :global(.filters-order) > div,
+      :global(.reactSearchPage) :global(.totalProductsAndOrderbyContainer) :global(.filters-order) :global(.vtex-search-result-3-x-filterPopupButton),
+      :global(.reactSearchPage) :global(.totalProductsAndOrderbyContainer) :global(.filters-order) :global(.vtex-search-result-3-x-filterPopupTitle) {
+        width: 100%; }
+      :global(.reactSearchPage) :global(.totalProductsAndOrderbyContainer) :global(.filters-order) :global(.vtex-search-result-3-x-filters--layout),
+      :global(.reactSearchPage) :global(.totalProductsAndOrderbyContainer) :global(.filters-order) :global(.vtex-search-result-3-x-orderBy--layout) {
+        width: 50%; }
+    :global(.reactSearchPage) :global(.totalProductsAndOrderbyContainer) > strong {
+      margin-bottom: 20px; }
+  :global(.reactSearchPage) :global(.totalProductsAndOrderbyContainer) strong {
+    font-size: 21px;
+    line-height: 20px; }
+  :global(.reactSearchPage) :global(.totalProductsAndOrderbyContainer) :global(.vtex-search-result-3-x-filterPopupTitle),
+  :global(.reactSearchPage) :global(.totalProductsAndOrderbyContainer) :global(.vtex-search-result-3-x-orderByText) {
+    font-family: var(--font-global);
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 17px;
+    letter-spacing: 0.04em;
+    text-align: left;
+    text-transform: capitalize;
+    color: #7e7f88; }
+  :global(.reactSearchPage) :global(.totalProductsAndOrderbyContainer) :global(.vtex-search-result-3-x-orderByText) {
+    font-size: 0; }
+  :global(.reactSearchPage) :global(.totalProductsAndOrderbyContainer) :global(.vtex-search-result-3-x-orderByButton) :global(.vtex-search-result-3-x-filterPopupTitle) {
+    font-size: 0; }
+  :global(.reactSearchPage) :global(.totalProductsAndOrderbyContainer) :global(.vtex-search-result-3-x-filters--layout) :global(.vtex-search-result-3-x-filterPopupArrowIcon) svg {
+    display: none; }
+  :global(.reactSearchPage) :global(.totalProductsAndOrderbyContainer) :global(.vtex-search-result-3-x-filters--layout) :global(.vtex-search-result-3-x-filterPopupArrowIcon)::before {
+    content: url("/arquivos/icon-filter.png");
+    width: 12px;
+    height: 12px; } }
+
+:global(.vtex-search-result-3-x-accordionFilter.overflow-scroll) :global(.vtex-search-result-3-x-filterBreadcrumbsContent) {
+  justify-content: center; }
+
+:global(.vtex-search-result-3-x-filterAccordionBreadcrumbs) {
+  background-color: #ececf0;
+  height: 60px;
+  justify-content: center; }
+  :global(.vtex-search-result-3-x-filterAccordionBreadcrumbs) :global(.vtex-search-result-3-x-filterBreadcrumbsContent) {
+    justify-content: flex-end;
+    width: 100%;
+    position: relative;
+    flex: 1 1 50%; }
+    :global(.vtex-search-result-3-x-filterAccordionBreadcrumbs) :global(.vtex-search-result-3-x-filterBreadcrumbsContent)::before {
+      content: "";
+      background: url(/arquivos/arrow-left-black.png) no-repeat center;
+      position: absolute;
+      width: 12px;
+      height: 18px;
+      left: 0; }
+  :global(.vtex-search-result-3-x-filterAccordionBreadcrumbs) :global(.vtex-search-result-3-x-filterBreadcrumbsItem) {
+    flex: 1 1 50%; }
+  :global(.vtex-search-result-3-x-filterAccordionBreadcrumbs) :global(.vtex-search-result-3-x-filterBreadcrumbsItem) svg {
+    color: #5a5b61; }
+  :global(.vtex-search-result-3-x-filterAccordionBreadcrumbs) :global(.vtex-search-result-3-x-filterBreadcrumbsItem) :global(.vtex-search-result-3-x-filterBreadcrumbsItemName) {
+    font-family: var(--font-global);
+    font-style: normal;
+    font-weight: 390;
+    font-size: 14px;
+    line-height: 140%;
+    text-align: center;
+    letter-spacing: 0.04em;
+    color: #000000;
+    text-transform: uppercase; }
+
+:global(.vtex-search-result-3-x-filterBreadcrumbsText) {
+  font-size: 0; }
+  :global(.vtex-search-result-3-x-filterBreadcrumbsText):before {
+    font-family: var(--font-global);
+    font-style: normal;
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 140%;
+    /* identical to box height, or 20px */
+    text-align: center;
+    letter-spacing: 0.04em;
+    /* $c-gray/$c-gray-darkest */
+    color: #000000;
+    text-align: center;
+    padding-right: 0.5rem;
+    text-transform: uppercase;
+    content: "filtrar por"; }
+
+:global(.vtex-search-result-3-x-accordionFilterContainer) {
+  padding-left: 15px; }
+  :global(.vtex-search-result-3-x-accordionFilterContainer) :global(.vtex-search-result-3-x-filterAccordionItemBox) {
+    border-color: #ececf0; }
+    :global(.vtex-search-result-3-x-accordionFilterContainer) :global(.vtex-search-result-3-x-filterAccordionItemBox) :global(.vtex-search-result-3-x-accordionFilterContent) {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 25px; }
+    :global(.vtex-search-result-3-x-accordionFilterContainer) :global(.vtex-search-result-3-x-filterAccordionItemBox) :global(.vtex-search-result-3-x-accordionFilterItemTag) :global(.vtex-tag) {
+      width: 22px;
+      height: 22px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background-color: #000; }
+  :global(.vtex-search-result-3-x-accordionFilterContainer) :global(.vtex-search-result-3-x-accordionFilterContent) :global(.vtex-search-result-3-x-accordionFilterItemTitle) {
+    font-family: var(--font-global);
+    font-style: normal;
+    font-weight: 390;
+    font-size: 14px;
+    line-height: 140%;
+    /* identical to box height, or 20px */
+    letter-spacing: 0.04em;
+    /* $c-gray/$c-gray-darkest */
+    color: #000000;
+    margin-right: auto; }
+  :global(.vtex-search-result-3-x-accordionFilterContainer) :global(.vtex-search-result-3-x-accordionFilterContent) :global(.vtex-search-result-3-x-accordionFilterItemIcon) {
+    transform: rotate(180deg); }
+    :global(.vtex-search-result-3-x-accordionFilterContainer) :global(.vtex-search-result-3-x-accordionFilterContent) :global(.vtex-search-result-3-x-accordionFilterItemIcon)::before {
+      content: "";
+      background: url(/arquivos/arrow-left-black.png) no-repeat center;
+      width: 6px;
+      height: 10px;
+      display: flex; }
+    :global(.vtex-search-result-3-x-accordionFilterContainer) :global(.vtex-search-result-3-x-accordionFilterContent) :global(.vtex-search-result-3-x-accordionFilterItemIcon) svg {
+      display: none; }
+
+:global(.vtex-search-result-3-x-filterClearButtonWrapper) :global(.vtex-button) {
+  border: 1px solid #000;
+  border-radius: 0; }
+  :global(.vtex-search-result-3-x-filterClearButtonWrapper) :global(.vtex-button) :global(.vtex-button__label) {
+    font-family: "Montserrat", sans-serif;
+    font-size: 14px;
+    color: #000; }
+
+:global(.vtex-search-result-3-x-filterApplyButtonWrapper) :global(.vtex-button) {
+  border: 1px solid #000;
+  border-radius: 0;
+  background-color: #000; }
+  :global(.vtex-search-result-3-x-filterApplyButtonWrapper) :global(.vtex-button) :global(.vtex-button__label) {
+    font-family: "Montserrat", sans-serif;
+    font-size: 14px;
+    color: #fff; }
+
+:global(.vtex-search-result-3-x-accordionFilterOpen) :global(.vtex-search-result-3-x-filterAccordionItemBox) :global(.vtex-checkbox__line-container) label {
+  font-family: var(--font-global);
+  font-style: normal;
+  font-weight: 390;
+  font-size: 14px;
+  line-height: 140%;
+  /* identical to box height, or 20px */
+  letter-spacing: 0.04em;
+  /* $c-gray/$c-gray-darkest */
+  color: #000000; }
+
+:global(.vtex-search-result-3-x-accordionFilterOpen) :global(.vtex-search-result-3-x-filterAccordionItemBox) :global(.vtex-checkbox__line-container) :global(.vtex-checkbox__box) svg {
+  position: relative;
+  background-color: black !important;
+  width: 8px;
+  height: 8px; }
+  :global(.vtex-search-result-3-x-accordionFilterOpen) :global(.vtex-search-result-3-x-filterAccordionItemBox) :global(.vtex-checkbox__line-container) :global(.vtex-checkbox__box) svg path {
+    display: none; }
+
+:global(.vtex-search-result-3-x-filter__container--selectedFilters) :global(.vtex-checkbox__inner-container.bg-action-primary),
+:global(.vtex-search-result-3-x-filter__container--cor) :global(.vtex-checkbox__inner-container.bg-action-primary) {
+  background-color: transparent;
+  border-color: transparent; }
+
+:global(.vtex-search-result-3-x-accordionFilterItemOptions) :global(.vtex-search-result-3-x-filterTitle) span {
+  font-family: var(--font-global), sans-serif;
+  font-size: 14px;
+  color: #7e7f88; }
+
+:global(.vtex-search-result-3-x-accordionFilterItemOptions) :global(.vtex-checkbox__inner-container.bg-action-primary) {
+  background-color: transparent;
+  border-color: transparent; }
+
+:global(.vtex-search-result-3-x-accordionFilterItemOptions) :global(.vtex-search-result-3-x-filterTemplateOverflow) :global(.vtex-slider-container) :global(.bg-action-primary) {
+  background-color: #000; }
+
+:global(.vtex-search-result-3-x-accordionFilterItemOptions) :global(.vtex-search-result-3-x-filterTemplateOverflow) :global(.vtex-slider-container) label {
+  font-family: "Montserrat", sans-serif;
+  font-size: 14px;
+  color: #7e7f88; }
+
+:global(.vtex-search-result-3-x-sidebar) :global(.vtex-search-result-3-x-accordionFilterItemOptions) :global(.vtex-checkbox__inner-container.bg-action-primary) {
+  background-color: white;
+  border-color: #d8d7d7; }
+
+@media (max-width: 1024px) {
+  :global(.vtex-search-result-3-x-orderBy--layout) {
+    width: 100%; }
+    :global(.vtex-search-result-3-x-orderBy--layout) :global(.vtex-search-result-3-x-orderByButton) {
+      display: none; }
+    :global(.vtex-search-result-3-x-orderBy--layout)::before {
+      content: "ORDENAR POR";
+      font-family: var(--font-global);
+      font-style: normal;
+      font-weight: 700;
+      font-size: 14px;
+      line-height: 140%;
+      /* identical to box height, or 20px */
+      text-align: center;
+      letter-spacing: 0.04em;
+      /* $c-gray/$c-gray-darkest */
+      color: #000000;
+      display: flex;
+      align-items: center;
+      text-align: center;
+      text-transform: uppercase;
+      padding: 20px 15px;
+      background-color: #f2f2f2; }
+  :global(.vtex-search-result-3-x-orderBy--layout)
+~ :global(.mahogany-mahogany-theme-0-x-closeIconButton) {
+    position: absolute;
+    left: -50px; }
+    :global(.vtex-search-result-3-x-orderBy--layout)
+~ :global(.mahogany-mahogany-theme-0-x-closeIconButton)::before {
+      content: "";
+      display: flex;
+      width: 17px;
+      height: 17px;
+      background: url(/arquivos/white-x.png) no-repeat center; }
+    :global(.vtex-search-result-3-x-orderBy--layout)
+~ :global(.mahogany-mahogany-theme-0-x-closeIconButton) svg {
+      display: none; }
+  :global(.vtex-search-result-3-x-closeIconButton) {
+    position: absolute;
+    left: -50px;
+    right: initial; }
+    :global(.vtex-search-result-3-x-closeIconButton)::before {
+      content: "";
+      display: flex;
+      width: 17px;
+      height: 17px;
+      background: url(/arquivos/white-x.png) no-repeat center; }
+    :global(.vtex-search-result-3-x-closeIconButton) svg {
+      display: none; }
+  :global(.vtex-search-result-3-x-orderByOptionsContainer) {
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    box-shadow: none;
+    border: none;
+    width: 100%; }
+    :global(.vtex-search-result-3-x-orderByOptionsContainer) :global(.vtex-search-result-3-x-orderByOptionItem) {
+      border-bottom: 1px solid #bfc0bf;
+      padding: 19px 15px;
+      font-family: var(--font-global);
+      font-style: normal;
+      font-weight: 390;
+      font-size: 14px;
+      line-height: 140%;
+      /* identical to box height, or 20px */
+      letter-spacing: 0.04em;
+      /* $c-gray/$c-gray-darkest */
+      color: #000000;
+      text-transform: uppercase;
+      color: #000000;
+      background-color: white; }
+    :global(.vtex-search-result-3-x-orderByOptionsContainer) :global(.vtex-search-result-3-x-orderByOptionItem--selected) {
+      background-color: #f1f1f1; } }
+  @media (max-width: 1024px) and (min-width: 1020px) {
+    :global(.vtex-search-result-3-x-orderByOptionsContainer) {
+      display: block; } }
+
+:global(.bg-base--inverted) {
+  background-color: #000 !important; }
+
+:global(.filters-order) :global(.vtex-store-drawer-0-x-openIconContainer) {
+  padding: 0;
+  margin-left: 10px; }

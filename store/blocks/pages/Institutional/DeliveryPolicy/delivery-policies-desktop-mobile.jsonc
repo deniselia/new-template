@@ -1,0 +1,28 @@
+{
+  "store.custom#delivery-policies": {
+    "blocks": [
+      "react-institutional-page#delivery-policies"
+    ]
+  },  
+
+  "react-institutional-page#delivery-policies": {
+    "title": "Conteúdo página política de entrega",
+    "props": {
+      "Title": "react-institutional-title#delivery-policies",
+      "Menu": "react-institutional-menu",
+      "Text": "rich-text#delivery-policies"
+    }
+  },
+
+  "rich-text#delivery-policies": {
+    "props": {
+      "text": "# Política de Entrega\n lorem ipsum dolor"
+    }
+  },
+
+  "react-institutional-title#delivery-policies": {
+    "props": {
+      "title": "Política de devoluções"
+    }
+  }
+}

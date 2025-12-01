@@ -1,0 +1,27 @@
+:global(.yourviews-yourviewsreviews-0-x-inlineRating) {
+  display: flex;
+  align-items: center;
+  justify-content: center; }
+  :global(.yourviews-yourviewsreviews-0-x-inlineRating) :global(.yourviews-yourviewsreviews-0-x-ratingStars) {
+    display: flex; }
+    :global(.yourviews-yourviewsreviews-0-x-inlineRating) :global(.yourviews-yourviewsreviews-0-x-ratingStars) :global(.yourviews-yourviewsreviews-0-x-ratingStarsActive) {
+      fill: black; }
+    :global(.yourviews-yourviewsreviews-0-x-inlineRating) :global(.yourviews-yourviewsreviews-0-x-ratingStars) :global(.nowrap) {
+      width: 100% !important;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px; }
+    :global(.yourviews-yourviewsreviews-0-x-inlineRating) :global(.yourviews-yourviewsreviews-0-x-ratingStars) svg {
+      width: 14px;
+      height: 14px; }
+  :global(.yourviews-yourviewsreviews-0-x-inlineRating) :global(.yourviews-yourviewsreviews-0-x-ratingStarsTotal) {
+    display: flex;
+    align-items: center;
+    justify-content: center; }
+    :global(.yourviews-yourviewsreviews-0-x-inlineRating) :global(.yourviews-yourviewsreviews-0-x-ratingStarsTotal):before {
+      content: "(";
+      display: flex; }
+    :global(.yourviews-yourviewsreviews-0-x-inlineRating) :global(.yourviews-yourviewsreviews-0-x-ratingStarsTotal):after {
+      content: ")";
+      display: flex; }

@@ -1,0 +1,133 @@
+.blog-menu {
+  display         : flex;
+  list-style      : none;
+  justify-content : center;
+  align-items     : center;
+  background-color: #000;
+  color           : #fff;
+  width           : 100%;
+  margin          : 0;
+  padding         : 0;
+
+  @media(max-width: 767px) {
+    flex-direction: column;
+  }
+}
+
+.blog-menu .blog-item {
+  text-transform: uppercase;
+  font-size     : 14px;
+  padding       : 20px 10px;
+
+  @media(max-width: 767px) {
+    text-align   : center;
+    width        : 100%;
+    font-size    : 12px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+    padding      : 10px;
+
+    &:last-child {
+      padding-bottom: 10px;
+    }
+  }
+}
+
+.blog-menu .blog-item a {
+  display        : block;
+  color          : #fff;
+  text-decoration: none;
+
+  @media(min-width: 768px) {
+    border-top     : 2px solid transparent;
+    border-bottom  : 2px solid transparent;
+
+    &:hover {
+      border-top   : 2px solid transparent;
+      border-bottom: 2px solid #fff;
+    }
+  }
+}
+
+.no-posts-found {
+  text-align: center;
+  margin: 0 auto;
+  padding: 30px;
+  font-size: 20px;
+}
+
+.blog-posts {
+  display       : flex;
+  flex-direction: row;
+  flex-wrap     : wrap;
+  max-width     : 1366px;
+  width         : 100%;
+  padding       : 20px;
+  margin        : 0 auto;
+
+  @media (min-width: 768px) {
+    padding: 60px;
+    gap    : 30px;
+  }
+
+  .post-item {
+    width          : 100%;
+    display        : flex;
+    flex-direction : column;
+    justify-content: flex-start;
+    cursor         : pointer;
+    margin-bottom  : 30px;
+
+    @media (min-width: 768px) {
+      width        : calc((100% - 30px) / 2);
+      margin-bottom: 0px;
+    }
+
+    @media (min-width: 1024px) {
+      width: calc((100% - 60px) / 3);
+    }
+  }
+
+
+  a {
+    color          : #000;
+    text-decoration: none;
+  }
+
+  .post-item:first-child {
+    width: 100%;
+
+    @media (min-width: 768px) {
+      h3 {
+        margin-top : 10px;
+        font-size  : 36px;
+        line-height: 36px;
+      }
+
+      h4 {
+        margin-top : 10px;
+        font-size  : 16px;
+        line-height: 28px;
+      }
+    }
+  }
+
+  .post-item img {
+    width  : 100%;
+    display: block;
+  }
+
+  .post-item h3 {
+    text-transform: uppercase;
+    font-size     : 18px;
+    line-height   : 24px;
+    margin-top    : 0;
+    margin-bottom : 8px;
+  }
+
+  .post-item h4 {
+    font-size  : 14px;
+    line-height: 24px;
+    font-weight: normal;
+    margin     : 0;
+  }
+}

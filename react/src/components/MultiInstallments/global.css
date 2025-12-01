@@ -1,0 +1,153 @@
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&display=swap");
+.multi-installments__button {
+  padding: 10px 0;
+  color: #000;
+  text-decoration: underline;
+  display: block;
+  cursor: pointer;
+}
+
+#lightbox__content {
+  width: 100%;
+  padding: 0;
+}
+
+#lightbox__content .parcelamento-nav {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  border-bottom: 1px solid #e0e0e0;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+#lightbox__content .parcelamento-nav .parcelamento-nav__item {
+  width: auto;
+  display: block;
+  position: relative;
+  cursor: pointer;
+  width: 35%;
+}
+
+#lightbox__content .parcelamento-nav .parcelamento-nav__item .icone {
+  height: 30px;
+}
+
+#lightbox__content .parcelamento-nav .parcelamento-nav__item.active {
+  border-bottom: 2px solid #84754e;
+}
+
+#lightbox__content .parcelamento-nav .parcelamento-nav__item button {
+  padding: 15px 0;
+  width: 100%;
+  border: none;
+  cursor: pointer;
+  font-family: var(--font-global);
+  font-style: normal;
+  font-weight: 390;
+  font-size: 12px;
+  line-height: 140%;
+  /* identical to box height, or 17px */
+
+  letter-spacing: 0.04em;
+  background-color: white;
+  /* $c-gray/$c-gray-darkest */
+
+  color: #000000;
+}
+
+#lightbox__content .other-payment-method {
+  margin-top: 35px;
+}
+
+#lightbox__content .other-payment-method .other-payment-method-ul {
+  margin: 0;
+  font-size: 0;
+  padding: 0;
+}
+
+#lightbox__content .other-payment-method .other-payment-method-ul li {
+  font-family: var(--font-global);
+  font-style: normal;
+  font-weight: 390;
+  font-size: 12px;
+  line-height: 140%;
+  letter-spacing: 0.04em;
+  color: #000000;
+
+  text-align: left;
+  padding: 5px 10px;
+  display: flex;
+  justify-content: space-between;
+}
+
+#lightbox__content .other-payment-method .other-payment-method-ul li {
+  background: #f6f6f6;
+}
+
+#lightbox__content
+  .other-payment-method
+  .other-payment-method-ul
+  li:nth-child(odd) {
+  background: #f1f1f1;
+}
+
+#lightbox__content .other-payment-method .other-payment-method-ul li strong {
+  font-weight: 400;
+  margin-right: 5px;
+}
+
+#lightbox__content .other-payment-method .other-payment-method-ul li .total {
+  font-style: normal;
+  font-weight: 400;
+}
+
+.lightbox__title {
+  font-family: var(--font-global);
+  font-style: normal;
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 120%;
+  text-align: center;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #000000;
+}
+
+@media (max-width: 768px) {
+  #lightbox__content .other-payment-method .other-payment-method-ul li {
+    font-size: 14px;
+  }
+
+  .lightbox__title {
+    font-size: 20px;
+  }
+}
+
+@media (max-width: 400px) {
+  #lightbox__content .other-payment-method .other-payment-method-ul li {
+    font-size: 12px;
+  }
+
+  .lightbox__title {
+    font-size: 20px;
+  }
+}
+
+.lightbox__header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.other-payment-method-boleto {
+  display: none;
+}
+
+.parcelamento-nav__item-boleto {
+  margin-left: 20px;
+}
+.active-div {
+  display: block !important;
+}

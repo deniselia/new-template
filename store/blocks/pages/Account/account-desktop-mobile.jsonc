@@ -1,0 +1,12 @@
+{
+  "store.account": {
+    "blocks": ["react-account-page"]
+  },
+
+  "react-account-page": {
+    "title": "Content account page",
+    "props": {
+      "AccountPage": "my-account"
+    }
+  }
+}

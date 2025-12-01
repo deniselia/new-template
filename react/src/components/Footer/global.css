@@ -1,0 +1,353 @@
+:global(.onelady-footer) {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: space-between;
+  color: #2b2b2b;
+  max-width: 100vw; }
+  :global(.onelady-footer) :global(.infos) {
+    background: #ffffff;
+    box-sizing: border-box;
+    padding: 0;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column; }
+    :global(.onelady-footer) :global(.infos) :global(.infos-first-block) {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      margin-top: 50px; }
+      @media (min-width: 1024px) {
+        :global(.onelady-footer) :global(.infos) :global(.infos-first-block) {
+          flex-direction: row;
+          justify-content: space-between;
+          align-items: flex-start;
+          padding: 35px;
+          gap: 50px; } }
+      @media (min-width: 1366px) {
+        :global(.onelady-footer) :global(.infos) :global(.infos-first-block) {
+          padding: 65px;
+          gap: 100px; } }
+      @media (min-width: 1660px) {
+        :global(.onelady-footer) :global(.infos) :global(.infos-first-block) {
+          max-width: 1512px;
+          padding: 0;
+          padding-top: 70px;
+          margin: 0 auto; } }
+      :global(.onelady-footer) :global(.infos) :global(.infos-first-block) :global(.description-section) {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 50px;
+        margin-bottom: 30px; }
+        @media (min-width: 1024px) {
+          :global(.onelady-footer) :global(.infos) :global(.infos-first-block) :global(.description-section) {
+            width: 25%;
+            align-items: flex-start;
+            margin: 0; } }
+        :global(.onelady-footer) :global(.infos) :global(.infos-first-block) :global(.description-section) figure {
+          margin: 0;
+          padding: 0; }
+        :global(.onelady-footer) :global(.infos) :global(.infos-first-block) :global(.description-section) p {
+          margin: 0 0 30px 0;
+          font-family: var(--font-global);
+          font-size: 14px;
+          font-style: normal;
+          display: block;
+          font-weight: 400;
+          line-height: 20px;
+          letter-spacing: 0.04em;
+          text-align: left;
+          color: #5a5b61;
+          display: none; }
+          @media (min-width: 1024px) {
+            :global(.onelady-footer) :global(.infos) :global(.infos-first-block) :global(.description-section) p {
+              display: flex; } }
+      @media (min-width: 1024px) {
+        :global(.onelady-footer) :global(.infos) :global(.infos-first-block) :global(.content-side) {
+          display: flex;
+          flex-direction: column;
+          align-items: flex-start;
+          justify-content: flex-start;
+          gap: 30px; } }
+      :global(.onelady-footer) :global(.infos) :global(.infos-first-block) :global(.first-column),
+      :global(.onelady-footer) :global(.infos) :global(.infos-first-block) :global(.second-column) {
+        width: 100%; }
+        @media (min-width: 1024px) {
+          :global(.onelady-footer) :global(.infos) :global(.infos-first-block) :global(.first-column),
+          :global(.onelady-footer) :global(.infos) :global(.infos-first-block) :global(.second-column) {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            justify-content: flex-start;
+            width: max-content;
+            gap: 30px; } }
+      :global(.onelady-footer) :global(.infos) :global(.infos-first-block) :global(.footer_item) {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        font-family: var(--font-global);
+        font-size: 14px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 20px;
+        text-transform: uppercase;
+        letter-spacing: 0.1em;
+        text-align: left;
+        color: #5a5b61;
+        padding: 10px 0;
+        border-bottom: 1px solid #f1f1f1; }
+        @media (min-width: 1024px) {
+          :global(.onelady-footer) :global(.infos) :global(.infos-first-block) :global(.footer_item) {
+            width: max-content;
+            border: 0;
+            padding: 0; } }
+        :global(.onelady-footer) :global(.infos) :global(.infos-first-block) :global(.footer_item) a {
+          text-decoration: none; }
+        :global(.onelady-footer) :global(.infos) :global(.infos-first-block) :global(.footer_item) strong {
+          font-family: var(--font-global);
+          font-style: normal;
+          font-weight: 700;
+          font-size: 14px;
+          line-height: 140%;
+          display: flex;
+          align-items: center;
+          text-align: center;
+          letter-spacing: 0.04em;
+          color: #000000; }
+          @media (min-width: 1024px) {
+            :global(.onelady-footer) :global(.infos) :global(.infos-first-block) :global(.footer_item) strong {
+              font-size: 16px; } }
+        :global(.onelady-footer) :global(.infos) :global(.infos-first-block) :global(.footer_item) :global(.react-accordion-container) :global(.MuiPaper-root) {
+          border-radius: 0;
+          background: #ececf0; }
+          :global(.onelady-footer) :global(.infos) :global(.infos-first-block) :global(.footer_item) :global(.react-accordion-container) :global(.MuiPaper-root) :global(.MuiButtonBase-root) {
+            background-color: white;
+            height: initial;
+            min-height: 50px; }
+          :global(.onelady-footer) :global(.infos) :global(.infos-first-block) :global(.footer_item) :global(.react-accordion-container) :global(.MuiPaper-root) :global(.MuiAccordionSummary-content) {
+            margin: 0;
+            padding: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: white; }
+            :global(.onelady-footer) :global(.infos) :global(.infos-first-block) :global(.footer_item) :global(.react-accordion-container) :global(.MuiPaper-root) :global(.MuiAccordionSummary-content) :global(.react-accordion-summary) {
+              font-family: var(--font-global);
+              font-style: normal;
+              font-weight: 700;
+              font-size: 14px;
+              line-height: 140%;
+              /* identical to box height, or 20px */
+              display: flex;
+              align-items: center;
+              text-align: center;
+              letter-spacing: 0.04em;
+              /* $c-gray/$c-gray-darkest */
+              color: #000000; }
+          :global(.onelady-footer) :global(.infos) :global(.infos-first-block) :global(.footer_item) :global(.react-accordion-container) :global(.MuiPaper-root) :global(.MuiAccordionDetails-root) {
+            padding: 0; }
+          :global(.onelady-footer) :global(.infos) :global(.infos-first-block) :global(.footer_item) :global(.react-accordion-container) :global(.MuiPaper-root) :global(.react-accordion-details) {
+            width: 100%;
+            padding: 0; }
+            :global(.onelady-footer) :global(.infos) :global(.infos-first-block) :global(.footer_item) :global(.react-accordion-container) :global(.MuiPaper-root) :global(.react-accordion-details) ul {
+              list-style: none;
+              padding: 0;
+              margin: 0;
+              background-color: white;
+              text-align: center;
+              display: flex;
+              flex-direction: column;
+              align-items: center;
+              justify-content: center;
+              padding: 10px 0;
+              gap: 5px; }
+              :global(.onelady-footer) :global(.infos) :global(.infos-first-block) :global(.footer_item) :global(.react-accordion-container) :global(.MuiPaper-root) :global(.react-accordion-details) ul li a {
+                font-family: var(--font-global);
+                font-style: normal;
+                font-weight: 390;
+                font-size: 16px;
+                line-height: 140%;
+                display: flex;
+                align-items: center;
+                text-align: left;
+                letter-spacing: 0.04em;
+                color: #000000;
+                text-decoration: none; }
+      :global(.onelady-footer) :global(.infos) :global(.infos-first-block) :global(.footer_item.mobile) {
+        padding: 0;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        justify-content: flex-start; }
+        :global(.onelady-footer) :global(.infos) :global(.infos-first-block) :global(.footer_item.mobile) strong {
+          display: none; }
+          @media (min-width: 1024px) {
+            :global(.onelady-footer) :global(.infos) :global(.infos-first-block) :global(.footer_item.mobile) strong {
+              display: inline;
+              text-align: left; } }
+        :global(.onelady-footer) :global(.infos) :global(.infos-first-block) :global(.footer_item.mobile) :global(.react-accordion-summary) {
+          transform: translateX(15px); }
+        @media (min-width: 1024px) {
+          :global(.onelady-footer) :global(.infos) :global(.infos-first-block) :global(.footer_item.mobile) {
+            gap: 16px;
+            border: 0;
+            padding: 0; } }
+        :global(.onelady-footer) :global(.infos) :global(.infos-first-block) :global(.footer_item.mobile) ul {
+          list-style: none;
+          margin: 0;
+          padding: 0;
+          display: flex;
+          flex-direction: column;
+          gap: 16px; }
+          :global(.onelady-footer) :global(.infos) :global(.infos-first-block) :global(.footer_item.mobile) ul li a {
+            text-decoration: none;
+            font-family: var(--font-global);
+            font-style: normal;
+            font-weight: 390;
+            font-size: 16px;
+            line-height: 140%;
+            /* identical to box height, or 22px */
+            display: flex;
+            align-items: center;
+            text-align: center;
+            letter-spacing: 0.04em;
+            color: black;
+            text-transform: capitalize; }
+      :global(.onelady-footer) :global(.infos) :global(.infos-first-block) :global(.footer_item.sac) {
+        gap: 16px;
+        border: 0;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center; }
+        @media (min-width: 1024px) {
+          :global(.onelady-footer) :global(.infos) :global(.infos-first-block) :global(.footer_item.sac) {
+            align-items: flex-start;
+            padding: 0; } }
+        :global(.onelady-footer) :global(.infos) :global(.infos-first-block) :global(.footer_item.sac) span {
+          text-align: center;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          gap: 5px;
+          font-family: var(--font-global);
+          font-style: normal;
+          font-weight: 390;
+          font-size: 16px;
+          line-height: 140%;
+          /* identical to box height, or 22px */
+          display: flex;
+          align-items: center;
+          letter-spacing: 0.04em;
+          /* $c-gray/$c-gray-darkest */
+          color: #000000;
+          text-transform: none;
+          max-width: 235px; }
+          @media (min-width: 1024px) {
+            :global(.onelady-footer) :global(.infos) :global(.infos-first-block) :global(.footer_item.sac) span {
+              align-items: flex-start; } }
+        :global(.onelady-footer) :global(.infos) :global(.infos-first-block) :global(.footer_item.sac) :global(.chat-content-wrapper) {
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          justify-content: center; }
+          @media (min-width: 1024px) {
+            :global(.onelady-footer) :global(.infos) :global(.infos-first-block) :global(.footer_item.sac) :global(.chat-content-wrapper) {
+              align-items: flex-start;
+              justify-content: flex-start;
+              gap: 16px; } }
+          :global(.onelady-footer) :global(.infos) :global(.infos-first-block) :global(.footer_item.sac) :global(.chat-content-wrapper) span {
+            justify-content: center;
+            text-align: center; }
+            @media (min-width: 1024px) {
+              :global(.onelady-footer) :global(.infos) :global(.infos-first-block) :global(.footer_item.sac) :global(.chat-content-wrapper) span {
+                justify-content: flex-start;
+                text-align: left; } }
+        :global(.onelady-footer) :global(.infos) :global(.infos-first-block) :global(.footer_item.sac) img {
+          max-width: 17px; }
+      :global(.onelady-footer) :global(.infos) :global(.infos-first-block) :global(.footer_item.social-media) {
+        border: 0; }
+        @media (min-width: 1024px) {
+          :global(.onelady-footer) :global(.infos) :global(.infos-first-block) :global(.footer_item.social-media) {
+            align-items: flex-start;
+            gap: 16px; } }
+        :global(.onelady-footer) :global(.infos) :global(.infos-first-block) :global(.footer_item.social-media) strong {
+          display: none; }
+          @media (min-width: 1024px) {
+            :global(.onelady-footer) :global(.infos) :global(.infos-first-block) :global(.footer_item.social-media) strong {
+              display: flex; } }
+        :global(.onelady-footer) :global(.infos) :global(.infos-first-block) :global(.footer_item.social-media) :global(.sociais-wrapper) {
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          gap: 20px; }
+    :global(.onelady-footer) :global(.infos) :global(div.logos) {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      margin-top: 60px;
+      margin-bottom: 40px; }
+      @media (min-width: 1024px) {
+        :global(.onelady-footer) :global(.infos) :global(div.logos) {
+          gap: 30px;
+          margin-top: 60px;
+          flex-direction: row; } }
+      @media (min-width: 1660px) {
+        :global(.onelady-footer) :global(.infos) :global(div.logos) {
+          gap: 200px; } }
+      :global(.onelady-footer) :global(.infos) :global(div.logos) :global(.payment) {
+        display: flex;
+        justify-content: center;
+        align-items: flex-start;
+        flex-wrap: wrap;
+        max-width: 223px;
+        margin-bottom: 30px; }
+        @media (min-width: 1024px) {
+          :global(.onelady-footer) :global(.infos) :global(div.logos) :global(.payment) {
+            flex-wrap: wrap;
+            gap: 10px;
+            row-gap: 30px;
+            margin: 0;
+            max-width: initial; } }
+      :global(.onelady-footer) :global(.infos) :global(div.logos) :global(.developers) img + img {
+        margin-left: 20px; }
+    :global(.onelady-footer) :global(.infos) :global(div.copyright) {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 30px 20px;
+      width: 100%;
+      border-top: 1px solid #d1d3da;
+      max-width: 290px; }
+      @media (min-width: 1024px) {
+        :global(.onelady-footer) :global(.infos) :global(div.copyright) {
+          max-width: initial; } }
+      @media (min-width: 1660px) {
+        :global(.onelady-footer) :global(.infos) :global(div.copyright) {
+          max-width: 1512px; } }
+      :global(.onelady-footer) :global(.infos) :global(div.copyright) span {
+        font-family: var(--font-global);
+        font-style: normal;
+        font-weight: 390;
+        font-size: 14px;
+        line-height: 140%;
+        /* or 20px */
+        display: flex;
+        align-items: center;
+        text-align: center;
+        letter-spacing: 0.04em;
+        /* $c-gray/$c-gray-darkest */
+        color: #000000; }
+        @media (min-width: 1024px) {
+          :global(.onelady-footer) :global(.infos) :global(div.copyright) span {
+            font-size: 16px; } }

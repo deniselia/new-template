@@ -1,0 +1,134 @@
+.contact-page {
+  .menu-wrapper {
+    margin-top: 30px;
+    padding: 0 16px;
+    width: 100%;
+
+    @media (min-width: 1024px) {
+      margin: 0;
+      margin-top: 15px;
+    }
+  }
+
+  .contact-area {
+    width: 100%;
+    padding: 30px 16px;
+
+    @media (min-width: 1024px) {
+      width: 80%;
+      margin: 0 auto;
+      padding: 50px 0;
+    }
+
+    @media (min-width: 1660px) {
+      width: 50%;
+    }
+
+    .title {
+      h1,
+      p {
+        font-family: var(--font-global);
+        font-style: normal;
+        font-weight: normal;
+        font-size: 16px;
+        line-height: 22px;
+        letter-spacing: 0.1em;
+        color: #000;
+      }
+      margin-bottom: 20px;
+    }
+
+    .form {
+      padding: 30px 0;
+      border-top: 1px solid #f1f2f2;
+      border-bottom: 1px solid #f1f2f2;
+    }
+
+    .contacts {
+      margin: 30px auto 0;
+      .title {
+        font-family: var(--font-global);
+        font-style: normal;
+        font-weight: normal;
+        font-size: 20px;
+        line-height: 28px;
+        text-align: center;
+        letter-spacing: 0.04em;
+        color: #000;
+        margin: 0;
+        max-width: 242px;
+        margin: 0 auto;
+
+        @media (min-width: 1024px) {
+          font-size: 30px;
+          line-height: 28px;
+          max-width: 100%;
+        }
+      }
+
+      .sub-title {
+        font-weight: bold;
+        font-size: 20px;
+        text-transform: uppercase;
+        line-height: 28px;
+        text-align: center;
+        letter-spacing: 0.04em;
+        color: #000;
+        font-family: var(--font-global);
+        margin: 20px 0 10px;
+
+        @media (min-width: 1024px) {
+          font-size: 24px;
+        }
+      }
+
+      .description {
+        font-size: 16px;
+        line-height: 22px;
+        text-align: center;
+        letter-spacing: 0.1em;
+        color: #000000;
+        max-width: 208px;
+        margin: 0 auto;
+      }
+
+      .contacts-texts {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        flex-direction: column;
+        justify-content: center;
+        gap: 0 20px;
+        margin: 30px auto 0;
+        max-width: 260px;
+
+        @media (min-width: 1024px) {
+          max-width: 450px;
+        }
+
+        .contacts-data {
+          display: flex;
+          flex-wrap: wrap;
+          align-items: center;
+          justify-content: center;
+
+          font-family: var(--font-global);
+          font-style: normal;
+          font-weight: normal;
+          font-size: 14px;
+          line-height: 140%;
+          text-align: center;
+          letter-spacing: 0.1em;
+          p {
+            margin: 0;
+            margin-right: 5px;
+            color: #000;
+          }
+          span {
+            color: #b3b5c2;
+          }
+        }
+      }
+    }
+  }
+}

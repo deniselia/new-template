@@ -1,0 +1,83 @@
+:global(.react-imageWithButtonAndText) {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  width: 100%;
+  background: no-repeat center;
+  position: relative; }
+  :global(.react-imageWithButtonAndText) img {
+    width: 100%; }
+  :global(.react-imageWithButtonAndText) a {
+    cursor: pointer; }
+  :global(.react-imageWithButtonAndText) :global(.text-container) {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    text-decoration: none; }
+  :global(.react-imageWithButtonAndText) :global(.text) {
+    color: #000;
+    font-size: 1rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 40%; }
+    :global(.react-imageWithButtonAndText) :global(.text) > h3 {
+      font-family: 'DM Serif Display';
+      font-size: 50px;
+      text-align: center;
+      margin: 0 0 40px 0; }
+    :global(.react-imageWithButtonAndText) :global(.text) a {
+      background-color: #000;
+      text-align: center;
+      width: 70%;
+      font: 14px;
+      font-family: "PT Sans", sans-serif;
+      max-width: 250px;
+      height: 40px; }
+      :global(.react-imageWithButtonAndText) :global(.text) a button {
+        width: 100%;
+        cursor: pointer;
+        border: 0;
+        font: 14px;
+        font-family: "PT Sans", sans-serif;
+        height: 40px;
+        background-color: transparent;
+        color: #fff;
+        text-decoration: none; }
+  @media (max-width: 768px) {
+    :global(.react-imageWithButtonAndText) :global(.text-container) {
+      justify-content: center;
+      align-items: flex-end; }
+      :global(.react-imageWithButtonAndText) :global(.text-container) :global(.text) {
+        width: 50%; }
+        :global(.react-imageWithButtonAndText) :global(.text-container) :global(.text) h3 {
+          font-size: 28px; } }
+  @media (max-width: 500px) {
+    :global(.react-imageWithButtonAndText) :global(.text-container) {
+      justify-content: center;
+      align-items: flex-end; }
+      :global(.react-imageWithButtonAndText) :global(.text-container) :global(.text) {
+        width: 80%;
+        padding-bottom: 10%; }
+      :global(.react-imageWithButtonAndText) :global(.text-container) h3 {
+        font-size: 28px; } }
+  :global(.react-imageWithButtonAndText) :global(.text-container.center-x) {
+    justify-content: center; }
+  :global(.react-imageWithButtonAndText) :global(.text-container.right-x) {
+    justify-content: flex-end;
+    padding-right: 5%; }
+  :global(.react-imageWithButtonAndText) :global(.text-container.left-x) {
+    justify-content: flex-start;
+    padding-left: 5%; }
+  :global(.react-imageWithButtonAndText) :global(.text-container.center-y) {
+    align-items: center; }
+  :global(.react-imageWithButtonAndText) :global(.text-container.top-y) {
+    align-items: flex-start;
+    padding-top: 5%; }
+  :global(.react-imageWithButtonAndText) :global(.text-container.bottom-y) {
+    align-items: flex-end;
+    padding-bottom: 5%; }

@@ -1,0 +1,37 @@
+{
+  "product-summary.shelf#default": {
+    "children": [
+      "react-discount-flag",
+      "add-to-list-btn",
+      "product-summary-image",
+      "product-rating-inline",
+      "product-summary-name",
+      "react-product-description-in-shelf",
+      "product-summary-space",
+      "product-summary-price",
+      "add-to-cart-button#shelf"
+    ]
+  },
+
+  "slider-layout#default": {
+    "title": "Primeira shelf de produtos",
+    "props": {
+      "itemsPerPage": {
+        "desktop": 3,
+        "tablet": 2,
+        "phone": 1
+      },
+      "showNavigationArrows": "always",
+      "showPaginationDots": "always",
+      "infinite": false,
+      "fullWidth": false
+    }
+  },
+
+  "add-to-cart-button#shelf": {
+    "props": {
+      "customPixelEventId": "openMinicart",
+      "addToCartFeedback": "customEvent"
+    }
+  }
+}

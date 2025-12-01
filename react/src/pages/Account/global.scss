@@ -1,0 +1,349 @@
+.vtex-account {
+  .w-100.mw9.pv7-m.pv9-l.flex {
+    padding: 0  0 30px 0;
+
+    @media screen and (min-width: 1025px) {
+      //desktop and above
+      padding: 50px 0;
+    }
+  }
+  .vtex-my-account-1-x {
+    &-menu {
+      padding: 0 44px;
+
+      @media (min-width: 720px) {
+        padding: 13px 20px 23%;
+      }
+    }
+    &-userInfo {
+      margin-bottom: 20px;
+
+      > div {
+        max-width: 100%;
+      }
+    }
+    &-userImage {
+      display: none;
+    }
+    &-menuLinks {
+      .vtex-account_menu-link,
+      .vtex-my-account-1-x-menuLink {
+        margin: 5px 0;
+        padding: 5px 0;
+        color: #5a5b61;
+        border: none;
+        transition: all 0.2s linear;
+
+        @media screen and (min-width: 1025px) {
+          //desktop and above
+          display: inline-block;
+        }
+
+        &.b--action-primary {
+          border-left: none;
+          border-bottom-style: solid;
+          padding-bottom: 5px;
+          border-color: #000;
+          border-width: 2px;
+          color: #000;
+          font-weight: 700;
+          font-size: 14px;
+        }
+
+        &:not(.b--action-primary) {
+          &:hover {
+            @media screen and (min-width: 1025px) {
+              //desktop and above
+              font-weight: bold;
+            }
+          }
+        }
+      }
+    }
+  }
+
+  &__page {
+    header {
+      .vtex-pageHeader {
+        &-link__container {
+          .vtex-button {
+            @media screen and (min-width: 1025px) {
+              display: none;
+            }
+            position: relative;
+
+            &::before {
+              content: url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAARCAYAAADUryzEAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAEPSURBVHgBvZIxbsIwFIbfS2mlduII7VYpimLUA1TcIN0gIGG4QK/QG4Qb1EuVjHTs1DJ2s5qoK4yMsMAQ4YeDhARRQpyFX3rLs79P78kGuFQ6/oj7veEs32+YwhZSQAq82gK/P3oDoldd7TAUspYgg0nRQFcrisS86A4awO0yuFTQ7Q0FEDxXwVlOVvA4b96mONawu1lTazIRS6jIieAutQIAGihFDyYwFK2Qja+brrqml0icHz+LlW+EH+8cgX6sFL87nN9XCa6KmnEsvxyXNXGLY/uJfSZSLmsJ9pI/OTWRlArykkeHTf9juaglOEhsh60aiKFts98kkfPjcwTDdPvcA4XB5kb/D2H2xEbZASpagdBG8o8kAAAAAElFTkSuQmCC");
+              position: absolute;
+              top: 0;
+              left: 0;
+            }
+            > div {
+              span {
+                font-size: 14px;
+                color: #84754E;
+                text-transform: capitalize;
+                line-height: 19px;
+                text-decoration-line: underline;
+              }
+            }
+          }
+        }
+        &__container {
+          padding: 0 12px 8px;
+          .c-on-base.flex.flex-wrap.flex-row.justify-between.mt7 {
+            margin-top: 0;
+            color: #000;
+          }
+        }
+        &__title {
+          font-family: var(--font-global);
+          font-style: normal;
+          font-weight: bold;
+          font-size: 20px;
+          line-height: 28px;
+          letter-spacing: 0.04em;
+          color: #000;
+          text-transform: uppercase;
+
+          @media screen and (min-width: 1025px) {
+            //desktop and above
+            font-size: 24px;
+          }
+        }
+      }
+    }
+
+    &-body {
+      .vtex-my-account-1-x {
+        @media screen and (min-width: 1025px) {
+          //desktop and above
+          &-profileBoxContainer {
+            .pb5.pr5-ns.flex-auto {
+              padding-right: 40px;
+            }
+          }
+          &-passwordBoxContainer {
+            .pb5.pr5-ns.flex-auto {
+              padding-bottom: 50px;
+            }
+          }
+        }
+
+        &-boxContainer {
+          border: 1px solid #f1f1f1;
+          border-radius: 0;
+        }
+        &-newsletterBoxContainer {
+          .vtex-checkbox {
+            &__inner-container {
+              border: 2px solid #fff;
+            }
+            &__box-wrapper {
+              border: 1px solid #8C8B89;
+              transform: matrix(-1, 0, 0, 1, 0, 0);
+
+              .vtex__icon-check {
+                display: none;
+              }
+            }
+          }
+        }
+        &-passwordBoxContainer {
+          .pb5.pr5-ns.flex-auto.mw6-ns {
+            .vtex-my-account-1-x-boxContainerBody {
+              padding: 0;
+              .vtex-input__label {
+                margin-bottom: 4px;
+                font-size: 12px;
+                color: #000;
+              }
+              .vtex-input-prefix__group {
+                height: 40px;
+                border-radius: 0;
+                border-bottom: 1px solid #7e7f88;
+
+                input {
+                  border: 0px;
+                }
+              }
+              .c-success {
+                position: relative;
+                margin-left: 20px;
+                &::before {
+                  content: url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABEAAAARCAYAAAA7bUf6AAAACXBIWXMAAAsTAAALEwEAmpwYAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAACjSURBVHgB7dDNDYIwGMbx50UXcANHcAICYRBW8OqheeFiEy/O4AgOQBQmcQQW0JoHD2qUj3KFf9KmTZNf0heYY0ZtZnS/5XmJEREQSCpAzLvAszfg4jzf3byRfwALVA8bY2w2FmgQ4F5LIGkX1AWwRVkWdRQlZ4gcwzBZVVVx9QEahFsbNARgX4NVtWsHubiHO/GjQ4Af5BN6PfYDrRHiwjR7AviEWgzVcREgAAAAAElFTkSuQmCC");
+                  position: absolute;
+                  top: -8px;
+                  left: -15px;
+                }
+                svg.vtex__icon-success {
+                  display: none;
+                }
+              }
+              .t-heading-6 {
+                font-size: 14px;
+                color: #000;
+                font-weight: normal;
+                line-height: 19px;
+              }
+              .vtex-button {
+                width: 100%;
+                height: 45px;
+                border-radius: 0;
+                background-color: #000;
+                color: #fff;
+                font-size: 14px;
+                border: none;
+              }
+            }
+          }
+        }
+
+        // Edit Profile
+        &-profileFormBoxContainer {
+          .vtex-profile-form-3-x {
+            &-styleguideInput {
+              .vtex-input-prefix__group {
+                input {
+                  height: 40px;
+                  border: 1px solid #d8d7d7;
+                  color: #8C8B89;
+                  font-size: 14px;
+                  border-color: #d8d7d7 !important;
+
+                  &::placeholder {
+                    color: #8C8B89;
+                  }
+                }
+              }
+
+              .vtex-dropdown {
+                label {
+                  > div {
+                    height: 40px;
+                    border: 1px solid #d8d7d7;
+                    color: #8C8B89;
+                    font-size: 14px;
+                    border-color: #d8d7d7 !important;
+
+                    .vtex-dropdown__arrow {
+                      svg {
+                        g {
+                          fill: #64615D;
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+
+      // Edit Address
+      &.vtex-my-account-1-x {
+        &-addressList {
+          .address-summary {
+            font-size: 12px;
+            color: #000;
+          }
+        }
+
+        &-addressCreate,
+        &-addressEdit {
+          .vtex-address-form {
+            &__postalCode {
+
+              .vtex-input {
+                width: 180px;
+              }
+
+              &-forgottenURL {
+                padding: 0px !important;
+                a {
+                  font-family: var(--font-global);
+                  color: #84754E !important;
+                  font-size: 14px;
+                  text-decoration: underline;
+
+                  span {
+                    display: none;
+                  }
+                }
+              }
+            }
+          }
+          .vtex-dropdown {
+            border: 0 !important;
+            label {
+              > div {
+                .vtex-dropdown__arrow {
+                  svg {
+                    g {
+                      fill: #64615D;
+                    }
+                  }
+                }
+              }
+            }
+            .vtex-dropdown__button {
+              border: 0px !important;
+              border-bottom: 1px solid #7e7f88;
+            }
+
+            .vtex-address-form-4-x-container {
+              border: 1px solid #D8D7D7;
+              border-radius: 0;
+             }
+          }
+          .vtex-button {
+            font-size: 14px;
+            font-weight: normal;
+            border: none;
+            border-radius: 0;
+            background-color: #000;
+            height: 40px;
+            color: #fff;
+
+            .vtex-button__label {
+              font-family: var(--font-global);
+              font-style: normal;
+              font-weight: bold;
+              font-size: 14px;
+              line-height: 140%;
+
+              display: flex;
+              align-items: center;
+              text-align: center;
+              letter-spacing: 0.04em;
+              text-transform: uppercase;
+            }
+
+            &.bg-danger {
+              background-color: transparent;
+              border: 1px solid #000;
+              color: #000;
+            }
+
+            &.bg-action-primary {
+              .vtex-button__label {
+                color: #fff;
+                background-color: #000;
+                border: none;
+              }
+            }
+          }
+        }
+      }
+
+      .w-80.w-60-l {
+        @media (min-width: 1024px) {
+          width: 100%;
+          margin: 0;
+          text-align: left;
+        }
+      }
+    }
+  }
+}

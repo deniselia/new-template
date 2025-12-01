@@ -1,0 +1,92 @@
+.container {
+  height: 760px;
+  padding: 0 50px;
+  margin: 30px auto 80px; }
+  @media only screen and (max-width: 1024px) {
+    .container {
+      width: unset;
+      display: flex;
+      flex-direction: column;
+      height: unset;
+      padding: 0 12px !important;
+      flex-direction: column-reverse; } }
+
+.loadAll {
+  display: none; }
+
+.storesListCol {
+  position: absolute;
+  z-index: 2;
+  margin: 30px;
+  background: #fff;
+  width: 440px;
+  min-height: 260px;
+  max-height: 588px;
+  overflow-y: auto;
+  overscroll-behavior-y: contain; }
+  .storesListCol::-webkit-scrollbar-track {
+    border: none;
+    background-color: #fff;
+    border-radius: 2px; }
+  .storesListCol::-webkit-scrollbar {
+    width: 4px;
+    background-color: #fff; }
+  .storesListCol::-webkit-scrollbar-thumb {
+    background-color: #d8d7d7;
+    border-radius: 2px; }
+  @media only screen and (max-width: 1024px) {
+    .storesListCol {
+      position: unset;
+      width: 100% !important;
+      margin: 30px 0 0; } }
+
+.addressList {
+  padding: 0; }
+
+.storesList {
+  display: flex;
+  flex-direction: column;
+  padding: 30px 20px 30px 30px;
+  width: 100%; }
+  @media only screen and (max-width: 1024px) {
+    .storesList {
+      padding: 0; } }
+
+.storesMapCol {
+  width: 100% !important; }
+
+@media only screen and (max-width: 1024px) {
+  .listingMapContainer {
+    height: 330px !important; } }
+
+.addressListItem {
+  margin-bottom: 20px;
+  border: 1px solid #f1f1f1;
+  padding: 20px;
+  width: 100%;
+  color: #000; }
+  .addressListItem:hover {
+    background-color: #fff;
+    cursor: initial; }
+
+.addressStoreName {
+  font-family: var(--font-global);
+  font-weight: bold;
+  font-size: 16px;
+  text-transform: uppercase; }
+
+.addressStoreAddress {
+  display: block;
+  max-width: 290px;
+  margin: 8px 0;
+  font-size: 12px;
+  font-family: var(--font-global); }
+
+.addressListLink {
+  font-family: var(--font-global);
+  font-size: 12px;
+  letter-spacing: 0.04em;
+  text-decoration-line: underline;
+  color: #84754e;
+  position: relative;
+  top: -20px; }

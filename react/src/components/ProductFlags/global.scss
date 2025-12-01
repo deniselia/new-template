@@ -1,0 +1,35 @@
+.product-flags {
+  position: absolute;
+  z-index: 1;
+  top: 20px;
+  left: 20px;
+
+  span.tag-blackfriday {
+    display: flex;
+    align-items: center;
+    padding: 5px;
+    background: #000000;
+    text-transform: uppercase;
+    color: #fff;
+    font-family: "Gotham Black";
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 900;
+    line-height: 11px;
+    letter-spacing: 0em;
+    text-align: center;
+
+  }
+
+  &.blackFriday + .vtex-product-summary-2-x-imageContainer .vtex-store-components-3-x-discountContainer {
+    .vtex-store-components-3-x-discountInsideContainer {
+      left: 120px;
+      top: 12px;
+
+      @media (max-width: 768px) {
+        left: 20px;
+        top: 40px;
+      }
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "react-shelf#best-sellers-shelf": {
+    "props": {
+      "VtexShelf": "list-context.product-list#best-sellers-shelf",
+      "className": "shelf-default",
+      "title": "Mais vendidos"
+    }
+  },
+
+  "list-context.product-list#best-sellers-shelf": {
+    "blocks": ["product-summary.shelf#default"],
+    "children": ["slider-layout#default"]
+  }
+}

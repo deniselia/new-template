@@ -1,0 +1,9 @@
+interface BannerTop {
+  url: string,
+  mobileUrl: string,
+  alt: string,
+}
+
+export interface BannerTopProps {
+  bannerTop: BannerTop
+}

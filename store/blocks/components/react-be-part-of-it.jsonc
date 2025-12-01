@@ -1,0 +1,12 @@
+{
+  "react-be-part-of-it": {
+    "props": {
+      "banner": {
+        "img": "assets/images/banner-be-part-of-it.png"
+      },
+      "title": "faça parte dessa \n história de sucesso!",
+      "description": "A Mahogany é uma marca brasileira de cosméticos com mais de 30 anos de história, mais de 200 lojas e milhares de revendedores em todo o Brasil. Seja um consultor e nos ajude a brilhar ainda mais! Confira os benefícios de ser Mahogany.",
+      "link": "/testing"
+    }
+  }
+}

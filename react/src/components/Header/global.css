@@ -1,0 +1,581 @@
+@import url("./search.css");
+@import url("./login.css");
+@import url("./minicart.css");
+:global(.react-header) {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  z-index: 10; }
+  :global(.react-header) :global(div.preHeader) {
+    height: 36px;
+    background: black;
+    padding: 0 60px;
+    font-size: 14px;
+    color: white;
+    width: 100%;
+    font-family: var(--font-global);
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 20px;
+    letter-spacing: 0.1em;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center; }
+    :global(.react-header) :global(div.preHeader) a {
+      font-family: var(--font-global);
+      font-size: 14px;
+      font-style: normal;
+      font-weight: 400;
+      line-height: 17px;
+      letter-spacing: 0em;
+      text-decoration: none;
+      color: white;
+      cursor: pointer;
+      text-align: center;
+      text-transform: uppercase; }
+      @media (max-width: 1024px) {
+        :global(.react-header) :global(div.preHeader) a {
+          font-size: 12px; } }
+      :global(.react-header) :global(div.preHeader) a:hover {
+        text-decoration: underline; }
+    :global(.react-header) :global(div.preHeader) :global(.preHeader-left),
+    :global(.react-header) :global(div.preHeader) :global(.preHeader-right) {
+      display: flex;
+      justify-content: space-between;
+      align-items: center; }
+      :global(.react-header) :global(div.preHeader) :global(.preHeader-left) a,
+      :global(.react-header) :global(div.preHeader) :global(.preHeader-right) a {
+        display: flex;
+        justify-content: space-between;
+        align-items: center; }
+      :global(.react-header) :global(div.preHeader) :global(.preHeader-left) svg,
+      :global(.react-header) :global(div.preHeader) :global(.preHeader-right) svg {
+        margin-left: 10px; }
+      :global(.react-header) :global(div.preHeader) :global(.preHeader-left) div,
+      :global(.react-header) :global(div.preHeader) :global(.preHeader-right) div {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 0 5px; }
+        :global(.react-header) :global(div.preHeader) :global(.preHeader-left) div svg,
+        :global(.react-header) :global(div.preHeader) :global(.preHeader-right) div svg {
+          margin-left: 10px; }
+  :global(.react-header) :global(.middleContainer) {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    padding: 20px 15px;
+    height: 100px;
+    position: relative;
+    justify-content: center;
+    box-sizing: border-box;
+    background-color: transparent; }
+    @media (min-width: 1024px) {
+      :global(.react-header) :global(.middleContainer) {
+        height: initial;
+        padding: 30px;
+        padding-bottom: 0px; } }
+    @media (min-width: 1024px) {
+      :global(.react-header) :global(.middleContainer) :global(.searchContainer) :global(.vtex-store-components-3-x-searchBarInnerContainer--opened) :global(.vtex-store-components-3-x-portalContainer)::before {
+        content: "";
+        position: absolute;
+        width: 20px;
+        height: 20px;
+        background-color: white;
+        top: -10px;
+        left: 190px;
+        transform: rotate(45deg); } }
+    :global(.react-header) :global(.middleContainer) :global(.searchContainer) :global(.vtex-store-components-3-x-portalContainer) :global(.vtex-store-components-3-x-portalWrapper) :global(.vtex-search-2-x-itemList
+vtex-search-2-x-itemList--suggestion) {
+      max-width: 330px; }
+    :global(.react-header) :global(.middleContainer) :global(.searchContainer) :global(.vtex-input-prefix__group) {
+      border: 0;
+      border-bottom: 1px solid white;
+      background: transparent;
+      border-radius: 0;
+      display: flex; }
+      :global(.react-header) :global(.middleContainer) :global(.searchContainer) :global(.vtex-input-prefix__group) span {
+        background-color: transparent; }
+      :global(.react-header) :global(.middleContainer) :global(.searchContainer) :global(.vtex-input-prefix__group) :global(.vtex-input__suffix) {
+        padding: 0; }
+      :global(.react-header) :global(.middleContainer) :global(.searchContainer) :global(.vtex-input-prefix__group) input {
+        background: transparent;
+        font-family: var(--font-global);
+        color: white;
+        font-size: 14px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 20px;
+        letter-spacing: 0.1em;
+        text-align: left;
+        min-width: 200px;
+        width: 100%; }
+        @media (min-width: 1024px) {
+          :global(.react-header) :global(.middleContainer) :global(.searchContainer) :global(.vtex-input-prefix__group) input {
+            max-width: 330px; } }
+      :global(.react-header) :global(.middleContainer) :global(.searchContainer) :global(.vtex-input-prefix__group) input::placeholder {
+        color: white; }
+      :global(.react-header) :global(.middleContainer) :global(.searchContainer) :global(.vtex-input-prefix__group) :global(.vtex-button__label) {
+        padding: 0; }
+      :global(.react-header) :global(.middleContainer) :global(.searchContainer) :global(.vtex-input-prefix__group) :global(.vtex-store-components-3-x-searchBarIcon--search),
+      :global(.react-header) :global(.middleContainer) :global(.searchContainer) :global(.vtex-input-prefix__group) :global(.vtex-store-components-3-x-searchBarIcon--clear) {
+        background-color: transparent;
+        padding-right: 5px; }
+        :global(.react-header) :global(.middleContainer) :global(.searchContainer) :global(.vtex-input-prefix__group) :global(.vtex-store-components-3-x-searchBarIcon--search) svg,
+        :global(.react-header) :global(.middleContainer) :global(.searchContainer) :global(.vtex-input-prefix__group) :global(.vtex-store-components-3-x-searchBarIcon--clear) svg {
+          display: none;
+          color: #000; }
+        :global(.react-header) :global(.middleContainer) :global(.searchContainer) :global(.vtex-input-prefix__group) :global(.vtex-store-components-3-x-searchBarIcon--search)::before,
+        :global(.react-header) :global(.middleContainer) :global(.searchContainer) :global(.vtex-input-prefix__group) :global(.vtex-store-components-3-x-searchBarIcon--clear)::before {
+          content: "";
+          background-image: url(/arquivos/search-lupa.png);
+          background-color: transparent;
+          width: 20px;
+          height: 20px; }
+        @media (max-width: 1024px) {
+          :global(.react-header) :global(.middleContainer) :global(.searchContainer) :global(.vtex-input-prefix__group) :global(.vtex-store-components-3-x-searchBarIcon--search),
+          :global(.react-header) :global(.middleContainer) :global(.searchContainer) :global(.vtex-input-prefix__group) :global(.vtex-store-components-3-x-searchBarIcon--clear) {
+            padding-right: 15px;
+            background-color: transparent; }
+            :global(.react-header) :global(.middleContainer) :global(.searchContainer) :global(.vtex-input-prefix__group) :global(.vtex-store-components-3-x-searchBarIcon--search)::before,
+            :global(.react-header) :global(.middleContainer) :global(.searchContainer) :global(.vtex-input-prefix__group) :global(.vtex-store-components-3-x-searchBarIcon--clear)::before {
+              background-color: transparent; } }
+    :global(.react-header) :global(.middleContainer) :global(.searchContainer) :global(.searchMobile) {
+      display: none;
+      background: transparent;
+      border: 0;
+      padding: 0; }
+      :global(.react-header) :global(.middleContainer) :global(.searchContainer) :global(.searchMobile) img {
+        width: 100%;
+        height: 100%;
+        max-width: 20px;
+        height: 20px;
+        min-width: 20px; }
+      :global(.react-header) :global(.middleContainer) :global(.searchContainer) :global(.searchMobile) :global(.vtex-store-components-3-x-portalContainer) {
+        left: auto !important; }
+    :global(.react-header) :global(.middleContainer) :global(.logo) {
+      min-width: 230px;
+      margin: 0 auto; }
+      @media (max-width: 1440px) and (min-width: 768px) {
+        :global(.react-header) :global(.middleContainer) :global(.logo) {
+          min-width: 200px;
+          max-width: 200px; }
+          :global(.react-header) :global(.middleContainer) :global(.logo) img {
+            width: 100%; } }
+      @media (max-width: 768px) {
+        :global(.react-header) :global(.middleContainer) :global(.logo) {
+          max-width: 150px; }
+          :global(.react-header) :global(.middleContainer) :global(.logo) img {
+            width: 100%; } }
+    :global(.react-header) :global(.middleContainer) :global(.vtex-store-components-3-x-logoContainer) {
+      padding: 0;
+      display: flex;
+      max-width: 100%; }
+    :global(.react-header) :global(.middleContainer) :global(.vtexitens) {
+      display: flex;
+      align-items: center;
+      justify-content: flex-end; }
+    :global(.react-header) :global(.middleContainer) :global(.menu_and_search) {
+      display: flex;
+      align-items: center; }
+      :global(.react-header) :global(.middleContainer) :global(.menu_and_search) :global(.menu_mobile) {
+        display: flex;
+        width: 35px; }
+        :global(.react-header) :global(.middleContainer) :global(.menu_and_search) :global(.menu_mobile) :global(.vtex-store-drawer-0-x-openIconContainer) {
+          padding: 0;
+          background: url("/arquivos/menu.png") no-repeat center;
+          width: 20px;
+          height: 20px; }
+          :global(.react-header) :global(.middleContainer) :global(.menu_and_search) :global(.menu_mobile) :global(.vtex-store-drawer-0-x-openIconContainer) svg {
+            display: none; }
+      :global(.react-header) :global(.middleContainer) :global(.menu_and_search) :global(.searchMobile) {
+        display: flex;
+        border: 0;
+        background-color: transparent; }
+    :global(.react-header) :global(.middleContainer) :global(.right-content) {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 20px; }
+      :global(.react-header) :global(.middleContainer) :global(.right-content) :global(.whatsappContainer) {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: max-content; }
+      :global(.react-header) :global(.middleContainer) :global(.right-content) :global(.more-itens-container) {
+        display: none;
+        align-items: center;
+        justify-content: center;
+        gap: 30px;
+        width: max-content; }
+        @media (min-width: 1024px) {
+          :global(.react-header) :global(.middleContainer) :global(.right-content) :global(.more-itens-container) {
+            display: flex; } }
+        :global(.react-header) :global(.middleContainer) :global(.right-content) :global(.more-itens-container) a {
+          display: flex;
+          align-items: center;
+          justify-content: center; }
+      :global(.react-header) :global(.middleContainer) :global(.right-content) :global(.loginButtonContainer) {
+        width: 19.5px;
+        margin: 0 14px;
+        height: 30px;
+        background-size: contain;
+        background: url(/arquivos/login-icon.png) no-repeat center !important;
+        display: none; }
+        @media (min-width: 1024px) {
+          :global(.react-header) :global(.middleContainer) :global(.right-content) :global(.loginButtonContainer) {
+            display: flex; } }
+        :global(.react-header) :global(.middleContainer) :global(.right-content) :global(.loginButtonContainer) :global(.vtex-button) {
+          background: transparent;
+          width: 30px;
+          height: 20px;
+          padding: 0 5px;
+          border: 0; }
+          :global(.react-header) :global(.middleContainer) :global(.right-content) :global(.loginButtonContainer) :global(.vtex-button):hover {
+            background: transparent; }
+          :global(.react-header) :global(.middleContainer) :global(.right-content) :global(.loginButtonContainer) :global(.vtex-button) span {
+            display: none; }
+        :global(.react-header) :global(.middleContainer) :global(.right-content) :global(.loginButtonContainer) :global(.vtex-button__label) {
+          padding: 0; }
+        @media (max-width: 767px) {
+          :global(.react-header) :global(.middleContainer) :global(.right-content) :global(.loginButtonContainer) {
+            margin-right: 0px; } }
+      :global(.react-header) :global(.middleContainer) :global(.right-content) :global(.minicartContainer) :global(.vtex-minicart-2-x-openIconContainer) {
+        padding: 0; }
+      :global(.react-header) :global(.middleContainer) :global(.right-content) :global(.minicartContainer) :global(.vtex-button:hover) {
+        background-color: transparent; }
+      :global(.react-header) :global(.middleContainer) :global(.right-content) :global(.minicartContainer) :global(.vtex-button__label) {
+        padding: 0; }
+      :global(.react-header) :global(.middleContainer) :global(.right-content) :global(.minicartContainer) :global(.vtex-minicart-2-x-minicartQuantityBadge) {
+        background-color: black; }
+      :global(.react-header) :global(.middleContainer) :global(.right-content) :global(.minicartContainer) :global(.vtex-minicart-2-x-minicartIconContainer) {
+        width: 20px;
+        height: 30px;
+        background: url(/arquivos/cart-icon.png) no-repeat center; }
+        :global(.react-header) :global(.middleContainer) :global(.right-content) :global(.minicartContainer) :global(.vtex-minicart-2-x-minicartIconContainer) img {
+          display: none; }
+  :global(.react-header) :global(div.middleContainer.isFixed) {
+    background-color: white;
+    padding: 20px 15px;
+    height: 65px;
+    z-index: 4; }
+    @media (min-width: 1024px) {
+      :global(.react-header) :global(div.middleContainer.isFixed) {
+        padding: 40px 50px;
+        height: max-content; } }
+    @media (min-width: 1440px) {
+      :global(.react-header) :global(div.middleContainer.isFixed) {
+        border-bottom: 1px solid #f1f1f1; } }
+    @media (min-width: 1024px) {
+      :global(.react-header) :global(div.middleContainer.isFixed) :global(.logo) {
+        order: 0;
+        margin: 0;
+        margin-right: auto; } }
+    :global(.react-header) :global(div.middleContainer.isFixed) :global(.searchContainer) {
+      order: 2; }
+      :global(.react-header) :global(div.middleContainer.isFixed) :global(.searchContainer) :global(.vtex-input-prefix__group) {
+        border-bottom: 1px solid black; }
+        :global(.react-header) :global(div.middleContainer.isFixed) :global(.searchContainer) :global(.vtex-input-prefix__group) input {
+          color: black; }
+        :global(.react-header) :global(div.middleContainer.isFixed) :global(.searchContainer) :global(.vtex-input-prefix__group) input::placeholder {
+          color: black; }
+      :global(.react-header) :global(div.middleContainer.isFixed) :global(.searchContainer) :global(.vtex-store-components-3-x-searchBarIcon--search),
+      :global(.react-header) :global(div.middleContainer.isFixed) :global(.searchContainer) :global(.vtex-store-components-3-x-searchBarIcon--clear) {
+        background-color: transparent;
+        padding-right: 5px; }
+        :global(.react-header) :global(div.middleContainer.isFixed) :global(.searchContainer) :global(.vtex-store-components-3-x-searchBarIcon--search) svg,
+        :global(.react-header) :global(div.middleContainer.isFixed) :global(.searchContainer) :global(.vtex-store-components-3-x-searchBarIcon--clear) svg {
+          display: none;
+          color: #000; }
+        :global(.react-header) :global(div.middleContainer.isFixed) :global(.searchContainer) :global(.vtex-store-components-3-x-searchBarIcon--search)::before,
+        :global(.react-header) :global(div.middleContainer.isFixed) :global(.searchContainer) :global(.vtex-store-components-3-x-searchBarIcon--clear)::before {
+          content: "";
+          background-image: url(/arquivos/black-search.png);
+          background-color: transparent;
+          width: 20px;
+          height: 20px; }
+        @media (max-width: 1024px) {
+          :global(.react-header) :global(div.middleContainer.isFixed) :global(.searchContainer) :global(.vtex-store-components-3-x-searchBarIcon--search),
+          :global(.react-header) :global(div.middleContainer.isFixed) :global(.searchContainer) :global(.vtex-store-components-3-x-searchBarIcon--clear) {
+            padding-right: 15px;
+            background-color: transparent; }
+            :global(.react-header) :global(div.middleContainer.isFixed) :global(.searchContainer) :global(.vtex-store-components-3-x-searchBarIcon--search)::before,
+            :global(.react-header) :global(div.middleContainer.isFixed) :global(.searchContainer) :global(.vtex-store-components-3-x-searchBarIcon--clear)::before {
+              background-color: transparent; } }
+      @media (min-width: 1024px) {
+        :global(.react-header) :global(div.middleContainer.isFixed) :global(.searchContainer) :global(.vtex-store-components-3-x-portalContainer) {
+          left: auto !important;
+          right: 0;
+          top: 70px !important; } }
+      @media (min-width: 1440px) {
+        :global(.react-header) :global(div.middleContainer.isFixed) :global(.searchContainer) :global(.vtex-store-components-3-x-portalContainer) {
+          top: 80px !important; } }
+    :global(.react-header) :global(div.middleContainer.isFixed) :global(.right-content) {
+      order: 3; }
+      @media (min-width: 1024px) {
+        :global(.react-header) :global(div.middleContainer.isFixed) :global(.right-content) {
+          gap: 30px;
+          margin-left: 40px; } }
+      :global(.react-header) :global(div.middleContainer.isFixed) :global(.right-content) :global(.loginButtonContainer) {
+        width: 19.5px;
+        margin: 0 14px;
+        height: 30px;
+        background-size: contain !important;
+        background: url(/arquivos/login-icon-black.png) no-repeat center !important; }
+      :global(.react-header) :global(div.middleContainer.isFixed) :global(.right-content) :global(.minicartContainer) :global(.vtex-minicart-2-x-minicartIconContainer) {
+        background: url(/arquivos/cart-icon-black.png) no-repeat center; }
+    :global(.react-header) :global(div.middleContainer.isFixed) :global(.menu_and_search) :global(.menu_mobile) :global(.vtex-store-drawer-0-x-openIconContainer) {
+      padding: 0;
+      background: url("/arquivos/black-menu.png") no-repeat center;
+      width: 20px;
+      height: 20px; }
+      :global(.react-header) :global(div.middleContainer.isFixed) :global(.menu_and_search) :global(.menu_mobile) :global(.vtex-store-drawer-0-x-openIconContainer) svg {
+        display: none; }
+  :global(.react-header) :global(.menu_desktop) {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    background-color: transparent;
+    z-index: 0; }
+    @media (min-width: 1024px) {
+      :global(.react-header) :global(.menu_desktop) {
+        padding: 10px 0; } }
+    @media (min-width: 1440px) {
+      :global(.react-header) :global(.menu_desktop) {
+        border: 0; } }
+    :global(.react-header) :global(.menu_desktop) > nav span {
+      font-size: 14px;
+      font-weight: 400; }
+    :global(.react-header) :global(.menu_desktop) :global(.vtex-menu-2-x-submenuContainer) {
+      position: initial;
+      padding: 0; }
+      :global(.react-header) :global(.menu_desktop) :global(.vtex-menu-2-x-submenuContainer) :global(.vtex-menu-2-x-submenuWrapper) {
+        width: 100%;
+        padding: 0;
+        right: 0; }
+  :global(.react-header) :global(.menu_desktop.is-fixed) {
+    background-color: white; }
+    @media (min-width: 1440px) {
+      :global(.react-header) :global(.menu_desktop.is-fixed) {
+        position: initial;
+        padding: 0; } }
+    :global(.react-header) :global(.menu_desktop.is-fixed) :global(.navbar-tennisbar) :global(.navbar-nav) li a {
+      color: black; }
+      :global(.react-header) :global(.menu_desktop.is-fixed) :global(.navbar-tennisbar) :global(.navbar-nav) li a > a {
+        color: black; }
+  :global(.react-header) :global(.menu_mobile) {
+    display: none; }
+
+:global(.react-header.specialPage) {
+  position: fixed; }
+
+:global(.react-header.notSpecialPage) {
+  background-color: white;
+  border-bottom: 1px solid #f1f1f1; }
+  :global(.react-header.notSpecialPage) :global(.middleContainer) :global(.searchContainer) {
+    border: 0; }
+    :global(.react-header.notSpecialPage) :global(.middleContainer) :global(.searchContainer) :global(.vtex-input-prefix__group) {
+      border-bottom: 1px solid black; }
+      :global(.react-header.notSpecialPage) :global(.middleContainer) :global(.searchContainer) :global(.vtex-input-prefix__group) input {
+        color: black; }
+      :global(.react-header.notSpecialPage) :global(.middleContainer) :global(.searchContainer) :global(.vtex-input-prefix__group) input::placeholder {
+        color: black; }
+      :global(.react-header.notSpecialPage) :global(.middleContainer) :global(.searchContainer) :global(.vtex-input-prefix__group) :global(.vtex-store-components-3-x-searchBarIcon--search) svg,
+      :global(.react-header.notSpecialPage) :global(.middleContainer) :global(.searchContainer) :global(.vtex-input-prefix__group) :global(.vtex-store-components-3-x-searchBarIcon--clear) svg {
+        display: none;
+        color: #000; }
+      :global(.react-header.notSpecialPage) :global(.middleContainer) :global(.searchContainer) :global(.vtex-input-prefix__group) :global(.vtex-store-components-3-x-searchBarIcon--search)::before,
+      :global(.react-header.notSpecialPage) :global(.middleContainer) :global(.searchContainer) :global(.vtex-input-prefix__group) :global(.vtex-store-components-3-x-searchBarIcon--clear)::before {
+        content: "";
+        background-image: url(/arquivos/black-search.png);
+        background-color: transparent;
+        width: 20px;
+        height: 20px; }
+      @media (max-width: 1024px) {
+        :global(.react-header.notSpecialPage) :global(.middleContainer) :global(.searchContainer) :global(.vtex-input-prefix__group) :global(.vtex-store-components-3-x-searchBarIcon--search),
+        :global(.react-header.notSpecialPage) :global(.middleContainer) :global(.searchContainer) :global(.vtex-input-prefix__group) :global(.vtex-store-components-3-x-searchBarIcon--clear) {
+          padding-right: 15px;
+          background-color: transparent; }
+          :global(.react-header.notSpecialPage) :global(.middleContainer) :global(.searchContainer) :global(.vtex-input-prefix__group) :global(.vtex-store-components-3-x-searchBarIcon--search)::before,
+          :global(.react-header.notSpecialPage) :global(.middleContainer) :global(.searchContainer) :global(.vtex-input-prefix__group) :global(.vtex-store-components-3-x-searchBarIcon--clear)::before {
+            background-color: transparent; } }
+  :global(.react-header.notSpecialPage) :global(.middleContainer) :global(.right-content) :global(.loginButtonContainer) {
+    background: url(/arquivos/login-icon-black.png) no-repeat center !important; }
+  :global(.react-header.notSpecialPage) :global(.middleContainer) :global(.right-content) :global(.minicartContainer) :global(.vtex-minicart-2-x-minicartIconContainer) {
+    background: url(/arquivos/cart-icon-black.png) no-repeat center !important; }
+  :global(.react-header.notSpecialPage) :global(.middleContainer) :global(.menu_and_search) :global(.menu_mobile) :global(.vtex-store-drawer-0-x-openIconContainer) {
+    padding: 0;
+    background: url("/arquivos/black-menu.png") no-repeat center;
+    width: 20px;
+    height: 20px; }
+    :global(.react-header.notSpecialPage) :global(.middleContainer) :global(.menu_and_search) :global(.menu_mobile) :global(.vtex-store-drawer-0-x-openIconContainer) svg {
+      display: none; }
+  :global(.react-header.notSpecialPage) :global(.middleContainer) :global(.menu_and_search) :global(.menu_mobile) :global(.vtex-store-components-3-x-searchBarIcon--search),
+  :global(.react-header.notSpecialPage) :global(.middleContainer) :global(.menu_and_search) :global(.menu_mobile) :global(.vtex-store-components-3-x-searchBarIcon--clear) {
+    background-color: transparent;
+    padding-right: 5px; }
+    :global(.react-header.notSpecialPage) :global(.middleContainer) :global(.menu_and_search) :global(.menu_mobile) :global(.vtex-store-components-3-x-searchBarIcon--search) svg,
+    :global(.react-header.notSpecialPage) :global(.middleContainer) :global(.menu_and_search) :global(.menu_mobile) :global(.vtex-store-components-3-x-searchBarIcon--clear) svg {
+      display: none;
+      color: #000; }
+    :global(.react-header.notSpecialPage) :global(.middleContainer) :global(.menu_and_search) :global(.menu_mobile) :global(.vtex-store-components-3-x-searchBarIcon--search)::before,
+    :global(.react-header.notSpecialPage) :global(.middleContainer) :global(.menu_and_search) :global(.menu_mobile) :global(.vtex-store-components-3-x-searchBarIcon--clear)::before {
+      content: "";
+      background-image: url(/arquivos/black-search.png);
+      background-color: transparent;
+      width: 20px;
+      height: 20px; }
+    @media (max-width: 1024px) {
+      :global(.react-header.notSpecialPage) :global(.middleContainer) :global(.menu_and_search) :global(.menu_mobile) :global(.vtex-store-components-3-x-searchBarIcon--search),
+      :global(.react-header.notSpecialPage) :global(.middleContainer) :global(.menu_and_search) :global(.menu_mobile) :global(.vtex-store-components-3-x-searchBarIcon--clear) {
+        padding-right: 15px;
+        background-color: transparent; }
+        :global(.react-header.notSpecialPage) :global(.middleContainer) :global(.menu_and_search) :global(.menu_mobile) :global(.vtex-store-components-3-x-searchBarIcon--search)::before,
+        :global(.react-header.notSpecialPage) :global(.middleContainer) :global(.menu_and_search) :global(.menu_mobile) :global(.vtex-store-components-3-x-searchBarIcon--clear)::before {
+          background-color: transparent; } }
+  @media (min-width: 1024px) {
+    :global(.react-header.notSpecialPage) :global(.middleContainer) :global(.menu_and_search) :global(.menu_mobile) :global(.vtex-store-components-3-x-portalContainer) {
+      left: auto !important;
+      right: 0;
+      top: 70px !important; } }
+  @media (min-width: 1440px) {
+    :global(.react-header.notSpecialPage) :global(.middleContainer) :global(.menu_and_search) :global(.menu_mobile) :global(.vtex-store-components-3-x-portalContainer) {
+      top: 80px !important; } }
+  :global(.react-header.notSpecialPage) :global(.middleContainer) :global(.menu_and_search) :global(.searchMobile) {
+    width: 20px;
+    height: 30px;
+    background: url(/arquivos/black-search.png) no-repeat center; }
+    :global(.react-header.notSpecialPage) :global(.middleContainer) :global(.menu_and_search) :global(.searchMobile) img {
+      display: none; }
+  :global(.react-header.notSpecialPage) :global(.menu_desktop) nav ul li a {
+    color: black; }
+
+:global(.react-header.is-fixed) {
+  position: fixed; }
+  @media (min-width: 1024px) {
+    :global(.react-header.is-fixed) {
+      position: relative; } }
+  :global(.react-header.is-fixed):hover :global(.vtex-input-prefix__group) input {
+    color: black; }
+  :global(.react-header.is-fixed):hover :global(.vtex-input-prefix__group) input::placeholder {
+    color: black; }
+  :global(.react-header.is-fixed) :global(div.preHeader) {
+    display: none; }
+  :global(.react-header.is-fixed) :global(.menu_desktop) {
+    padding: 10px 0; }
+    @media (min-width: 1440px) {
+      :global(.react-header.is-fixed) :global(.menu_desktop) {
+        padding: 0; } }
+    @media (min-width: 1440px) {
+      :global(.react-header.is-fixed) :global(.menu_desktop) :global(.react-tennisbar-menu) {
+        top: 100px; } }
+
+@media (min-width: 1024px) {
+  :global(.react-header.focused) {
+    background-color: white; }
+    :global(.react-header.focused) :global(.middleContainer) :global(.searchContainer) :global(.vtex-input-prefix__group) {
+      border-bottom: 1px solid black; }
+      :global(.react-header.focused) :global(.middleContainer) :global(.searchContainer) :global(.vtex-input-prefix__group) input {
+        color: black; }
+      :global(.react-header.focused) :global(.middleContainer) :global(.searchContainer) :global(.vtex-input-prefix__group) input::placeholder {
+        color: black; }
+      :global(.react-header.focused) :global(.middleContainer) :global(.searchContainer) :global(.vtex-input-prefix__group) :global(.vtex-store-components-3-x-searchBarIcon--search) svg,
+      :global(.react-header.focused) :global(.middleContainer) :global(.searchContainer) :global(.vtex-input-prefix__group) :global(.vtex-store-components-3-x-searchBarIcon--clear) svg {
+        display: none;
+        color: #000; }
+      :global(.react-header.focused) :global(.middleContainer) :global(.searchContainer) :global(.vtex-input-prefix__group) :global(.vtex-store-components-3-x-searchBarIcon--search)::before,
+      :global(.react-header.focused) :global(.middleContainer) :global(.searchContainer) :global(.vtex-input-prefix__group) :global(.vtex-store-components-3-x-searchBarIcon--clear)::before {
+        content: "";
+        background-image: url(/arquivos/black-search.png);
+        background-color: transparent;
+        width: 20px;
+        height: 20px; } }
+    @media (min-width: 1024px) and (max-width: 1024px) {
+      :global(.react-header.focused) :global(.middleContainer) :global(.searchContainer) :global(.vtex-input-prefix__group) :global(.vtex-store-components-3-x-searchBarIcon--search),
+      :global(.react-header.focused) :global(.middleContainer) :global(.searchContainer) :global(.vtex-input-prefix__group) :global(.vtex-store-components-3-x-searchBarIcon--clear) {
+        padding-right: 15px;
+        background-color: transparent; }
+        :global(.react-header.focused) :global(.middleContainer) :global(.searchContainer) :global(.vtex-input-prefix__group) :global(.vtex-store-components-3-x-searchBarIcon--search)::before,
+        :global(.react-header.focused) :global(.middleContainer) :global(.searchContainer) :global(.vtex-input-prefix__group) :global(.vtex-store-components-3-x-searchBarIcon--clear)::before {
+          background-color: transparent; } }
+
+@media (min-width: 1024px) {
+    :global(.react-header.focused) :global(.middleContainer) :global(.right-content) :global(.loginButtonContainer) {
+      background: url(/arquivos/login-icon-black.png) no-repeat center !important; }
+    :global(.react-header.focused) :global(.middleContainer) :global(.right-content) :global(.minicartContainer) :global(.vtex-minicart-2-x-minicartIconContainer) {
+      background: url(/arquivos/cart-icon-black.png) no-repeat center !important; }
+    :global(.react-header.focused) :global(.menu_desktop) nav ul li a {
+      color: black; } }
+
+@media (max-width: 1024px) {
+  :global(.react-header) :global(.menu_desktop) {
+    display: none; }
+  :global(.react-header) :global(.middleContainer) {
+    height: 60px; }
+    :global(.react-header) :global(.middleContainer):hover :global(.vtex-store-drawer-0-x-openIconContainer) {
+      padding: 0;
+      background: url("/arquivos/menu-black.png") no-repeat center;
+      width: 20px;
+      height: 20px; }
+      :global(.react-header) :global(.middleContainer):hover :global(.vtex-store-drawer-0-x-openIconContainer) svg {
+        display: none; }
+    :global(.react-header) :global(.middleContainer) :global(.links) {
+      display: none; }
+    :global(.react-header) :global(.middleContainer) :global(.logo) {
+      min-width: 230px;
+      justify-content: center;
+      display: flex; }
+    :global(.react-header) :global(.middleContainer) :global(.searchContainer) {
+      position: absolute;
+      display: none;
+      opacity: 0;
+      top: 45px;
+      width: 100%;
+      left: 0;
+      padding: 0;
+      z-index: 2;
+      transition: opacity 0.2s ease; }
+      :global(.react-header) :global(.middleContainer) :global(.searchContainer) :global(.vtex-store-components-3-x-searchBarContainer) {
+        max-width: 100%; }
+      :global(.react-header) :global(.middleContainer) :global(.searchContainer) :global(.vtex-store-components-3-x-searchBarContainer) {
+        padding: 0; }
+      :global(.react-header) :global(.middleContainer) :global(.searchContainer) :global(.vtex-input-prefix__group) {
+        background: #fff;
+        flex-direction: row; }
+        :global(.react-header) :global(.middleContainer) :global(.searchContainer) :global(.vtex-input-prefix__group) input,
+        :global(.react-header) :global(.middleContainer) :global(.searchContainer) :global(.vtex-input-prefix__group) :global(.vtex-store-components-3-x-searchBarIcon) {
+          background: #fff;
+          font-size: 12px; }
+        :global(.react-header) :global(.middleContainer) :global(.searchContainer) :global(.vtex-input-prefix__group) input {
+          padding: 15px; }
+    :global(.react-header) :global(.middleContainer) :global(.searchContainer--opened) {
+      display: block;
+      opacity: 1; }
+    :global(.react-header) :global(.middleContainer) :global(.vtexitens) {
+      width: 20%;
+      gap: 20px; }
+      :global(.react-header) :global(.middleContainer) :global(.vtexitens) :global(.whatsapp) {
+        margin: 0; }
+  :global(.vtex-store-drawer-0-x-childrenContainer--menu-mobile) :global(.vtex-menu-2-x-menuContainerNav) :global(.vtex-menu-2-x-menuContainer) {
+    display: flex;
+    flex-direction: column; } }
+
+@media (max-width: 360px) {
+  :global(.react-header) :global(.middleContainer) :global(.menu_and_search) {
+    width: 15%;
+    display: flex; } }
+
+@media (max-width: 420px) {
+  :global(.react-header) :global(.middleContainer) :global(.searchMobile) {
+    margin-left: 10px; }
+  :global(.react-header) :global(.middleContainer) :global(.loginButtonContainer) {
+    margin-right: 0; }
+  :global(.react-header) :global(.middleContainer) :global(.vtexitens) {
+    gap: 5px; } }
+
+@media (max-width: 350px) {
+  :global(.react-header) :global(.middleContainer) :global(.menu_and_search, .vtexitens) {
+    width: 20%; } }

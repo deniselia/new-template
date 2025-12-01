@@ -1,0 +1,109 @@
+{
+  "search-result-layout.desktop": {
+    "children": ["react-search-page"]
+  },
+
+  "search-result-layout.mobile": {
+    "children": ["react-search-page"]
+  },
+
+  "search-result-layout.desktop#category-subcategory": {
+    "children": ["react-search-page#category"]
+  },
+
+  "search-result-layout.mobile#category-subcategory": {
+    "children": ["react-search-page#category"]
+  },
+
+  "react-search-page": {
+    "props": {
+      "SearchBanner": "list-context.image-list#search-banner",
+      "ShelfUnmissableOffers": "react-shelf#best-sellers-shelf",
+      "shelfUnmissableOffersExists": true,
+      "FilterColorWrapper": "react-filter-color-wrapper",
+      "catalogText": "Tudo no seu estilo",
+      "ExtraText": "rich-text#extra-text",
+      "BreadCrumb": "breadcrumb.search#search-page",
+      "ProductList": "search-content#default",
+      "TotalProducts": "total-products.v2",
+      "OrderBy": "order-by.v2",
+      "Filter": "filter-navigator.v3",
+      "SearchMore": "search-fetch-more",
+      "OrderByMobile": "drawer#order-by"
+    }
+  },
+
+  "drawer#order-by": {
+    "props": {
+      "slideDirection": "rightToLeft"
+    },
+    "children": ["order-by.v2", "react-drawer-order-by"],
+    "blocks": ["drawer-trigger#orderBy"]
+  },
+
+  "drawer-trigger#orderBy": {
+    // "blocks": ["drawer-close-button"],
+    "children": ["rich-text#open-drawer"]
+  },
+
+  "rich-text#open-drawer": {
+    "props": {
+      "text": "Ordenar por",
+      "blockClass": "open-drawer-ordenar"
+    }
+  },
+  "rich-text#extra-text": {
+    "props": {
+      "text": "#### Catalog\n lorem. [Ver mais]()"
+    }
+  },
+
+  "react-search-page#category": {
+    "props": {
+      "SearchBanner": null,
+      "BreadCrumb": "breadcrumb.search#search-page",
+      "SearchTitle": "search-title.v2",
+      "ProductList": "search-content#default",
+      "TotalProducts": "total-products.v2",
+      "FilterColorWrapper": "react-filter-color-wrapper",
+      "OrderBy": "order-by.v2",
+      "Filter": "filter-navigator.v3",
+      "SearchMore": "search-fetch-more",
+      "OrderByMobile": "drawer#order-by"
+    }
+  },
+
+  "list-context.image-list#search-banner": {
+    "children": ["slider-layout#search-banner"],
+    "props": {
+      "height": 250,
+      "images": [
+        {
+          "image": "assets/images/search_banner_top.png",
+          "mobileImage": "assets/images/search_banner_top_mobile.png"
+        }
+      ]
+    }
+  },
+
+  "slider-layout#search-banner": {
+    "props": {
+      "itemsPerPage": {
+        "desktop": 1,
+        "tablet": 1,
+        "phone": 1
+      },
+      "infinite": true
+    }
+  },
+
+  "search-content#default": {
+    "blocks": ["gallery#default", "not-found"]
+  },
+
+  "breadcrumb.search#search-page": {
+    "props": {
+      "showOnMobile": true
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "react-imageWithButtonAndTextSlider#home1": {
+    "title": "Banner Slider",
+    "props": {
+      "blockClass": "banner",
+      "images": [
+        {
+          "url": "assets/images/banner-top.png",
+          "mobileUrl": "assets/images/banner-top-mobile.jpeg"
+        },
+        {
+          "url": "assets/images/banner.png",
+          "mobileUrl": "assets/images/banner_mobile.png"
+        }
+      ],
+      "config": {
+        "itemsPerPage": {
+          "desktop": 1,
+          "tablet": 1,
+          "phone": 1
+        },
+        "infinite": true,
+        "showNavigationArrows": "always",
+        "blockClass": "banner"
+      }
+    }
+  }
+}

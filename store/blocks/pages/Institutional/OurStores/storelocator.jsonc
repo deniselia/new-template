@@ -1,0 +1,99 @@
+{
+  "store.custom#store-locator": {
+    "blocks": ["store.storelocator"]
+  },
+
+  "store.storelocator": {
+    "blocks": [
+      "react-institutional-title#our-stores",
+      "responsive-layout.mobile#blocks-custom-mob",
+      "flex-layout.row#container"
+    ]
+  },
+  "react-institutional-title#our-stores": {
+    "props": {
+      "title": "Encontre MAHOGANY"
+    }
+  },
+  "flex-layout.row#container": {
+    "children": ["react-store-list"],
+    "props": {
+      "blockClass": "stores-container"
+    }
+  },
+  "store.storedetail": {
+    "blocks": ["react-institutional-title#our-stores", "store-group"]
+  },
+  "store-group": {
+    "children": ["flex-layout.row#containerStore"],
+    "props": {
+      "title": "{storeName} Store",
+      "instructionsAsPhone": true
+    }
+  },
+  "flex-layout.row#containerStore": {
+    "children": [
+      "flex-layout.row#map",
+      "flex-layout.row#detail",
+      "responsive-layout.mobile#blocks-custom-mob"
+    ],
+    "props": {
+      "blockClass": "detail-container"
+    }
+  },
+  "responsive-layout.mobile#blocks-custom-mob": {
+    "props": {
+      "blockClass": "blocks-custom-mob"
+    }
+  },
+  "flex-layout.row#map": {
+    "children": [
+      "responsive-layout.desktop#store-map",
+      "responsive-layout.mobile#store-map"
+    ],
+    "props": {
+      "colSizing": "auto",
+      "blockClass": "map"
+    }
+  },
+  "flex-layout.row#detail": {
+    "children": [
+      "store-back-link",
+      "store-name",
+      "store-address",
+      "react-store-whatsapp"
+    ],
+    "props": {
+      "colSizing": "auto",
+      "blockClass": "detail-informations"
+    }
+  },
+  "responsive-layout.desktop#store-map": {
+    "children": ["store-map#desktop"]
+  },
+  "responsive-layout.mobile#store-map": {
+    "children": ["store-map#mobile"]
+  },
+  "store-map#desktop": {
+    "props": {
+      "height": "800px",
+      "width": "100%"
+    }
+  },
+  "store-list": {
+    "props": {
+      "zoom": 4
+    }
+  },
+  "store-map#mobile": {
+    "props": {
+      "height": "330px",
+      "width": "100%"
+    }
+  },
+  "store-back-link": {
+    "props": {
+      "label": "Voltar a lista de lojas"
+    }
+  }
+}

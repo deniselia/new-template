@@ -1,0 +1,132 @@
+{
+  "minicart.v2": {
+    "title": "Mini Cart V2",
+    "props": {
+      "MinicartIcon": "image#cart"
+    },
+    "children": ["minicart-base-content"]
+  },
+
+  "image#cart": {
+    "title": "Minicart img",
+    "props": {
+      "src": "assets/images/cart.png",
+      "blockClass": "cart-icon"
+    }
+  },
+
+  "rich-text#minicart-header-title": {
+    "title": "Mini Cart Title",
+    "props": {
+      "text": "Minha Sacola"
+    }
+  },
+
+  "minicart-base-content": {
+    "title": "Carrinho",
+    "blocks": ["minicart-empty-state"],
+    "children": [
+      "flex-layout.row#minicart-header",
+      "minicart-product-list",
+      "flex-layout.row#minicart-footer"
+    ]
+  },
+
+  "flex-layout.row#minicart-header": {
+    "props": {
+      "blockClass": "minicart-header"
+    },
+    "children": ["rich-text#minicart-header-title", "image#cart"]
+  },
+
+  "flex-layout.row#minicart-footer": {
+    "props": {
+      "blockClass": "minicart-footer"
+    },
+    "children": ["flex-layout.col#minicart-footer"]
+  },
+
+  "flex-layout.col#minicart-footer": {
+    "children": [
+      "react-free-delivery",
+      "minicart-summary",
+      "minicart-checkout-button",
+      "link#buy-more"
+    ]
+  },
+
+  "minicart-product-list": {
+    "blocks": ["product-list#minicart"]
+  },
+
+  // "product-list#minicart": {
+  //   "blocks": ["product-list-content-mobile"]
+  // },
+
+  "minicart-summary": {
+    "blocks": ["checkout-summary.compact#minicart"]
+  },
+
+  "checkout-summary.compact#minicart": {
+    "children": ["summary-totalizers#minicart"],
+    "props": {
+      "totalizersToShow": ["Items", "Discounts"]
+    }
+  },
+
+  "summary-totalizers#minicart": {
+    "props": {
+      "showTotal": true,
+      "showDeliveryTotal": false
+    }
+  },
+
+  "minicart-empty-state": {
+    "title": "Carrinho vazio",
+    "children": [
+      "flex-layout.row#minicart-header",
+      "flex-layout.row#empty-state"
+    ]
+  },
+
+  "flex-layout.row#empty-state": {
+    "children": ["flex-layout.col#empty-state"]
+  },
+
+  "flex-layout.col#empty-state": {
+    "children": [
+      "rich-text#minicart-default-empty-state",
+      "link#buy-more-empty"
+    ],
+    "props": {
+      "horizontalAlign": "center",
+      "verticalAlign": "middle",
+      "rowGap": 5
+    }
+  },
+
+  "rich-text#minicart-default-empty-state": {
+    "title": "Texto Minicart",
+    "props": {
+      "text": "Sua sacola de compras está vazia."
+    }
+  },
+
+  "link#buy-more": {
+    "title": "Botão comprar mais produtos",
+    "props": {
+      "href": "#",
+      "label": "Comprar mais produtos",
+      "blockClass": "buyMore"
+    }
+  },
+
+  "link#buy-more-empty": {
+    "title": "Botão Continuar Comprando carrinho vazio",
+    "props": {
+      "href": "#",
+      "label": "Continuar comprando",
+      "blockClass": "buyMore"
+    }
+  }
+}

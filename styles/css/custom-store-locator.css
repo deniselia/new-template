@@ -1,0 +1,185 @@
+:global(.vtex-store-components-3-x-container) {
+  width: 100%;
+  margin: 0 auto; }
+
+:global(.mahogany-mahogany-theme-0-x-containerMap) {
+  height: 860px;
+  padding: 0 50px;
+  margin: 10px auto 80px; }
+  @media only screen and (max-width: 1024px) {
+    :global(.mahogany-mahogany-theme-0-x-containerMap) {
+      width: unset;
+      display: flex;
+      flex-direction: column;
+      height: unset;
+      padding: 0 12px !important;
+      flex-direction: column-reverse; } }
+
+:global(.mahogany-mahogany-theme-0-x-loadAll) {
+  display: none; }
+
+:global(.mahogany-mahogany-theme-0-x-storesListCol) {
+  position: absolute;
+  z-index: 2;
+  margin: 30px;
+  width: 50%; }
+  @media only screen and (max-width: 1024px) {
+    :global(.mahogany-mahogany-theme-0-x-storesListCol) {
+      position: unset;
+      width: 100% !important;
+      margin: 30px 0 0; } }
+
+:global(.mahogany-mahogany-theme-0-x-addressList) {
+  padding: 0;
+  background: #fff;
+  width: 440px;
+  min-height: 260px;
+  max-height: 588px;
+  overflow-y: auto;
+  padding: 30px 20px 30px 30px;
+  margin-top: 70px; }
+  :global(.mahogany-mahogany-theme-0-x-addressList)::-webkit-scrollbar-track {
+    border: none;
+    background-color: #fff;
+    border-radius: 2px; }
+  :global(.mahogany-mahogany-theme-0-x-addressList)::-webkit-scrollbar {
+    width: 4px;
+    background-color: #fff; }
+  :global(.mahogany-mahogany-theme-0-x-addressList)::-webkit-scrollbar-thumb {
+    background-color: #d8d7d7;
+    border-radius: 2px; }
+  @media only screen and (max-width: 1024px) {
+    :global(.mahogany-mahogany-theme-0-x-addressList) {
+      width: 100%;
+      padding: 0;
+      margin-top: 30px; } }
+
+:global(.mahogany-mahogany-theme-0-x-storesList) {
+  width: 100%;
+  overflow: visible; }
+  @media only screen and (max-width: 1024px) {
+    :global(.mahogany-mahogany-theme-0-x-storesList) {
+      padding: 0; } }
+
+:global(.mahogany-mahogany-theme-0-x-filterArea) {
+  display: flex;
+  gap: 20px;
+  margin-left: -30px;
+  align-items: flex-end; }
+  @media only screen and (max-width: 1024px) {
+    :global(.mahogany-mahogany-theme-0-x-filterArea) {
+      margin-left: 0; } }
+  @media only screen and (max-width: 1024px) {
+    :global(.mahogany-mahogany-theme-0-x-filterArea) {
+      flex-direction: column; } }
+  :global(.mahogany-mahogany-theme-0-x-filterArea) :global(.selectTypeFilterArea) {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px; }
+    @media only screen and (max-width: 1024px) {
+      :global(.mahogany-mahogany-theme-0-x-filterArea) :global(.selectTypeFilterArea) {
+        flex-direction: column;
+        width: 100%; } }
+    :global(.mahogany-mahogany-theme-0-x-filterArea) :global(.selectTypeFilterArea) :global(.selectTypeFilterSelect) {
+      display: flex;
+      flex-direction: column; }
+      @media only screen and (max-width: 1024px) {
+        :global(.mahogany-mahogany-theme-0-x-filterArea) :global(.selectTypeFilterArea) :global(.selectTypeFilterSelect) {
+          width: 100%; } }
+      :global(.mahogany-mahogany-theme-0-x-filterArea) :global(.selectTypeFilterArea) :global(.selectTypeFilterSelect) span {
+        display: block;
+        font-family: var(--font-global);
+        margin-bottom: 4px;
+        font-size: 14px;
+        color: #000; }
+      :global(.mahogany-mahogany-theme-0-x-filterArea) :global(.selectTypeFilterArea) :global(.selectTypeFilterSelect) :global(select) {
+        height: 40px;
+        width: 250px;
+        border: 1px solid #d8d8d8;
+        background: #fff;
+        padding: 10px;
+        -webkit-appearance: none;
+        -moz-appearance: none;
+        background: transparent;
+        background-image: url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAwAAAAMCAYAAABWdVznAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAADGSURBVHgBxc1NDsFgEAbgmXIAR3ACpCtbN2DvZ+ovlo7gBqxF9Cshdo6AC7TlBK5gIWnSr99oJU1af7ER73LmmXkBfp4+1avfuB5RaUCU1xRAsdtujD/hCDIGYw88yNju6aAXC2VdL1Vs57h/hSUGpmTfEGJzxnjRpbBFw8tsvhilsdpKliFeu9EMk986Rl0gozsTy8mQKHdF5fgsazF+Org3GU0HmC1EbCEEk6m5spL77OOBZK2SRbUDVmIq0vhtiKo5+FtuK+lQ92hb3FwAAAAASUVORK5CYII=");
+        background-repeat: no-repeat;
+        background-position-x: 95%;
+        background-position-y: 12px; }
+        @media only screen and (max-width: 1024px) {
+          :global(.mahogany-mahogany-theme-0-x-filterArea) :global(.selectTypeFilterArea) :global(.selectTypeFilterSelect) :global(select) {
+            width: 100%; } }
+  :global(.mahogany-mahogany-theme-0-x-filterArea) :global(button) {
+    width: 230px;
+    background: #000;
+    border: none;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    color: #fff;
+    font-family: var(--font-global);
+    font-weight: bold;
+    cursor: pointer; }
+    @media only screen and (max-width: 1024px) {
+      :global(.mahogany-mahogany-theme-0-x-filterArea) :global(button) {
+        width: 100%; } }
+
+:global(.mahogany-mahogany-theme-0-x-storesMapCol) {
+  width: 100% !important;
+  margin-top: 130px; }
+  @media only screen and (max-width: 1024px) {
+    :global(.mahogany-mahogany-theme-0-x-storesMapCol) {
+      margin-top: 30px; } }
+
+@media only screen and (max-width: 1024px) {
+  :global(.mahogany-mahogany-theme-0-x-listingMapContainer) {
+    height: 330px !important; } }
+
+:global(.mahogany-mahogany-theme-0-x-addressListItem) {
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+  margin-bottom: 20px;
+  border: 1px solid #f1f1f1;
+  padding: 20px;
+  width: 100%;
+  color: #000; }
+  :global(.mahogany-mahogany-theme-0-x-addressListItem):hover {
+    background-color: #fff;
+    cursor: initial; }
+
+:global(.mahogany-mahogany-theme-0-x-addressStoreName) {
+  font-family: var(--font-global);
+  font-weight: bold;
+  font-size: 16px;
+  text-transform: uppercase; }
+
+:global(.mahogany-mahogany-theme-0-x-addressStoreAddress) {
+  display: block;
+  max-width: 290px;
+  margin: 8px 0 0;
+  font-size: 12px;
+  font-family: var(--font-global); }
+
+:global(.mahogany-mahogany-theme-0-x-whatsAppWrapper) {
+  font-size: 12px;
+  margin-bottom: 8px;
+  text-align: center; }
+  :global(.mahogany-mahogany-theme-0-x-whatsAppWrapper) span a {
+    text-decoration: none;
+    color: #000;
+    font-family: var(--font-global); }
+
+:global(.mahogany-mahogany-theme-0-x-addressListLink) {
+  font-family: var(--font-global);
+  font-size: 0;
+  letter-spacing: 0.04em;
+  text-decoration-line: underline;
+  color: #84754e;
+  position: relative;
+  top: -20px; }
+  :global(.mahogany-mahogany-theme-0-x-addressListLink)::before {
+    content: "Mais detalhes";
+    font-size: 12px; }

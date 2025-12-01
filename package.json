@@ -1,0 +1,31 @@
+{
+  "name": "mahogany",
+  "version": "0.1.0",
+  "description": "",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "dependencies": {
+    "node-sass": "^6.0.1",
+    "node-sass-chokidar": "^1.5.0",
+    "sass": "^1.36.0",
+    "sass-loader": "^12.1.0",
+    "webpack": "^4.42.1"
+  },
+  "devDependencies": {
+    "prettier": "^2.6.2"
+  },
+  "scripts": {
+    "scss": "node-sass-chokidar ./styles/scss --output ./styles/css -quiet --source-map-root ./global  --watch  --usePolling --polling-interval 500",
+    "react-scss": "node-sass-chokidar ./react/src/ --output ./react/src/ -quiet --source-map-root ./global  --watch  --usePolling --polling-interval 500",
+    "init-sass": "yarn scss & yarn react-scss"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@bitbucket.org/original-io/somela.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "homepage": "https://bitbucket.org/original-io/somela#readme"
+}

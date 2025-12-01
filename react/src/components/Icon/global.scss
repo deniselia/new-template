@@ -1,0 +1,34 @@
+.react-icon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #5A5B61;
+  font-size: 14px;
+  width: 100%;
+  text-decoration: none;
+
+  img {
+    height: 100%;
+    padding-right: 20px;
+  }
+
+  p {
+    display: block;
+    font-family: "Josefin Sans";
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 17px;
+    letter-spacing: 0.04em;
+    text-align: left;
+    text-transform: uppercase;
+    margin: 0;
+    color: #5A5B61;
+  }
+
+  @media (max-width: 1440px) {
+    p {
+      font-size: 12px;
+    }
+  }
+}

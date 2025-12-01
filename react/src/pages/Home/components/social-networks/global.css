@@ -1,0 +1,61 @@
+:global(.social-networks-content) {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  background-color: #FAF6F1;
+  padding: 30px 15px; }
+  :global(.social-networks-content) :global(.inner-content) {
+    display: flex;
+    flex-direction: column; }
+    @media (min-width: 1024px) {
+      :global(.social-networks-content) :global(.inner-content) {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        max-width: 1512px;
+        width: 100%; } }
+    :global(.social-networks-content) :global(.inner-content) h2 {
+      max-width: 180px;
+      text-align: center;
+      margin: 0 auto;
+      margin-bottom: 20px;
+      font-family: var(--font-global);
+      font-style: normal;
+      font-weight: 700;
+      font-size: 20px;
+      line-height: 120%;
+      /* or 24px */
+      display: flex;
+      align-items: center;
+      text-align: center;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      /* $c-gray/$c-gray-darkest */
+      color: #000000; }
+      @media (min-width: 1024px) {
+        :global(.social-networks-content) :global(.inner-content) h2 {
+          margin: 0;
+          margin-right: auto;
+          max-width: 212px;
+          text-align: left;
+          font-size: 24px; } }
+    :global(.social-networks-content) :global(.inner-content) :global(.side-content) {
+      display: flex;
+      flex-direction: column;
+      gap: 10px; }
+      @media (min-width: 1024px) {
+        :global(.social-networks-content) :global(.inner-content) :global(.side-content) {
+          flex-direction: row;
+          gap: 30px; } }
+      :global(.social-networks-content) :global(.inner-content) :global(.side-content) :global(.banner-wrapper) figure {
+        margin: 0;
+        padding: 0; }
+        :global(.social-networks-content) :global(.inner-content) :global(.side-content) :global(.banner-wrapper) figure img {
+          min-width: 100%; }
+          @media (min-width: 1024px) {
+            :global(.social-networks-content) :global(.inner-content) :global(.side-content) :global(.banner-wrapper) figure img {
+              min-width: initial; } }
+  @media (min-width: 1024px) {
+    :global(.social-networks-content) {
+      flex-direction: row; } }

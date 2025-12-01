@@ -1,0 +1,45 @@
+.flag-container .discount-flag {
+  width: 70px;
+  height: 24px;
+  padding: 5px 5px;
+  background-color: #EB5757;
+  display: flex;
+  color: #fff;
+  align-items: center;
+  justify-content: center;
+  font-family: "Gotham Black";
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 900;
+  line-height: 11px;
+  letter-spacing: 0em;
+  text-align: center; }
+  @media (max-width: 768px) {
+    .flag-container .discount-flag {
+      width: 70px;
+      height: 24px;
+      padding: 5px 5px; } }
+
+.vtex-product-summary-2-x-element .flag-container {
+  padding-left: 19px;
+  padding-right: 19px; }
+  .vtex-product-summary-2-x-element .flag-container .discount-flag {
+    height: 24px;
+    width: 70px;
+    background-color: #EB5757;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 6.3px;
+    font-family: "Gotham Black";
+    font-weight: 700;
+    font-size: 12px; }
+
+div[data-hydration-id="store.home/flex-layout.row#shelf-1"] .flag-container {
+  padding-top: 20px; }
+
+.flag-image-container {
+  max-height: 24px;
+  margin-bottom: 5px; }
+  .flag-image-container img {
+    height: 100%; }

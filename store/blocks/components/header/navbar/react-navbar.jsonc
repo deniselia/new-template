@@ -1,0 +1,331 @@
+{
+  "react-navbar": {
+    "props": {
+      "menu": [
+        {
+          "title": "Promoções",
+          "link": "/384?map=productClusterIds",
+          "showSubmenu": false,
+          "submenus": []
+        },
+        {
+          "title": "Perfumaria",
+          "link": "/perfumaria",
+          "showSubmenu": true,
+          "desktopImage": {
+            "url": "assets/images/menu_image.png",
+            "link": "#"
+          },
+          "submenus": [
+            {
+              "title": "Perfumaria Feminina",
+              "link": "/perfumaria/perfumaria-feminina",
+              "submenus": [
+                {
+                  "title": "Chipre",
+                  "link": "/perfumaria/perfumaria-feminina/chipre"
+                },
+                {
+                  "title": "Cítrico",
+                  "link": "/perfumaria/perfumaria-feminina/citrico"
+                },
+                {
+                  "title": "Floral",
+                  "link": "/perfumaria/perfumaria-feminina/floral"
+                },
+                {
+                  "title": "Floriental",
+                  "link": "/perfumaria/perfumaria-feminina/floriental"
+                },
+                {
+                  "title": "Frutal",
+                  "link": "/perfumaria/perfumaria-feminina/frutal"
+                },
+                {
+                  "title": "Oriental",
+                  "link": "/perfumaria/perfumaria-feminina/oriental"
+                }
+              ]
+            },
+            {
+              "title": "Perfumaria Masculina",
+              "link": "/perfumaria/perfumaria-masculina",
+              "submenus": [
+                {
+                  "title": "Amaiderado",
+                  "link": "/perfumaria/perfumaria-masculina/amadeirado"
+                },
+                {
+                  "title": "Aromático",
+                  "link": "/perfumaria/perfumaria-masculina/aromatico"
+                },
+                {
+                  "title": "Chipre",
+                  "link": "/perfumaria/perfumaria-masculina/chipre"
+                },
+                {
+                  "title": "Cítrico",
+                  "link": "/perfumaria-masculina/citrico"
+                },
+                {
+                  "title": "Fougère",
+                  "link": "/perfumaria/perfumaria-masculina/fougere"
+                },
+                {
+                  "title": "Oriental",
+                  "link": "/perfumaria/perfumaria-masculina/oriental"
+                }
+              ]
+            },
+            {
+              "title": "Banho Perfumado",
+              "link": "/perfumaria/banhos-perfumados"
+            }
+          ]
+        },
+        {
+          "title": "Corpo e Banho",
+          "link": "/corpo-e-banho",
+          "showSubmenu": true,
+          "submenus": [
+            {
+              "title": "Álcool em Gel",
+              "link": "/corpo-e-banho/Álcool-em-gel"
+            },
+            {
+              "title": "Creme para Mãos",
+              "link": "/corpo-e-banho/creme-para-maos"
+            },
+            { "title": "Desodorante", "link": "/corpo-e-banho/desodorante" },
+            { "title": "Hidratante", "link": "/corpo-e-banho/hidratante" },
+            {
+              "title": "Óleo Corporal e Esfoliante",
+              "link": "/corpo-e-banho/oleo-corporal-e-esfoliante"
+            },
+            {
+              "title": "Sabonete Liquido",
+              "link": "/corpo-e-banho/sabonete-liquido"
+            },
+            {
+              "title": "Sabonete em Barra",
+              "link": "/corpo-e-banho/sabonete-em-barra"
+            }
+          ]
+        },
+        {
+          "title": "Cabelos",
+          "link": "/Cabelos",
+          "showSubmenu": true,
+          "submenus": [
+            {
+              "title": "Tipo de Cabelo",
+              "link": "/cabelos/cabelos-cacheados",
+              "submenus": [
+                {
+                  "title": "Cabelos Cacheados",
+                  "link": "/cabelos/cabelos-cacheados"
+                },
+                {
+                  "title": "Cabelos Lisos",
+                  "link": "/cabelos/cabelos-lisos"
+                },
+                {
+                  "title": "Cabelos Loiros",
+                  "link": "/cabelos/cabelos-loiros"
+                },
+                {
+                  "title": "Cabelos Grisalhos",
+                  "link": "/cabelos/cabelos-grisalhos"
+                },
+                {
+                  "title": "Cabelos Oleosos",
+                  "link": "/cabelos/cabelos-oleosos"
+                },
+                {
+                  "title": "Cabelos Ressecados",
+                  "link": "/cabelos/cabelos-ressecados"
+                },
+                {
+                  "title": "Cabelos Danificados",
+                  "link": "/cabelos/cabelos-danificados"
+                },
+                {
+                  "title": "Cabelos Normais",
+                  "link": "/cabelos/cabelos-normais"
+                }
+              ]
+            },
+            {
+              "title": "Tipo de Produto",
+              "link": "/cabelos/tipo-de-produto",
+              "submenus": [
+                {
+                  "title": "Shampoo",
+                  "link": "/cabelos/shampoo"
+                },
+                {
+                  "title": "Condicionador",
+                  "link": "/cabelos/condicionador"
+                },
+                {
+                  "title": "Finalziador",
+                  "link": "/cabelos/finalizador"
+                },
+                {
+                  "title": "Máscara",
+                  "link": "/cabelos/mascara"
+                },
+                {
+                  "title": "Tratamento Capilar",
+                  "link": "/cabelos/tratamento-capilar"
+                },
+                {
+                  "title": "Kits",
+                  "link": "/cabelos/kits"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Dermocosméticos",
+          "link": "/dermocosmeticos",
+          "showSubmenu": false,
+          "submenus": []
+        },
+        {
+          "title": "Presentes",
+          "link": "/presentes",
+          "showSubmenu": true,
+          "submenus": [
+            {
+              "title": "Presentes para Ela",
+              "link": "/presentes/kits-para-ela",
+              "showSubmenu": false
+            },
+            {
+              "title": "Presentes para Ele",
+              "link": "/presentes/kits-para-ele",
+              "showSubmenu": false
+            },
+            {
+              "title": "Acessórios e Embalagens",
+              "link": "/presentes/acessorios-e-embalagens",
+              "showSubmenu": false
+            }
+          ]
+        },
+        {
+          "title": "Casa",
+          "link": "/casa",
+          "showSubmenu": true,
+          "submenus": [
+            {
+              "title": "Ambiete",
+              "link": "/casa/ambiente",
+              "showSubmenu": false
+            },
+            {
+              "title": "Cozinha",
+              "link": "/casa/cozinha",
+              "showSubmenu": false
+            }
+            // { "title": "sachês", "link": "/casa/sachês", "showSubmenu": false },
+            // {
+            //   "title": "Difusores",
+            //   "link": "/casa/difusores",
+            //   "showSubmenu": false
+            // },
+            // {
+            //   "title": "home spray",
+            //   "link": "/casa/home-spray",
+            //   "showSubmenu": false
+            // },
+            // {
+            //   "title": "sabonete líquido",
+            //   "link": "/casa/sabote-liquido",
+            //   "showSubmenu": false
+            // },
+            // {
+            //   "title": "papéis perfumados",
+            //   "link": "/casa/papéis-perfumados",
+            //   "showSubmenu": false
+            // }
+          ]
+        },
+        {
+          "title": "Homem",
+          "link": "/homem",
+          "showSubmenu": true,
+          "submenus": [
+            {
+              "title": "Perfume Masculino",
+              "link": "/homem/Perfume-Masculino",
+              "showSubmenu": false
+            },
+            {
+              "title": "Barba",
+              "link": "/homem/barba",
+              "showSubmenu": false
+            },
+            {
+              "title": "Corpo e Banho",
+              "link": "/homem/Corpo-e-Banho",
+              "showSubmenu": false
+            },
+            {
+              "title": "Desodorante",
+              "link": "/homem/Desodorante",
+              "showSubmenu": false
+            }
+          ]
+        }
+      ],
+      "links": [
+        {
+          "img": "assets/images/account_icon.png",
+          "text": "MINHA CONTA",
+          "link": "#"
+        },
+        {
+          "img": "assets/images/wishlist_icon.png",
+          "text": "WISHILIST",
+          "link": "#"
+        },
+        {
+          "img": "assets/images/chat_icon.png",
+          "text": "PRECISA DE AJUDA",
+          "link": "#"
+        },
+        {
+          "img": "assets/images/map_icon.png",
+          "text": "ENCONTRE UMA LOJA",
+          "link": "#"
+        }
+      ],
+      "LoginContainer": "login",
+      "institucionalLinks": [
+        {
+          "link": "/stores",
+          "name": "Encontre Mahogany"
+        },
+        {
+          "link": "/institucional/fale-conosco",
+          "name": "Seja uma Consultora"
+        },
+        {
+          "link": "/institucional/fale-conosco",
+          "name": "Fale Conosco"
+        }
+      ]
+    }
+  },
+  "drawer#react-menu": {
+    "children": ["react-navbar"],
+    "props": {
+      "isFullWidth": true,
+      "slideDirection": "leftToRight",
+      "blockClass": "menu-mobile"
+    }
+  }
+}

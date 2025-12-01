@@ -1,0 +1,50 @@
+#custom-share {
+  background: transparent;
+  border: 0;
+  padding: 0;
+  margin: 0;
+  z-index: 2;
+}
+
+.button-share-mobile {
+  background: none;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: flex-end;
+  padding: 0;
+  font-family: "Josefin Sans";
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 17px;
+  letter-spacing: 0.04em;
+  text-align: left;
+  color: #2B2B2B;
+}
+
+.button-share-mobile img {
+  margin-right: 5px;
+}
+
+
+@media (max-width: 800px){
+  .mobile-share-button{
+    display: flex;
+    justify-content: flex-start;
+    flex-direction: row;
+    width: 50%;
+    max-width: 120px;
+    font-family: "Josefin Sans";
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 17px;
+    letter-spacing: 0.04em;
+    text-align: left;
+    color: #2B2B2B;
+    margin-right: 20px;
+    padding-right: 20px;
+    border-right: 1px solid #2B2B2B;
+  }
+}

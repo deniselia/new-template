@@ -1,0 +1,156 @@
+/* :global(div#root) {
+  color: #000; }
+  :global(div#root) :global(.t-heading-4) {
+    font-family: "Nunito Sans";
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 20px;
+    letter-spacing: 0em;
+    text-align: left;
+    padding: 0; }
+  :global(div#root) :global(.rccs__card--front),
+  :global(div#root) :global(.rccs__card__background) {
+    background: #000 !important; }
+  :global(div#root) :global(.vtex-input__label),
+  :global(div#root) :global(.vtex-dropdown__label),
+  :global(div#root) :global(.vtex-dropdown__container),
+  :global(div#root) :global(.vtex-input-prefix__group),
+  :global(div#root) :global(.vtex-dropdown__caption),
+  :global(div#root) select, :global(div#root) option {
+    font-family: "Nunito Sans";
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 300;
+    line-height: 17px;
+    letter-spacing: 0em;
+    text-align: left;
+    color: #000000;
+    text-transform: lowercase;
+    border-radius: 0; }
+    :global(div#root) :global(.vtex-input__label) input,
+    :global(div#root) :global(.vtex-dropdown__label) input,
+    :global(div#root) :global(.vtex-dropdown__container) input,
+    :global(div#root) :global(.vtex-input-prefix__group) input,
+    :global(div#root) :global(.vtex-dropdown__caption) input,
+    :global(div#root) select input, :global(div#root) option input {
+      font-family: "Nunito Sans";
+      font-size: 12px;
+      font-style: normal;
+      font-weight: 300;
+      line-height: 17px;
+      letter-spacing: 0em;
+      text-align: left; }
+    :global(div#root) :global(.vtex-input__label) :global(.vtex-dropdown__arrow),
+    :global(div#root) :global(.vtex-dropdown__label) :global(.vtex-dropdown__arrow),
+    :global(div#root) :global(.vtex-dropdown__container) :global(.vtex-dropdown__arrow),
+    :global(div#root) :global(.vtex-input-prefix__group) :global(.vtex-dropdown__arrow),
+    :global(div#root) :global(.vtex-dropdown__caption) :global(.vtex-dropdown__arrow),
+    :global(div#root) select :global(.vtex-dropdown__arrow), :global(div#root) option :global(.vtex-dropdown__arrow) {
+      color: #818284; }
+  :global(div#root) :global(.vtex-radio__fakeRadio.b--action-primary) {
+    border-color: #000; }
+    :global(div#root) :global(.vtex-radio__fakeRadio.b--action-primary) :global(.vtex-radio__fakeRadioInner) {
+      background-color: #000; }
+  :global(div#root) :global(.overflow-y-auto)::-webkit-scrollbar {
+    width: 4px;
+    height: 4px; }
+  :global(div#root) :global(.overflow-y-auto)::-webkit-scrollbar-button {
+    width: 0px;
+    height: 0px; }
+  :global(div#root) :global(.overflow-y-auto)::-webkit-scrollbar-thumb {
+    background: #e1e1e1;
+    border: 2px none #ffffff;
+    border-radius: 17px; }
+  :global(div#root) :global(.overflow-y-auto)::-webkit-scrollbar-thumb:hover {
+    background: #eaacab; }
+  :global(div#root) :global(.overflow-y-auto)::-webkit-scrollbar-thumb:active {
+    background: #eaacab; }
+  :global(div#root) :global(.overflow-y-auto)::-webkit-scrollbar-track {
+    background: #666666;
+    border: 27px none #ffffff;
+    border-radius: 50px; }
+  :global(div#root) :global(.overflow-y-auto)::-webkit-scrollbar-track:hover {
+    background: #666666; }
+  :global(div#root) :global(.overflow-y-auto)::-webkit-scrollbar-track:active {
+    background: #333333; }
+  :global(div#root) :global(.overflow-y-auto)::-webkit-scrollbar-corner {
+    background: transparent; }
+  :global(div#root) :global(.mb7) {
+    margin-bottom: 20px; }
+    :global(div#root) :global(.mb7) :global(.vtex-button) {
+      font-family: "Nunito Sans";
+      font-size: 12px;
+      font-style: normal;
+      font-weight: 500;
+      line-height: 17px;
+      letter-spacing: 0.04em;
+      text-align: left;
+      color: #EAACAB; }
+      :global(div#root) :global(.mb7) :global(.vtex-button):hover {
+        background-color: transparent; }
+      :global(div#root) :global(.mb7) :global(.vtex-button) :global(.vtex-button__label) {
+        text-align: left;
+        text-transform: lowercase; }
+        :global(div#root) :global(.mb7) :global(.vtex-button) :global(.vtex-button__label) span {
+          margin: 0; }
+      :global(div#root) :global(.mb7) :global(.vtex-button) :global(.vtex__icon-arrow-back) {
+        display: none; }
+  :global(div#root) :global(.mt5) :global(.vtex-button) {
+    height: 45px;
+    background-color: #fff;
+    border: 1px solid #000;
+    color: #000;
+    font-family: "Nunito Sans";
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 14px;
+    letter-spacing: 0.04em;
+    text-align: center;
+    border-radius: 0;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: 0.2s all ease; }
+    :global(div#root) :global(.mt5) :global(.vtex-button):hover {
+      background-color: #000;
+      color: #fff; }
+    :global(div#root) :global(.mt5) :global(.vtex-button) :global(.vtex-button__label) {
+      padding: 0 10px; }
+  :global(div#root) :global(.flex.mt5) > :global(.vtex-button) {
+    height: 40px;
+    background-color: #000;
+    color: #fff;
+    border: 0;
+    font-family: "Nunito Sans";
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 14px;
+    letter-spacing: 0.04em;
+    text-align: center;
+    border-radius: 0;
+    text-transform: uppercase;
+    cursor: pointer; }
+  :global(div#root) :global(.vtex-address-form__postalCode) a {
+    color: #000; }
+
+:global(.vtex-my-authentication-1-x-loginSession_currSessionIcon) {
+  color: #000000; }
+  :global(.vtex-my-authentication-1-x-loginSession_currSessionIcon) svg {
+    color: #000; }
+  :global(.vtex-my-authentication-1-x-loginSession_currSessionIcon) path, :global(.vtex-my-authentication-1-x-loginSession_currSessionIcon) rect {
+    fill: #000; }
+
+:global(.vtex-my-authentication-1-x-loginSession_currSessionText) {
+  color: #000; }
+
+:global(.vtex-my-authentication-1-x-loginSessionsScreen_container),
+:global(.vtex-my-authentication-1-x-loginSessions_box) {
+  padding-left: 0; }
+
+:global(.vtex-my-authentication-1-x-box_container) {
+  border-radius: 0; }
+
+:global(.vtex-my-authentication-1-x-savePassButton_container) {
+  margin: 0; } */

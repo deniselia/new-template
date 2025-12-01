@@ -1,0 +1,205 @@
+{
+  "store.product": {
+    "children": ["react-product-page#new"]
+  },
+
+  "react-product-page#new": {
+    "props": {
+      "ProductImages": "product-images#edit",
+      "ProductImagesMobile": "product-images#edit-mobile",
+      "BreadCrumb": "breadcrumb#pdp",
+      "ProductName": "vtex.store-components:product-name#product-name",
+      "MultiInstallments": "react-overlay-custom",
+      "DiscoutFlag": "react-discount-flag",
+      "ProductBrand": "vtex.store-components:product-brand",
+      "ProductPrice": "flex-layout.row#price",
+      "SkuSelector": "sku-selector",
+      "MeasureDiv": "modal-trigger#measure-btn",
+      "AddToCartButton": "flex-layout.row#add-to-cart",
+      "Shipping": "shipping-simulator",
+      "ColorSkus": "react-color-skus",
+      "shippingText": "Os valores e prazos podem ser alterados de acordo com a quantidade de produtos no carrinho.",
+      "ShareButton": "share#pdp",
+      "produto_esgotado": {
+        "title": "Produto Esgotado",
+        "description": "Assim que o produto voltar, iremos avisar. Preencha os campos abaixo com os seus dados:"
+      },
+      "AviseMe": "availability-notify",
+      "WishlistButton": "add-to-list-btn",
+      "ShareMobile": "custom-share",
+      "ShelfCombinaCom": "custom-share",
+      "Shelf": "react-shelf#product-shelf1",
+      "titleDescription": "Descrição",
+      "titleComposition": "Composição",
+      "titleMeasureTable": "Tabela de Medidas",
+      "Installments": "product-installments"
+    },
+    "children": [
+      "product-reviews",
+      "product-rating-summary"
+    ]
+  },
+  "breadcrumb#pdp": {
+    "props": {
+      "showOnMobile": true
+    }
+  },
+  "react-overlay-custom": {
+    "props": {
+      "triggerLabel": "Ver formas de pagamento"
+    },
+    "children": ["react-multi-installments"]
+  },
+
+  "image#img-btn": {
+    "props": {
+      "src": "assets/images/icon-share.png"
+    }
+  },
+  "product-images#edit-mobile": {
+    "props": {
+      "ModalZoom": "modal-layout#product-zoom-mobile",
+      "zoomMode": "open-modal",
+      "displayMode": "carousel",
+      "thumbnailVisibility": "hidden",
+      "showPaginationDots": true
+    }
+  },
+  "product-images#edit": {
+    "props": {
+      "ModalZoom": "modal-layout#product-zoom",
+      "zoomMode": "open-modal",
+      // "displayMode": "list",
+      "thumbnailsOrientation": "vertical",
+      "displayThumbnailsArrows": true,
+      "showPaginationDots": true,
+      "position": "left"
+    }
+  },
+
+  "product-images#without-zoom": {
+    "props": {
+      "thumbnailVisibility": "hidden"
+    }
+  },
+  "modal-layout#product-zoom": {
+    "props": {
+      "fullScreen": true,
+      "scroll": "content",
+      "blockClass": "modalZoom"
+    },
+    "children": ["modal-header#pdp", "product-images.high-quality-image"]
+  },
+
+  "modal-layout#product-zoom-mobile": {
+    "props": {
+      "fullScreen": true,
+      "scroll": "content",
+      "blockClass": "modalZoom"
+    },
+    "children": ["modal-header#pdp", "product-images.high-quality-image"]
+  },
+  "modal-header#pdp": {
+    "props": {
+      "showCloseButton": true,
+      "iconCloseSize": 25,
+      "blockClass": "header-zoom-pdp"
+    }
+  },
+  "product-images.high-quality-image": {
+    "props": {
+      // "zoomMode": "in-place-click",
+      // "zoomFactor": 0,
+      "aspectRatio": "auto",
+      "blockClass": "imageZoom"
+    }
+  },
+  "flex-layout.row#add-to-cart": {
+    "children": ["add-to-cart-button#pdp"]
+  },
+
+  "add-to-cart-button#pdp": {
+    "props": {
+      "text": "COMPRAR",
+      "unavailableText": "PRODUTO ESGOTADO"
+    }
+  },
+
+  "sku-selector": {
+    "props": {
+      "showValueForVariation": "all",
+      "maxItems": 50
+    }
+  },
+
+  "vtex.store-components:product-name#product-name": {
+    "props": {}
+  },
+
+  "flex-layout.row#price": {
+    "children": ["product-price"]
+  },
+
+  "product-price": {
+    "props": {
+      "showSavings": true,
+      "showListPrice": true
+    }
+  },
+
+  "share#pdp": {
+    "props": {
+      "options": {
+        "size": 20
+      },
+      "social": {
+        "Facebook": true,
+        "Twitter": true,
+        "Pinterest": true,
+        "WhatsApp": true,
+        "E-mail": true
+      }
+    }
+  },
+  //Tabela de medidas
+  "modal-trigger#measure-btn": {
+    "children": [
+      "flex-layout.row#measure-button",
+      "modal-layout#modal-measure"
+    ],
+    "props": {
+      "blockClass": "measure-btn",
+      "width": "10%"
+    }
+  },
+  "flex-layout.row#measure-button": {
+    "props": {
+      "blockClass": "button-flex-measure"
+    },
+    "children": ["image#img-btn-measure", "rich-text#measure-span-title"]
+  },
+  "rich-text#measure-span-title": {
+    "title": "Tabela de medidas",
+    "props": {
+      "text": "Tabela de medidas"
+    }
+  },
+  "image#img-btn-measure": {
+    "props": {
+      "src": "/arquivos/icon-rule.png"
+    }
+  },
+  "modal-layout#modal-measure": {
+    "children": ["modal-header", "custom-measure-pdp"],
+    "props": {
+      "blockClass": "modal-measure",
+      "width": "20%"
+    }
+  },
+
+  "product-installments": {
+    "props": {
+      "message": "ou {installmentsNumber}x de {installmentValue}"
+    }
+  }
+}

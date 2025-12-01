@@ -1,0 +1,396 @@
+
+// hide icon circle
+:global(.vtex-order-placed-2-x-confirmationIconWrapper) {
+  svg[data-testid="sucessIcon"] {
+    path + path {
+      display: none;        
+    }      
+  }    
+}
+
+:global(.vtex-order-placed-2-x-section--notices) {
+  background-color: #f5f5f5 !important;
+
+  :global(.vtex-order-placed-2-x-noticeListItem) {
+    font-family: var(--font-global);
+    font-style: normal;
+    font-weight: normal;
+    font-size: 16px;
+    line-height: 140%;
+    letter-spacing: 0.1em;
+    color: #000;
+    margin: 0;
+    text-align: center;
+    width: 100%;
+    border: none;
+    :global(.mt4) {
+      :global(.vtex-button) {
+        color: #fff;
+        height: 40px;
+        max-width: 250px;        
+        background-color: #000;
+        margin: 0 auto;
+        border-radius: 0;
+        border: 0;
+        :global(.vtex-button__label) {
+          display: flex;
+          color: #fff;
+          align-items: center;
+          justify-content: center;
+          font-family: var(--font-global);
+          font-weight: bold;
+          font-size: 16px;
+        }
+      }
+    }
+  }
+}
+
+:global(.vtex-order-placed-2-x-section--bank-invoice) {
+  padding-bottom: 0;
+  :global(.t-heading-4) {
+    text-align: left;
+    font-family: var(--font-global);
+    font-style: normal;
+    font-weight: bold;
+    font-size: 20px;
+    line-height: 120%;
+    display: flex;
+    align-items: center;
+    letter-spacing: 0.04em;
+    color: #000;
+    text-transform: uppercase;
+
+    @media (min-width: 1024px) {
+      font-size: 24px;
+    }
+  }
+
+  :global(.vtex-order-placed-2-x-printButtonWrapper) {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    :global(.vtex-button) {
+      height: 40px;
+      width: 100%;
+      color: #fff;
+      border: 1px solid #000;
+      background-color: #000;
+      border-radius: 0;
+      padding: 0;
+
+      @media (min-width: 1024px) {
+        max-width: 250px;
+      }
+      :global(.vtex-button__label) {
+        padding: 0;
+        font-size: 16px;
+        font-weight: bold;
+        font-family: var(--font-global);
+        text-align: center;
+        width: 100%;
+        color: #fff;
+        svg {
+          display: none;
+        }
+      }
+    }
+  }
+
+  :global(.vtex-order-placed-2-x-printHintWrapper) {
+    font-family: var(--font-global);
+    font-style: normal;
+    font-weight: normal;
+    font-size: 16px;
+    line-height: 140%;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    letter-spacing: 0.04em;
+    color: #000;
+
+    span {
+      // display: none;
+      color: #84754E;
+    }
+  }
+  :global(.vtex-order-placed-2-x-bankInvoiceEmbedWrapper) {
+    border-radius: 0;
+    border: none;
+    :global(.vtex-button) {
+      height: 40px;
+      border: 1px solid #84754E;
+      background: #fff;
+      border-radius: 0;
+      :global(.vtex-button__label) {
+        font-family: var(--font-global);
+        color: #84754E;
+        padding: 0;
+        svg {
+          // display: none;
+        }
+      }
+    }
+  }
+}
+
+:global(.vtex-order-placed-2-x-orderWrapper) {
+  display: grid;
+
+  :global(.vtex-flex-layout-0-x-stretchChildrenWidth) {
+    text-align: left;
+    :global(.lh-copy) {
+      font-family: var(--font-global);
+      font-size: 16px;
+      color: #000;
+      text-align: left;
+    }
+    span {
+      color: #cfa4ab;
+    }
+    :global(.vtex-order-placed-2-x-orderNumber) {
+      font-family: var(--font-global);
+      font-style: normal;
+      font-weight: bold;
+      font-size: 20px;
+      line-height: 120%;
+      display: flex;
+      align-items: center;
+      letter-spacing: 0.04em;
+      color: #000;
+    }
+  }
+  :global(.vtex-order-placed-2-x-customerInfoListContainer) {
+    text-align: left;
+    font-family: var(--font-global);
+    font-style: normal;
+    font-weight: normal;
+    font-size: 16px;
+    line-height: 140%;
+    letter-spacing: 0.04em;
+    color: #000;
+    :global(.vtex-order-placed-2-x-customerInfoListName) {
+      color: #000;
+    }
+    :global(.c-muted-2) {
+      color: #000;
+    }
+  }
+  :global(.vtex-order-placed-2-x-section--paymentMethods) {
+    width: 100%;
+    :global(.vtex-order-placed-2-x-orderPaymentWrapper) {
+
+      :global(.vtex-order-placed-2-x-orderPaymentItem){
+        width: 100%;
+      }
+      :global(.t-body.lh-solid){
+        width: 100%;
+        text-align: left;
+      }
+      :global(.vtex-order-placed-2-x-paymentGroup) {
+        font-family: var(--font-global);
+        font-style: normal;
+        font-weight: bold;
+        font-size: 16px;
+        line-height: 140%;
+        display: flex;
+        align-items: center;
+        letter-spacing: 0.04em;
+        color: #000;
+      }
+      :global(.vtex-order-placed-2-x-paymentValue) {
+        font-family: var(--font-global);
+        font-style: normal;
+        font-weight: normal;
+        font-size: 16px;
+        line-height: 140%;
+        color: #7e7f88;
+      }
+
+      :global(.mt5) {
+        width: 100%;
+        :global(.vtex-button) {
+          height: 40px;
+          width: 100%;
+          background-color: #000;
+          border: 1px solid #000;
+          color: #fff;
+          width: 100%;
+          border-radius: 0;
+
+          @media (min-width: 1024px) {
+            max-width: 300px;
+            color: #fff;
+            background-color: #000;
+          }
+
+          :global(.vtex-button__label) {
+            font-family: var(--font-global);
+            font-weight: bold;
+            padding: 0;
+            text-align: center;
+            width: 100%;
+          }
+        }
+      }
+
+      svg {
+        display: none;
+      }
+    }
+  }
+
+  :global(.vtex-order-placed-2-x-orderOptionsWrapper) {
+    :global(.vtex-button) {
+      height: 40px;
+      width: 100%;
+      border-radius: 0;
+      background-color: white;
+      @media (min-width: 1024px) {
+        max-width: 250px;
+      }
+      :global(.vtex-button__label) {
+        font-family: var(--font-global);
+        font-weight: bold;
+      }
+    }
+
+    :global(.vtex-order-placed-2-x-updateOrderButton),
+    :global(.vtex-order-placed-2-x-myOrdersButton) {
+      :global(.vtex-button){
+        background: #fff;
+        border: 1px solid #000;
+        :global(.vtex-button__label){
+          color: #000;
+        }
+      }
+    }
+    :global(.vtex-order-placed-2-x-cancelOrderButton){
+      :global(.vtex-button){
+        border: 1px solid #EB5757;
+      }
+    }
+  }
+
+
+  :global(.vtex-order-placed-2-x-section--deliveryPackages){
+    width: 100%;
+    :global(.vtex-order-placed-2-x-package--delivery){
+      width: 100%;
+      :global(.vtex-order-placed-2-x-packageHeaderColumn){
+        text-align: left;
+
+        :global(.vtex-order-placed-2-x-packageDeliveryTitle){
+          font-family: var(--font-global);
+          font-style: normal;
+          font-weight: bold;
+          font-size: 16px;
+          line-height: 120%;
+          display: flex;
+          align-items: center;
+          letter-spacing: 0.04em;
+          color: #000;
+        }
+
+        small{
+          font-family: var(--font-global);
+          font-style: normal;
+          font-weight: normal;
+          font-size: 16px;
+          line-height: 140%;
+          display: flex;
+          align-items: center;
+          letter-spacing: 0.04em;
+          color: #000;
+        }
+
+        :global(.vtex-order-placed-2-x-packageSLA){
+          font-weight: bold;
+        }
+      }
+
+      :global(.address-summary-BRA){
+        text-align: left;
+        font-family: var(--font-global);
+        font-style: normal;
+        font-weight: normal;
+        font-size: 16px;
+        line-height: 140%;
+        letter-spacing: 0.04em;
+        color: #000;
+      }
+  
+    }
+  }
+
+  :global(.vtex-order-placed-2-x-productWrapper){
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    @media (min-width: 1024px){
+      flex-direction: row;
+      align-items: flex-start;
+      justify-content: flex-start;
+    }
+
+    :global(.vtex-order-placed-2-x-productImageColumn){
+      margin: 0;
+    }
+    :global(.vtex-order-placed-2-x-productName){
+      font-family: var(--font-global);
+      font-style: normal;
+      font-weight: 400;
+      font-size: 16px;
+      line-height: 140%;
+      letter-spacing: 0.1em;
+      color: #000;
+      margin-bottom: 15px;
+    }
+    :global(.vtex-order-placed-2-x-productPrice){
+      margin: 0;
+      margin-top: 10px;
+      font-family: var(--font-global);
+      font-style: normal;
+      font-weight: bold;
+      font-size: 16px;
+      line-height: 140%;
+      letter-spacing: 0.04em;
+      color: #000;
+
+      @media (min-width: 1024px){
+        margin-top: 0;
+        margin-left: auto;
+      }
+    }
+  }
+
+  :global(.vtex-order-placed-2-x-totalListWrapper){
+    :global(.vtex-order-placed-2-x-totalList){
+
+
+      @media (min-width: 1024px){
+        max-width: 600px;
+      }
+      :global(.vtex-order-placed-2-x-totalListItem){
+        font-family: var(--font-global);
+        font-style: normal;
+        font-weight: normal;
+        font-size: 16px;
+        line-height: 140%;
+        letter-spacing: 0.04em;
+        color: #000;
+        :global(.vtex-order-placed-2-x-totalListItemLabel){}
+        :global(.vtex-order-placed-2-x-totalListItemValue){
+
+        }
+      }
+
+      :global(.vtex-order-placed-2-x-totalListItem.t-heading-3){
+        font-size: 16px;
+      }
+    }
+  }
+
+}
