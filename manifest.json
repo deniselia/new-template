@@ -38,7 +38,7 @@
     "vtex.product-kit": "1.x",
     "vtex.search-result": "3.x",
     "vtex.login": "2.x",
-    "vtex.my-account": "2.x",
+    "vtex.my-account": "1.x",
     "vtex.store-form": "0.x",
     "vtex.flex-layout": "0.x",
     "vtex.rich-text": "0.x",
